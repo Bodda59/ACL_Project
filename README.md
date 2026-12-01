@@ -74,10 +74,10 @@ Use Python **3.12** to match `.python-version`; the project declares Python `>=3
 With `uv` installed, run from the repository root:
 
 ```bash
-uv sync --locked
+uv sync --locked --all-packages
 ```
 
-The dependencies include NumPy, pandas, SciPy, Matplotlib, Seaborn, scikit-learn, TensorFlow/Keras, SHAP, LIME, and the IPython kernel. `pyproject.toml` declares the requirements; `uv.lock` records the resolved environment.
+The top-level `pyproject.toml` and `uv.lock` manage the shared environment for the dashboard, Milestone 1 notebook, and `graph-rag/` package. The workspace installs both projects into one `.venv`.
 
 ### 2. Obtain the CSV files
 
@@ -313,3 +313,11 @@ The notebook checks that SHAP contributions reconstruct the predicted probabilit
 - **Execution:** neural-network outcomes can vary with software versions and hardware despite fixed seeds. Saved outputs may come from an earlier session.
 
 The notebook includes the analysis and figures needed for a milestone report. A separately exported PDF report is not currently included in the repository.
+
+## Milestone 3 dashboard
+
+The Part 5 Streamlit interface scaffold is in `app.py`. The knowledge graph, language models, saved podium model, and explanation pipeline are intentionally not connected yet. Run it from the repository root in the shared environment:
+
+```bash
+uv run streamlit run app.py
+```

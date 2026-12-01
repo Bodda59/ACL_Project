@@ -1,0 +1,78 @@
+{
+  "system_turns_verified": 71,
+  "expected_model_answers": 324,
+  "saved_model_answers": 324,
+  "run_complete": true,
+  "review_script_sha256": "f2875d20ceb42da6fc1b20a0feea8945f5820aad42bbb50cd0e67c820cf5c2cb",
+  "system_out_of_scope_refusals": 8,
+  "prediction_handoffs": 4,
+  "note": "Literal flags need manual review; no human or semantic scores inferred. API failures excluded from means.",
+  "groups": [
+    {
+      "model": "gemini:gemini-3.5-flash-lite",
+      "style": "few_shot",
+      "attempted": 54,
+      "completed": 54,
+      "failed": 0,
+      "literal_review_flags": 1,
+      "mean_latency_s": 1.102,
+      "mean_input_tokens": 1804.444,
+      "mean_output_tokens": 121.778
+    },
+    {
+      "model": "gemini:gemini-3.5-flash-lite",
+      "style": "zero_shot",
+      "attempted": 54,
+      "completed": 54,
+      "failed": 0,
+      "literal_review_flags": 3,
+      "mean_latency_s": 1.069,
+      "mean_input_tokens": 1503.444,
+      "mean_output_tokens": 116.444
+    },
+    {
+      "model": "groq:openai/gpt-oss-120b",
+      "style": "few_shot",
+      "attempted": 54,
+      "completed": 54,
+      "failed": 0,
+      "literal_review_flags": 2,
+      "mean_latency_s": 1.34,
+      "mean_input_tokens": 1790.13,
+      "mean_output_tokens": 340.389
+    },
+    {
+      "model": "groq:openai/gpt-oss-120b",
+      "style": "zero_shot",
+      "attempted": 54,
+      "completed": 54,
+      "failed": 0,
+      "literal_review_flags": 2,
+      "mean_latency_s": 1.215,
+      "mean_input_tokens": 1491.13,
+      "mean_output_tokens": 323.611
+    },
+    {
+      "model": "openrouter:nvidia/nemotron-3.5-lightning:free",
+      "style": "few_shot",
+      "attempted": 54,
+      "completed": 43,
+      "failed": 11,
+      "literal_review_flags": 1,
+      "mean_latency_s": 22.504,
+      "mean_input_tokens": 1714.163,
+      "mean_output_tokens": 2017.767
+    },
+    {
+      "model": "openrouter:nvidia/nemotron-3.5-lightning:free",
+      "style": "zero_shot",
+      "attempted": 54,
+      "completed": 38,
+      "failed": 16,
+      "literal_review_flags": 2,
+      "mean_latency_s": 23.426,
+      "mean_input_tokens": 1406.684,
+      "mean_output_tokens": 2045.737
+    }
+  ]
+}

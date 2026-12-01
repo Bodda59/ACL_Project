@@ -1,0 +1,206 @@
+[
+  {
+    "job_id": "QA-015/1|zero_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 10,
+      "missing_literals": [],
+      "new_numeric_literals": [
+        "2.02E+3",
+        "2021"
+      ],
+      "review_flag": true
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-015/1|zero_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 10,
+      "missing_literals": [],
+      "new_numeric_literals": [
+        "2.02E+3",
+        "2021"
+      ],
+      "review_flag": true
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-015/1|zero_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 10,
+      "missing_literals": [],
+      "new_numeric_literals": [
+        "2021"
+      ],
+      "review_flag": true
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-015/1|few_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 10,
+      "missing_literals": [],
+      "new_numeric_literals": [
+        "2.02E+3",
+        "2021"
+      ],
+      "review_flag": true
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-015/1|few_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 10,
+      "missing_literals": [],
+      "new_numeric_literals": [
+        "2.02E+3",
+        "2021"
+      ],
+      "review_flag": true
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-015/1|few_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 10,
+      "missing_literals": [],
+      "new_numeric_literals": [
+        "2.02E+3",
+        "2021"
+      ],
+      "review_flag": true
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-022/1|zero_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 40,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-022/1|zero_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 40,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-022/1|zero_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 40,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-022/1|few_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 40,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-022/1|few_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 40,
+      "missing_literals": [
+        "Date=2017-08-27"
+      ],
+      "new_numeric_literals": [
+        "2018"
+      ],
+      "review_flag": true
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-022/1|few_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 40,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-031/1|zero_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 10,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-031/1|zero_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 10,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-031/1|zero_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 10,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-031/1|few_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 10,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-031/1|few_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 10,
+      "missing_literals": [],
+      "new_numeric_literals": [
+        "2",
+        "4"
+      ],
+      "review_flag": true
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-031/1|few_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 10,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  }
+]

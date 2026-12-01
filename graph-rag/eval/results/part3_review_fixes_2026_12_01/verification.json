@@ -1,0 +1,68 @@
+{
+  "checked_at": "2026-12-01T16:07:01.485004+00:00",
+  "purpose": "Focused review fixes; not a post-fix LLM quality evaluation",
+  "baseline": "eval/results/llm_ten_families_2026_11_30",
+  "preservation_checkpoint": "eval/results/checkpoint_2026_12_01_96e6d9c/manifest.json",
+  "protected_evidence_files_unchanged": 194,
+  "read_only_graph": true,
+  "graph_or_ms1_ms2_changes": false,
+  "monza_query_parameters": {
+    "driver_id": 844,
+    "year_from": 2019,
+    "year_to": 2019,
+    "circuit_id": 14,
+    "constructor_id": null,
+    "not_started": [
+      "Did not qualify",
+      "Did not prequalify",
+      "Withdrew"
+    ]
+  },
+  "monza_aggregate": [
+    {
+      "Driver": "Charles Leclerc",
+      "Entries": 1,
+      "Starts": 1,
+      "Wins": 1,
+      "Podiums": 1,
+      "Points": 25.0,
+      "Average_Finishing_Order": 1.0,
+      "Best_Finish": 1,
+      "First_Season_Counted": 2019,
+      "Last_Season_Counted": 2019
+    }
+  ],
+  "independent_circuit_identity": [
+    {
+      "Driver": "Charles Leclerc",
+      "Race": "Italian Grand Prix",
+      "Year": 2019,
+      "Circuit": "Autodromo Nazionale di Monza",
+      "Position": 1
+    }
+  ],
+  "fresh_preparation": {
+    "verified_turns": 71,
+    "generation_contexts": 54,
+    "prediction_payloads_exported": 4,
+    "provider_calls": 0
+  },
+  "regression": {
+    "new_export_check_before_fix": "failed: query_parameters missing",
+    "new_export_check_after_fix": "passed",
+    "focused_part3_checks": "62 passed",
+    "full_suite_with_localhost_access": "538 passed in 4.01s",
+    "sandbox_run": "Interrupted after local graph access was denied; 203 passed, 3 connection failures. Not evidence of application regressions."
+  },
+  "post_fix_sha256": {
+    "src/acl_ms3/llm/prompts.py": "213ae54ce14f65bda635e8814ccb459b5877a3f622dacb38dfe79e22084e237d",
+    "scripts/evaluate_llm.py": "73255aab601544d4f4eb9ba6793b8956501c68aea1b1fdc7d2508103a3f6b243",
+    "tests/test_llm_evaluation.py": "1122f827bbd40d4a9a807eb2df5cbf573bacb58d64b2b8da60e6abc034b00c74"
+  },
+  "remaining": [
+    "Real-model post-fix comparison and manual ratings; no semantic improvement percentage claimed.",
+    "UI/prediction owner must verify view switching and saved-model execution.",
+    "OpenRouter token-budget experiment deferred; baseline failures unchanged.",
+    "Part-by-part requirements review and cleanup have not started."
+  ]
+}

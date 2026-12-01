@@ -1,0 +1,78 @@
+{
+  "system_turns_verified": 67,
+  "expected_model_answers": 324,
+  "saved_model_answers": 324,
+  "run_complete": true,
+  "review_script_sha256": "6b5032f2d6c41cd02c31210b730787dfc5cb97718cb98fb375b4fb6be8813516",
+  "system_out_of_scope_refusals": 4,
+  "prediction_handoffs": 4,
+  "note": "Literal flags need manual review; no human or semantic scores inferred. API failures excluded from means.",
+  "groups": [
+    {
+      "model": "groq:openai/gpt-oss-120b",
+      "style": "few_shot",
+      "attempted": 54,
+      "completed": 54,
+      "failed": 0,
+      "literal_review_flags": 1,
+      "mean_latency_s": 0.951,
+      "mean_input_tokens": 1192.056,
+      "mean_output_tokens": 281.741
+    },
+    {
+      "model": "groq:openai/gpt-oss-120b",
+      "style": "zero_shot",
+      "attempted": 54,
+      "completed": 54,
+      "failed": 0,
+      "literal_review_flags": 2,
+      "mean_latency_s": 0.998,
+      "mean_input_tokens": 895.056,
+      "mean_output_tokens": 286.204
+    },
+    {
+      "model": "groq:openai/gpt-oss-20b",
+      "style": "few_shot",
+      "attempted": 54,
+      "completed": 54,
+      "failed": 0,
+      "literal_review_flags": 2,
+      "mean_latency_s": 0.777,
+      "mean_input_tokens": 1192.056,
+      "mean_output_tokens": 347.0
+    },
+    {
+      "model": "groq:openai/gpt-oss-20b",
+      "style": "zero_shot",
+      "attempted": 54,
+      "completed": 54,
+      "failed": 0,
+      "literal_review_flags": 2,
+      "mean_latency_s": 0.743,
+      "mean_input_tokens": 895.056,
+      "mean_output_tokens": 286.741
+    },
+    {
+      "model": "groq:qwen/qwen3.8-27b",
+      "style": "few_shot",
+      "attempted": 54,
+      "completed": 54,
+      "failed": 0,
+      "literal_review_flags": 2,
+      "mean_latency_s": 0.706,
+      "mean_input_tokens": 1228.019,
+      "mean_output_tokens": 75.222
+    },
+    {
+      "model": "groq:qwen/qwen3.8-27b",
+      "style": "zero_shot",
+      "attempted": 54,
+      "completed": 54,
+      "failed": 0,
+      "literal_review_flags": 1,
+      "mean_latency_s": 0.642,
+      "mean_input_tokens": 897.019,
+      "mean_output_tokens": 102.537
+    }
+  ]
+}

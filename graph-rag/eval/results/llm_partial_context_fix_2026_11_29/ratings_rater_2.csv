@@ -1,0 +1,278 @@
+answer_id,case,intent,origin,model,style,question,interpretation_context,gold_rows,scope,answer,api_error,correct_0_or_1,faithful_0_or_1,fluency_1_to_5,causal_language_0_or_1,notes
+QA-015/1|zero_shot|groq:openai/gpt-oss-120b,QA-015/1,circuit_info,model,groq:openai/gpt-oss-120b,zero_shot,Give me the winners at Suzuka for each year since 2018.,Give me the winners at Suzuka for each year since 2018.,"[{""Circuit"": ""Suzuka Circuit"", ""Year"": 2024, ""Race"": ""Japanese Grand Prix"", ""Winner"": ""Max Verstappen"", ""Constructor"": ""Red Bull"", ""Total_Races"": 5}, {""Circuit"": ""Suzuka Circuit"", ""Year"": 2023, ""Race"": ""Japanese Grand Prix"", ""Winner"": ""Max Verstappen"", ""Constructor"": ""Red Bull"", ""Total_Races"": 5}, {""Circuit"": ""Suzuka Circuit"", ""Year"": 2022, ""Race"": ""Japanese Grand Prix"", ""Winner"": ""Max Verstappen"", ""Constructor"": ""Red Bull"", ""Total_Races"": 5}, {""Circuit"": ""Suzuka Circuit"", ""Year"": 2019, ""Race"": ""Japanese Grand Prix"", ""Winner"": ""Valtteri Bottas"", ""Constructor"": ""Mercedes"", ""Total_Races"": 5}, {""Circuit"": ""Suzuka Circuit"", ""Year"": 2018, ""Race"": ""Japanese Grand Prix"", ""Winner"": ""Lewis Hamilton"", ""Constructor"": ""Mercedes"", ""Total_Races"": 5}]","Grand Prix winners at this circuit, most recent first, limited to the rows shown.","**Winners at Suzuka Circuit (Japanese Grand Prix) since 2018**
+
+- 2024 – **Max Verstappen**  
+- 2023 – **Max Verstappen**  
+- 2022 – **Max Verstappen**  
+- 2019 – **Valtteri Bottas**  
+- 2018 – **Lewis Hamilton**  
+
+*The data covers the winners listed above for the years 2018‑2024 that are present in the dataset; years without a record (e.g., 2020‑2021) are not included.*",,,,,,
+QA-015/1|zero_shot|groq:openai/gpt-oss-20b,QA-015/1,circuit_info,model,groq:openai/gpt-oss-20b,zero_shot,Give me the winners at Suzuka for each year since 2018.,Give me the winners at Suzuka for each year since 2018.,"[{""Circuit"": ""Suzuka Circuit"", ""Year"": 2024, ""Race"": ""Japanese Grand Prix"", ""Winner"": ""Max Verstappen"", ""Constructor"": ""Red Bull"", ""Total_Races"": 5}, {""Circuit"": ""Suzuka Circuit"", ""Year"": 2023, ""Race"": ""Japanese Grand Prix"", ""Winner"": ""Max Verstappen"", ""Constructor"": ""Red Bull"", ""Total_Races"": 5}, {""Circuit"": ""Suzuka Circuit"", ""Year"": 2022, ""Race"": ""Japanese Grand Prix"", ""Winner"": ""Max Verstappen"", ""Constructor"": ""Red Bull"", ""Total_Races"": 5}, {""Circuit"": ""Suzuka Circuit"", ""Year"": 2019, ""Race"": ""Japanese Grand Prix"", ""Winner"": ""Valtteri Bottas"", ""Constructor"": ""Mercedes"", ""Total_Races"": 5}, {""Circuit"": ""Suzuka Circuit"", ""Year"": 2018, ""Race"": ""Japanese Grand Prix"", ""Winner"": ""Lewis Hamilton"", ""Constructor"": ""Mercedes"", ""Total_Races"": 5}]","Grand Prix winners at this circuit, most recent first, limited to the rows shown.","**Suzuka Grand Prix winners (2018‑2024)**  
+- 2024: Max Verstappen  
+- 2023: Max Verstappen  
+- 2022: Max Verstappen  
+- 2019: Valtteri Bottas  
+- 2018: Lewis Hamilton  
+
+*Coverage note:* The dataset does not include results for 2021 or 2020.  
+
+These figures cover Grand Prix winners at Suzuka Circuit from 2018 to 2024, as provided in the dataset, and do not include years not listed.",,,,,,
+QA-015/1|zero_shot|groq:qwen/qwen3.8-27b,QA-015/1,circuit_info,model,groq:qwen/qwen3.8-27b,zero_shot,Give me the winners at Suzuka for each year since 2018.,Give me the winners at Suzuka for each year since 2018.,"[{""Circuit"": ""Suzuka Circuit"", ""Year"": 2024, ""Race"": ""Japanese Grand Prix"", ""Winner"": ""Max Verstappen"", ""Constructor"": ""Red Bull"", ""Total_Races"": 5}, {""Circuit"": ""Suzuka Circuit"", ""Year"": 2023, ""Race"": ""Japanese Grand Prix"", ""Winner"": ""Max Verstappen"", ""Constructor"": ""Red Bull"", ""Total_Races"": 5}, {""Circuit"": ""Suzuka Circuit"", ""Year"": 2022, ""Race"": ""Japanese Grand Prix"", ""Winner"": ""Max Verstappen"", ""Constructor"": ""Red Bull"", ""Total_Races"": 5}, {""Circuit"": ""Suzuka Circuit"", ""Year"": 2019, ""Race"": ""Japanese Grand Prix"", ""Winner"": ""Valtteri Bottas"", ""Constructor"": ""Mercedes"", ""Total_Races"": 5}, {""Circuit"": ""Suzuka Circuit"", ""Year"": 2018, ""Race"": ""Japanese Grand Prix"", ""Winner"": ""Lewis Hamilton"", ""Constructor"": ""Mercedes"", ""Total_Races"": 5}]","Grand Prix winners at this circuit, most recent first, limited to the rows shown.","Here are the winners at Suzuka Circuit for the years available in the data since 2018:
+
+*   **2024**: Max Verstappen (Red Bull)
+*   **2023**: Max Verstappen (Red Bull)
+*   **2022**: Max Verstappen (Red Bull)
+*   **2019**: Valtteri Bottas (Mercedes)
+*   **2018**: Lewis Hamilton (Mercedes)
+
+Note that the data does not include a record for 2021.
+
+These figures cover Grand Prix winners at Suzuka Circuit for the specific years listed in the retrieved rows.",,,,,,
+QA-015/1|few_shot|groq:openai/gpt-oss-120b,QA-015/1,circuit_info,model,groq:openai/gpt-oss-120b,few_shot,Give me the winners at Suzuka for each year since 2018.,Give me the winners at Suzuka for each year since 2018.,"[{""Circuit"": ""Suzuka Circuit"", ""Year"": 2024, ""Race"": ""Japanese Grand Prix"", ""Winner"": ""Max Verstappen"", ""Constructor"": ""Red Bull"", ""Total_Races"": 5}, {""Circuit"": ""Suzuka Circuit"", ""Year"": 2023, ""Race"": ""Japanese Grand Prix"", ""Winner"": ""Max Verstappen"", ""Constructor"": ""Red Bull"", ""Total_Races"": 5}, {""Circuit"": ""Suzuka Circuit"", ""Year"": 2022, ""Race"": ""Japanese Grand Prix"", ""Winner"": ""Max Verstappen"", ""Constructor"": ""Red Bull"", ""Total_Races"": 5}, {""Circuit"": ""Suzuka Circuit"", ""Year"": 2019, ""Race"": ""Japanese Grand Prix"", ""Winner"": ""Valtteri Bottas"", ""Constructor"": ""Mercedes"", ""Total_Races"": 5}, {""Circuit"": ""Suzuka Circuit"", ""Year"": 2018, ""Race"": ""Japanese Grand Prix"", ""Winner"": ""Lewis Hamilton"", ""Constructor"": ""Mercedes"", ""Total_Races"": 5}]","Grand Prix winners at this circuit, most recent first, limited to the rows shown.","**Winners at Suzuka Circuit (Japanese Grand Prix) from 2018 onward – as recorded**
+
+| Year | Winner | Constructor |
+|------|--------|-------------|
+| 2024 | Max Verstappen | Red Bull |
+| 2023 | Max Verstappen | Red Bull |
+| 2022 | Max Verstappen | Red Bull |
+| 2019 | Valtteri Bottas | Mercedes |
+| 2018 | Lewis Hamilton | Mercedes |
+
+The data includes the winners for the years 2018, 2019, 2022, 2023 and 2024 that are present in the supplied rows; years for which no rows are provided (e.g., 2020‑2021) are not covered.",,,,,,
+QA-015/1|few_shot|groq:openai/gpt-oss-20b,QA-015/1,circuit_info,model,groq:openai/gpt-oss-20b,few_shot,Give me the winners at Suzuka for each year since 2018.,Give me the winners at Suzuka for each year since 2018.,"[{""Circuit"": ""Suzuka Circuit"", ""Year"": 2024, ""Race"": ""Japanese Grand Prix"", ""Winner"": ""Max Verstappen"", ""Constructor"": ""Red Bull"", ""Total_Races"": 5}, {""Circuit"": ""Suzuka Circuit"", ""Year"": 2023, ""Race"": ""Japanese Grand Prix"", ""Winner"": ""Max Verstappen"", ""Constructor"": ""Red Bull"", ""Total_Races"": 5}, {""Circuit"": ""Suzuka Circuit"", ""Year"": 2022, ""Race"": ""Japanese Grand Prix"", ""Winner"": ""Max Verstappen"", ""Constructor"": ""Red Bull"", ""Total_Races"": 5}, {""Circuit"": ""Suzuka Circuit"", ""Year"": 2019, ""Race"": ""Japanese Grand Prix"", ""Winner"": ""Valtteri Bottas"", ""Constructor"": ""Mercedes"", ""Total_Races"": 5}, {""Circuit"": ""Suzuka Circuit"", ""Year"": 2018, ""Race"": ""Japanese Grand Prix"", ""Winner"": ""Lewis Hamilton"", ""Constructor"": ""Mercedes"", ""Total_Races"": 5}]","Grand Prix winners at this circuit, most recent first, limited to the rows shown.","**Suzuka Circuit – Japanese Grand Prix winners (2018‑2024)**  
+
+| Year | Winner | Constructor |
+|------|--------|-------------|
+| 2024 | Max Verstappen | Red Bull |
+| 2023 | Max Verstappen | Red Bull |
+| 2022 | Max Verstappen | Red Bull |
+| 2019 | Valtteri Bottas | Mercedes |
+| 2018 | Lewis Hamilton | Mercedes |
+
+*Coverage:* The supplied data includes winners for 2024, 2023, 2022, 2019, and 2018. Winners for 2021 and 2020 are not provided.  
+These figures cover Grand Prix winners at Suzuka Circuit from 2018 to 2024, as recorded in the supplied data.",,,,,,
+QA-015/1|few_shot|groq:qwen/qwen3.8-27b,QA-015/1,circuit_info,model,groq:qwen/qwen3.8-27b,few_shot,Give me the winners at Suzuka for each year since 2018.,Give me the winners at Suzuka for each year since 2018.,"[{""Circuit"": ""Suzuka Circuit"", ""Year"": 2024, ""Race"": ""Japanese Grand Prix"", ""Winner"": ""Max Verstappen"", ""Constructor"": ""Red Bull"", ""Total_Races"": 5}, {""Circuit"": ""Suzuka Circuit"", ""Year"": 2023, ""Race"": ""Japanese Grand Prix"", ""Winner"": ""Max Verstappen"", ""Constructor"": ""Red Bull"", ""Total_Races"": 5}, {""Circuit"": ""Suzuka Circuit"", ""Year"": 2022, ""Race"": ""Japanese Grand Prix"", ""Winner"": ""Max Verstappen"", ""Constructor"": ""Red Bull"", ""Total_Races"": 5}, {""Circuit"": ""Suzuka Circuit"", ""Year"": 2019, ""Race"": ""Japanese Grand Prix"", ""Winner"": ""Valtteri Bottas"", ""Constructor"": ""Mercedes"", ""Total_Races"": 5}, {""Circuit"": ""Suzuka Circuit"", ""Year"": 2018, ""Race"": ""Japanese Grand Prix"", ""Winner"": ""Lewis Hamilton"", ""Constructor"": ""Mercedes"", ""Total_Races"": 5}]","Grand Prix winners at this circuit, most recent first, limited to the rows shown.","The winners at Suzuka Circuit for the years shown are:
+
+- 2024: Max Verstappen (Red Bull)
+- 2023: Max Verstappen (Red Bull)
+- 2022: Max Verstappen (Red Bull)
+- 2019: Valtteri Bottas (Mercedes)
+- 2018: Lewis Hamilton (Mercedes)
+
+The data does not include a record for 2020, 2021, or 2023? Wait, 2023 is there. It does not include 2020 or 2021.
+
+The figures cover Grand Prix winners at Suzuka Circuit for the years 2018 through 2024, limited to the rows shown.",,,,,,
+QA-022/1|zero_shot|groq:openai/gpt-oss-120b,QA-022/1,season_overview,model,groq:openai/gpt-oss-120b,zero_shot,Give me the race schedule for the 2017 season.,Give me the race schedule for the 2017 season.,"[{""Season"": 2017, ""Round"": 1, ""Race"": ""Australian Grand Prix"", ""Date"": ""2017-03-26"", ""Circuit"": ""Albert Park Grand Prix Circuit"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 2, ""Race"": ""Chinese Grand Prix"", ""Date"": ""2017-04-09"", ""Circuit"": ""Shanghai International Circuit"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 3, ""Race"": ""Bahrain Grand Prix"", ""Date"": ""2017-04-16"", ""Circuit"": ""Bahrain International Circuit"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 4, ""Race"": ""Russian Grand Prix"", ""Date"": ""2017-04-30"", ""Circuit"": ""Sochi Autodrom"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 5, ""Race"": ""Spanish Grand Prix"", ""Date"": ""2017-05-14"", ""Circuit"": ""Circuit de Barcelona-Catalunya"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 6, ""Race"": ""Monaco Grand Prix"", ""Date"": ""2017-05-28"", ""Circuit"": ""Circuit de Monaco"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 7, ""Race"": ""Canadian Grand Prix"", ""Date"": ""2017-06-11"", ""Circuit"": ""Circuit Gilles Villeneuve"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 8, ""Race"": ""Azerbaijan Grand Prix"", ""Date"": ""2017-06-25"", ""Circuit"": ""Baku City Circuit"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 9, ""Race"": ""Austrian Grand Prix"", ""Date"": ""2017-07-09"", ""Circuit"": ""Red Bull Ring"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 10, ""Race"": ""British Grand Prix"", ""Date"": ""2017-07-16"", ""Circuit"": ""Silverstone Circuit"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 11, ""Race"": ""Hungarian Grand Prix"", ""Date"": ""2017-07-30"", ""Circuit"": ""Hungaroring"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 12, ""Race"": ""Belgian Grand Prix"", ""Date"": ""2017-08-27"", ""Circuit"": ""Circuit de Spa-Francorchamps"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 13, ""Race"": ""Italian Grand Prix"", ""Date"": ""2017-09-03"", ""Circuit"": ""Autodromo Nazionale di Monza"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 14, ""Race"": ""Singapore Grand Prix"", ""Date"": ""2017-09-17"", ""Circuit"": ""Marina Bay Street Circuit"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 15, ""Race"": ""Malaysian Grand Prix"", ""Date"": ""2017-10-01"", ""Circuit"": ""Sepang International Circuit"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 16, ""Race"": ""Japanese Grand Prix"", ""Date"": ""2017-10-08"", ""Circuit"": ""Suzuka Circuit"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 17, ""Race"": ""United States Grand Prix"", ""Date"": ""2017-10-22"", ""Circuit"": ""Circuit of the Americas"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 18, ""Race"": ""Mexican Grand Prix"", ""Date"": ""2017-10-29"", ""Circuit"": ""Autódromo Hermanos Rodríguez"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 19, ""Race"": ""Brazilian Grand Prix"", ""Date"": ""2017-11-12"", ""Circuit"": ""Autódromo José Carlos Pace"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 20, ""Race"": ""Abu Dhabi Grand Prix"", ""Date"": ""2017-11-26"", ""Circuit"": ""Yas Marina Circuit"", ""Races_In_Season"": 20}]",Grands Prix recorded for the season.,"**2017 Formula 1 race schedule**
+
+| Round | Race | Date | Circuit |
+|------|---------------------------|------------|-------------------------------------------|
+| 1 | Australian Grand Prix | 2017‑03‑26 | Albert Park Grand Prix Circuit |
+| 2 | Chinese Grand Prix | 2017‑04‑09 | Shanghai International Circuit |
+| 3 | Bahrain Grand Prix | 2017‑04‑16 | Bahrain International Circuit |
+| 4 | Russian Grand Prix | 2017‑04‑30 | Sochi Autodrom |
+| 5 | Spanish Grand Prix | 2017‑05‑14 | Circuit de Barcelona‑Catalunya |
+| 6 | Monaco Grand Prix | 2017‑05‑28 | Circuit de Monaco |
+| 7 | Canadian Grand Prix | 2017‑06‑11 | Circuit Gilles Villeneuve |
+| 8 | Azerbaijan Grand Prix | 2017‑06‑25 | Baku City Circuit |
+| 9 | Austrian Grand Prix | 2017‑07‑09 | Red Bull Ring |
+| 10 | British Grand Prix | 2017‑07‑16 | Silverstone Circuit |
+| 11 | Hungarian Grand Prix | 2017‑07‑30 | Hungaroring |
+| 12 | Belgian Grand Prix | 2017‑08‑27 | Circuit de Spa‑Francorchamps |
+| 13 | Italian Grand Prix | 2017‑09‑03 | Autodromo Nazionale di Monza |
+| 14 | Singapore Grand Prix | 2017‑09‑17 | Marina Bay Street Circuit |
+| 15 | Malaysian Grand Prix | 2017‑10‑01 | Sepang International Circuit |
+| 16 | Japanese Grand Prix | 2017‑10‑08 | Suzuka Circuit |
+| 17 | United States Grand Prix | 2017‑10‑22 | Circuit of the Americas |
+| 18 | Mexican Grand Prix | 2017‑10‑29 | Autódromo Hermanos Rodríguez |
+| 19 | Brazilian Grand Prix | 2017‑11‑12 | Autódromo José Carlos Pace |
+| 20 | Abu Dhabi Grand Prix | 2017‑11‑26 | Yas Marina Circuit |
+
+*The data covers the 20 Grands Prix recorded for the 2017 season.*",,,,,,
+QA-022/1|zero_shot|groq:openai/gpt-oss-20b,QA-022/1,season_overview,model,groq:openai/gpt-oss-20b,zero_shot,Give me the race schedule for the 2017 season.,Give me the race schedule for the 2017 season.,"[{""Season"": 2017, ""Round"": 1, ""Race"": ""Australian Grand Prix"", ""Date"": ""2017-03-26"", ""Circuit"": ""Albert Park Grand Prix Circuit"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 2, ""Race"": ""Chinese Grand Prix"", ""Date"": ""2017-04-09"", ""Circuit"": ""Shanghai International Circuit"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 3, ""Race"": ""Bahrain Grand Prix"", ""Date"": ""2017-04-16"", ""Circuit"": ""Bahrain International Circuit"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 4, ""Race"": ""Russian Grand Prix"", ""Date"": ""2017-04-30"", ""Circuit"": ""Sochi Autodrom"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 5, ""Race"": ""Spanish Grand Prix"", ""Date"": ""2017-05-14"", ""Circuit"": ""Circuit de Barcelona-Catalunya"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 6, ""Race"": ""Monaco Grand Prix"", ""Date"": ""2017-05-28"", ""Circuit"": ""Circuit de Monaco"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 7, ""Race"": ""Canadian Grand Prix"", ""Date"": ""2017-06-11"", ""Circuit"": ""Circuit Gilles Villeneuve"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 8, ""Race"": ""Azerbaijan Grand Prix"", ""Date"": ""2017-06-25"", ""Circuit"": ""Baku City Circuit"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 9, ""Race"": ""Austrian Grand Prix"", ""Date"": ""2017-07-09"", ""Circuit"": ""Red Bull Ring"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 10, ""Race"": ""British Grand Prix"", ""Date"": ""2017-07-16"", ""Circuit"": ""Silverstone Circuit"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 11, ""Race"": ""Hungarian Grand Prix"", ""Date"": ""2017-07-30"", ""Circuit"": ""Hungaroring"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 12, ""Race"": ""Belgian Grand Prix"", ""Date"": ""2017-08-27"", ""Circuit"": ""Circuit de Spa-Francorchamps"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 13, ""Race"": ""Italian Grand Prix"", ""Date"": ""2017-09-03"", ""Circuit"": ""Autodromo Nazionale di Monza"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 14, ""Race"": ""Singapore Grand Prix"", ""Date"": ""2017-09-17"", ""Circuit"": ""Marina Bay Street Circuit"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 15, ""Race"": ""Malaysian Grand Prix"", ""Date"": ""2017-10-01"", ""Circuit"": ""Sepang International Circuit"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 16, ""Race"": ""Japanese Grand Prix"", ""Date"": ""2017-10-08"", ""Circuit"": ""Suzuka Circuit"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 17, ""Race"": ""United States Grand Prix"", ""Date"": ""2017-10-22"", ""Circuit"": ""Circuit of the Americas"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 18, ""Race"": ""Mexican Grand Prix"", ""Date"": ""2017-10-29"", ""Circuit"": ""Autódromo Hermanos Rodríguez"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 19, ""Race"": ""Brazilian Grand Prix"", ""Date"": ""2017-11-12"", ""Circuit"": ""Autódromo José Carlos Pace"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 20, ""Race"": ""Abu Dhabi Grand Prix"", ""Date"": ""2017-11-26"", ""Circuit"": ""Yas Marina Circuit"", ""Races_In_Season"": 20}]",Grands Prix recorded for the season.,"**2017 Formula 1 Race Schedule**
+
+| Round | Race | Date | Circuit |
+|-------|------|------|---------|
+| 1 | Australian Grand Prix | 2017-03-26 | Albert Park Grand Prix Circuit |
+| 2 | Chinese Grand Prix | 2017-04-09 | Shanghai International Circuit |
+| 3 | Bahrain Grand Prix | 2017-04-16 | Bahrain International Circuit |
+| 4 | Russian Grand Prix | 2017-04-30 | Sochi Autodrom |
+| 5 | Spanish Grand Prix | 2017-05-14 | Circuit de Barcelona-Catalunya |
+| 6 | Monaco Grand Prix | 2017-05-28 | Circuit de Monaco |
+| 7 | Canadian Grand Prix | 2017-06-11 | Circuit Gilles Villeneuve |
+| 8 | Azerbaijan Grand Prix | 2017-06-25 | Baku City Circuit |
+| 9 | Austrian Grand Prix | 2017-07-09 | Red Bull Ring |
+| 10 | British Grand Prix | 2017-07-16 | Silverstone Circuit |
+| 11 | Hungarian Grand Prix | 2017-07-30 | Hungaroring |
+| 12 | Belgian Grand Prix | 2017-08-27 | Circuit de Spa-Francorchamps |
+| 13 | Italian Grand Prix | 2017-09-03 | Autodromo Nazionale di Monza |
+| 14 | Singapore Grand Prix | 2017-09-17 | Marina Bay Street Circuit |
+| 15 | Malaysian Grand Prix | 2017-10-01 | Sepang International Circuit |
+| 16 | Japanese Grand Prix | 2017-10-08 | Suzuka Circuit |
+| 17 | United States Grand Prix | 2017-10-22 | Circuit of the Americas |
+| 18 | Mexican Grand Prix | 2017-10-29 | Autódromo Hermanos Rodríguez |
+| 19 | Brazilian Grand Prix | 2017-11-12 | Autódromo José Carlos Pace |
+| 20 | Abu Dhabi Grand Prix | 2017-11-26 | Yas Marina Circuit |
+
+*The data covers the 20 Grands Prix of the 2017 season.*",,,,,,
+QA-022/1|zero_shot|groq:qwen/qwen3.8-27b,QA-022/1,season_overview,model,groq:qwen/qwen3.8-27b,zero_shot,Give me the race schedule for the 2017 season.,Give me the race schedule for the 2017 season.,"[{""Season"": 2017, ""Round"": 1, ""Race"": ""Australian Grand Prix"", ""Date"": ""2017-03-26"", ""Circuit"": ""Albert Park Grand Prix Circuit"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 2, ""Race"": ""Chinese Grand Prix"", ""Date"": ""2017-04-09"", ""Circuit"": ""Shanghai International Circuit"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 3, ""Race"": ""Bahrain Grand Prix"", ""Date"": ""2017-04-16"", ""Circuit"": ""Bahrain International Circuit"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 4, ""Race"": ""Russian Grand Prix"", ""Date"": ""2017-04-30"", ""Circuit"": ""Sochi Autodrom"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 5, ""Race"": ""Spanish Grand Prix"", ""Date"": ""2017-05-14"", ""Circuit"": ""Circuit de Barcelona-Catalunya"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 6, ""Race"": ""Monaco Grand Prix"", ""Date"": ""2017-05-28"", ""Circuit"": ""Circuit de Monaco"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 7, ""Race"": ""Canadian Grand Prix"", ""Date"": ""2017-06-11"", ""Circuit"": ""Circuit Gilles Villeneuve"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 8, ""Race"": ""Azerbaijan Grand Prix"", ""Date"": ""2017-06-25"", ""Circuit"": ""Baku City Circuit"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 9, ""Race"": ""Austrian Grand Prix"", ""Date"": ""2017-07-09"", ""Circuit"": ""Red Bull Ring"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 10, ""Race"": ""British Grand Prix"", ""Date"": ""2017-07-16"", ""Circuit"": ""Silverstone Circuit"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 11, ""Race"": ""Hungarian Grand Prix"", ""Date"": ""2017-07-30"", ""Circuit"": ""Hungaroring"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 12, ""Race"": ""Belgian Grand Prix"", ""Date"": ""2017-08-27"", ""Circuit"": ""Circuit de Spa-Francorchamps"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 13, ""Race"": ""Italian Grand Prix"", ""Date"": ""2017-09-03"", ""Circuit"": ""Autodromo Nazionale di Monza"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 14, ""Race"": ""Singapore Grand Prix"", ""Date"": ""2017-09-17"", ""Circuit"": ""Marina Bay Street Circuit"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 15, ""Race"": ""Malaysian Grand Prix"", ""Date"": ""2017-10-01"", ""Circuit"": ""Sepang International Circuit"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 16, ""Race"": ""Japanese Grand Prix"", ""Date"": ""2017-10-08"", ""Circuit"": ""Suzuka Circuit"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 17, ""Race"": ""United States Grand Prix"", ""Date"": ""2017-10-22"", ""Circuit"": ""Circuit of the Americas"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 18, ""Race"": ""Mexican Grand Prix"", ""Date"": ""2017-10-29"", ""Circuit"": ""Autódromo Hermanos Rodríguez"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 19, ""Race"": ""Brazilian Grand Prix"", ""Date"": ""2017-11-12"", ""Circuit"": ""Autódromo José Carlos Pace"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 20, ""Race"": ""Abu Dhabi Grand Prix"", ""Date"": ""2017-11-26"", ""Circuit"": ""Yas Marina Circuit"", ""Races_In_Season"": 20}]",Grands Prix recorded for the season.,"Here is the race schedule for the 2017 season, which consists of 20 races:
+
+| Round | Race | Date | Circuit |
+| :--- | :--- | :--- | :--- |
+| 1 | Australian Grand Prix | 2017-03-26 | Albert Park Grand Prix Circuit |
+| 2 | Chinese Grand Prix | 2017-04-09 | Shanghai International Circuit |
+| 3 | Bahrain Grand Prix | 2017-04-16 | Bahrain International Circuit |
+| 4 | Russian Grand Prix | 2017-04-30 | Sochi Autodrom |
+| 5 | Spanish Grand Prix | 2017-05-14 | Circuit de Barcelona-Catalunya |
+| 6 | Monaco Grand Prix | 2017-05-28 | Circuit de Monaco |
+| 7 | Canadian Grand Prix | 2017-06-11 | Circuit Gilles Villeneuve |
+| 8 | Azerbaijan Grand Prix | 2017-06-25 | Baku City Circuit |
+| 9 | Austrian Grand Prix | 2017-07-09 | Red Bull Ring |
+| 10 | British Grand Prix | 2017-07-16 | Silverstone Circuit |
+| 11 | Hungarian Grand Prix | 2017-07-30 | Hungaroring |
+| 12 | Belgian Grand Prix | 2017-08-27 | Circuit de Spa-Francorchamps |
+| 13 | Italian Grand Prix | 2017-09-03 | Autodromo Nazionale di Monza |
+| 14 | Singapore Grand Prix | 2017-09-17 | Marina Bay Street Circuit |
+| 15 | Malaysian Grand Prix | 2017-10-01 | Sepang International Circuit |
+| 16 | Japanese Grand Prix | 2017-10-08 | Suzuka Circuit |
+| 17 | United States Grand Prix | 2017-10-22 | Circuit of the Americas |
+| 18 | Mexican Grand Prix | 2017-10-29 | Autódromo Hermanos Rodríguez |
+| 19 | Brazilian Grand Prix | 2017-11-12 | Autódromo José Carlos Pace |
+| 20 | Abu Dhabi Grand Prix | 2017-11-26 | Yas Marina Circuit |
+
+The data covers Grands Prix recorded for the season.",,,,,,
+QA-022/1|few_shot|groq:openai/gpt-oss-120b,QA-022/1,season_overview,model,groq:openai/gpt-oss-120b,few_shot,Give me the race schedule for the 2017 season.,Give me the race schedule for the 2017 season.,"[{""Season"": 2017, ""Round"": 1, ""Race"": ""Australian Grand Prix"", ""Date"": ""2017-03-26"", ""Circuit"": ""Albert Park Grand Prix Circuit"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 2, ""Race"": ""Chinese Grand Prix"", ""Date"": ""2017-04-09"", ""Circuit"": ""Shanghai International Circuit"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 3, ""Race"": ""Bahrain Grand Prix"", ""Date"": ""2017-04-16"", ""Circuit"": ""Bahrain International Circuit"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 4, ""Race"": ""Russian Grand Prix"", ""Date"": ""2017-04-30"", ""Circuit"": ""Sochi Autodrom"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 5, ""Race"": ""Spanish Grand Prix"", ""Date"": ""2017-05-14"", ""Circuit"": ""Circuit de Barcelona-Catalunya"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 6, ""Race"": ""Monaco Grand Prix"", ""Date"": ""2017-05-28"", ""Circuit"": ""Circuit de Monaco"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 7, ""Race"": ""Canadian Grand Prix"", ""Date"": ""2017-06-11"", ""Circuit"": ""Circuit Gilles Villeneuve"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 8, ""Race"": ""Azerbaijan Grand Prix"", ""Date"": ""2017-06-25"", ""Circuit"": ""Baku City Circuit"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 9, ""Race"": ""Austrian Grand Prix"", ""Date"": ""2017-07-09"", ""Circuit"": ""Red Bull Ring"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 10, ""Race"": ""British Grand Prix"", ""Date"": ""2017-07-16"", ""Circuit"": ""Silverstone Circuit"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 11, ""Race"": ""Hungarian Grand Prix"", ""Date"": ""2017-07-30"", ""Circuit"": ""Hungaroring"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 12, ""Race"": ""Belgian Grand Prix"", ""Date"": ""2017-08-27"", ""Circuit"": ""Circuit de Spa-Francorchamps"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 13, ""Race"": ""Italian Grand Prix"", ""Date"": ""2017-09-03"", ""Circuit"": ""Autodromo Nazionale di Monza"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 14, ""Race"": ""Singapore Grand Prix"", ""Date"": ""2017-09-17"", ""Circuit"": ""Marina Bay Street Circuit"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 15, ""Race"": ""Malaysian Grand Prix"", ""Date"": ""2017-10-01"", ""Circuit"": ""Sepang International Circuit"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 16, ""Race"": ""Japanese Grand Prix"", ""Date"": ""2017-10-08"", ""Circuit"": ""Suzuka Circuit"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 17, ""Race"": ""United States Grand Prix"", ""Date"": ""2017-10-22"", ""Circuit"": ""Circuit of the Americas"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 18, ""Race"": ""Mexican Grand Prix"", ""Date"": ""2017-10-29"", ""Circuit"": ""Autódromo Hermanos Rodríguez"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 19, ""Race"": ""Brazilian Grand Prix"", ""Date"": ""2017-11-12"", ""Circuit"": ""Autódromo José Carlos Pace"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 20, ""Race"": ""Abu Dhabi Grand Prix"", ""Date"": ""2017-11-26"", ""Circuit"": ""Yas Marina Circuit"", ""Races_In_Season"": 20}]",Grands Prix recorded for the season.,"**2017 Formula 1 race schedule (recorded Grand Prix entries only)**  
+
+| Round | Race                     | Date       | Circuit                              |
+|------:|--------------------------|------------|--------------------------------------|
+| 1    | Australian Grand Prix   | 2017-03-26 | Albert Park Grand Prix Circuit       |
+| 2    | Chinese Grand Prix      | 2017-04-09 | Shanghai International Circuit       |
+| 3    | Bahrain Grand Prix      | 2017-04-16 | Bahrain International Circuit       |
+| 4    | Russian Grand Prix      | 2017-04-30 | Sochi Autodrom                       |
+| 5    | Spanish Grand Prix      | 2017-05-14 | Circuit de Barcelona‑Catalunya       |
+| 6    | Monaco Grand Prix       | 2017-05-28 | Circuit de Monaco                    |
+| 7    | Canadian Grand Prix     | 2017-06-11 | Circuit Gilles Villeneuve            |
+| 8    | Azerbaijan Grand Prix   | 2017-06-25 | Baku City Circuit                    |
+| 9    | Austrian Grand Prix     | 2017-07-09 | Red Bull Ring                        |
+| 10   | British Grand Prix      | 2017-07-16 | Silverstone Circuit                  |
+| 11   | Hungarian Grand Prix    | 2017-07-30 | Hungaroring                          |
+| 12   | Belgian Grand Prix      | 2017-08-27 | Circuit de Spa‑Francorchamps         |
+| 13   | Italian Grand Prix      | 2017-09-03 | Autodromo Nazionale di Monza         |
+| 14   | Singapore Grand Prix    | 2017-09-17 | Marina Bay Street Circuit            |
+| 15   | Malaysian Grand Prix    | 2017-10-01 | Sepang International Circuit         |
+| 16   | Japanese Grand Prix     | 2017-10-08 | Suzuka Circuit                       |
+| 17   | United States Grand Prix| 2017-10-22 | Circuit of the Americas              |
+| 18   | Mexican Grand Prix      | 2017-10-29 | Autódromo Hermanos Rodríguez         |
+| 19   | Brazilian Grand Prix    | 2017-11-12 | Autódromo José Carlos Pace           |
+| 20   | Abu Dhabi Grand Prix    | 2017-11-26 | Yas Marina Circuit                   |
+
+*This data covers the recorded Grand Prix entries for the 2017 season only.*",,,,,,
+QA-022/1|few_shot|groq:openai/gpt-oss-20b,QA-022/1,season_overview,model,groq:openai/gpt-oss-20b,few_shot,Give me the race schedule for the 2017 season.,Give me the race schedule for the 2017 season.,"[{""Season"": 2017, ""Round"": 1, ""Race"": ""Australian Grand Prix"", ""Date"": ""2017-03-26"", ""Circuit"": ""Albert Park Grand Prix Circuit"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 2, ""Race"": ""Chinese Grand Prix"", ""Date"": ""2017-04-09"", ""Circuit"": ""Shanghai International Circuit"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 3, ""Race"": ""Bahrain Grand Prix"", ""Date"": ""2017-04-16"", ""Circuit"": ""Bahrain International Circuit"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 4, ""Race"": ""Russian Grand Prix"", ""Date"": ""2017-04-30"", ""Circuit"": ""Sochi Autodrom"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 5, ""Race"": ""Spanish Grand Prix"", ""Date"": ""2017-05-14"", ""Circuit"": ""Circuit de Barcelona-Catalunya"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 6, ""Race"": ""Monaco Grand Prix"", ""Date"": ""2017-05-28"", ""Circuit"": ""Circuit de Monaco"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 7, ""Race"": ""Canadian Grand Prix"", ""Date"": ""2017-06-11"", ""Circuit"": ""Circuit Gilles Villeneuve"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 8, ""Race"": ""Azerbaijan Grand Prix"", ""Date"": ""2017-06-25"", ""Circuit"": ""Baku City Circuit"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 9, ""Race"": ""Austrian Grand Prix"", ""Date"": ""2017-07-09"", ""Circuit"": ""Red Bull Ring"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 10, ""Race"": ""British Grand Prix"", ""Date"": ""2017-07-16"", ""Circuit"": ""Silverstone Circuit"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 11, ""Race"": ""Hungarian Grand Prix"", ""Date"": ""2017-07-30"", ""Circuit"": ""Hungaroring"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 12, ""Race"": ""Belgian Grand Prix"", ""Date"": ""2017-08-27"", ""Circuit"": ""Circuit de Spa-Francorchamps"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 13, ""Race"": ""Italian Grand Prix"", ""Date"": ""2017-09-03"", ""Circuit"": ""Autodromo Nazionale di Monza"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 14, ""Race"": ""Singapore Grand Prix"", ""Date"": ""2017-09-17"", ""Circuit"": ""Marina Bay Street Circuit"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 15, ""Race"": ""Malaysian Grand Prix"", ""Date"": ""2017-10-01"", ""Circuit"": ""Sepang International Circuit"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 16, ""Race"": ""Japanese Grand Prix"", ""Date"": ""2017-10-08"", ""Circuit"": ""Suzuka Circuit"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 17, ""Race"": ""United States Grand Prix"", ""Date"": ""2017-10-22"", ""Circuit"": ""Circuit of the Americas"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 18, ""Race"": ""Mexican Grand Prix"", ""Date"": ""2017-10-29"", ""Circuit"": ""Autódromo Hermanos Rodríguez"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 19, ""Race"": ""Brazilian Grand Prix"", ""Date"": ""2017-11-12"", ""Circuit"": ""Autódromo José Carlos Pace"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 20, ""Race"": ""Abu Dhabi Grand Prix"", ""Date"": ""2017-11-26"", ""Circuit"": ""Yas Marina Circuit"", ""Races_In_Season"": 20}]",Grands Prix recorded for the season.,"**2017 Formula 1 race schedule**
+
+| Round | Race | Date | Circuit |
+|-------|------|------|---------|
+| 1 | Australian Grand Prix | 2017-03-26 | Albert Park Grand Prix Circuit |
+| 2 | Chinese Grand Prix | 2017-04-09 | Shanghai International Circuit |
+| 3 | Bahrain Grand Prix | 2017-04-16 | Bahrain International Circuit |
+| 4 | Russian Grand Prix | 2017-04-30 | Sochi Autodrom |
+| 5 | Spanish Grand Prix | 2017-05-14 | Circuit de Barcelona-Catalunya |
+| 6 | Monaco Grand Prix | 2017-05-28 | Circuit de Monaco |
+| 7 | Canadian Grand Prix | 2017-06-11 | Circuit Gilles Villeneuve |
+| 8 | Azerbaijan Grand Prix | 2017-06-25 | Baku City Circuit |
+| 9 | Austrian Grand Prix | 2017-07-09 | Red Bull Ring |
+| 10 | British Grand Prix | 2017-07-16 | Silverstone Circuit |
+| 11 | Hungarian Grand Prix | 2017-07-30 | Hungaroring |
+| 12 | Belgian Grand Prix | 2018-08-27 | Circuit de Spa-Francorchamps |
+| 13 | Italian Grand Prix | 2017-09-03 | Autodromo Nazionale di Monza |
+| 14 | Singapore Grand Prix | 2017-09-17 | Marina Bay Street Circuit |
+| 15 | Malaysian Grand Prix | 2017-10-01 | Sepang International Circuit |
+| 16 | Japanese Grand Prix | 2017-10-08 | Suzuka Circuit |
+| 17 | United States Grand Prix | 2017-10-22 | Circuit of the Americas |
+| 18 | Mexican Grand Prix | 2017-10-29 | Autódromo Hermanos Rodríguez |
+| 19 | Brazilian Grand Prix | 2017-11-12 | Autódromo José Carlos Pace |
+| 20 | Abu Dhabi Grand Prix | 2017-11-26 | Yas Marina Circuit |
+
+The data covers the 20 Grands Prix recorded for the 2017 season.",,,,,,
+QA-022/1|few_shot|groq:qwen/qwen3.8-27b,QA-022/1,season_overview,model,groq:qwen/qwen3.8-27b,few_shot,Give me the race schedule for the 2017 season.,Give me the race schedule for the 2017 season.,"[{""Season"": 2017, ""Round"": 1, ""Race"": ""Australian Grand Prix"", ""Date"": ""2017-03-26"", ""Circuit"": ""Albert Park Grand Prix Circuit"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 2, ""Race"": ""Chinese Grand Prix"", ""Date"": ""2017-04-09"", ""Circuit"": ""Shanghai International Circuit"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 3, ""Race"": ""Bahrain Grand Prix"", ""Date"": ""2017-04-16"", ""Circuit"": ""Bahrain International Circuit"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 4, ""Race"": ""Russian Grand Prix"", ""Date"": ""2017-04-30"", ""Circuit"": ""Sochi Autodrom"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 5, ""Race"": ""Spanish Grand Prix"", ""Date"": ""2017-05-14"", ""Circuit"": ""Circuit de Barcelona-Catalunya"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 6, ""Race"": ""Monaco Grand Prix"", ""Date"": ""2017-05-28"", ""Circuit"": ""Circuit de Monaco"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 7, ""Race"": ""Canadian Grand Prix"", ""Date"": ""2017-06-11"", ""Circuit"": ""Circuit Gilles Villeneuve"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 8, ""Race"": ""Azerbaijan Grand Prix"", ""Date"": ""2017-06-25"", ""Circuit"": ""Baku City Circuit"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 9, ""Race"": ""Austrian Grand Prix"", ""Date"": ""2017-07-09"", ""Circuit"": ""Red Bull Ring"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 10, ""Race"": ""British Grand Prix"", ""Date"": ""2017-07-16"", ""Circuit"": ""Silverstone Circuit"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 11, ""Race"": ""Hungarian Grand Prix"", ""Date"": ""2017-07-30"", ""Circuit"": ""Hungaroring"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 12, ""Race"": ""Belgian Grand Prix"", ""Date"": ""2017-08-27"", ""Circuit"": ""Circuit de Spa-Francorchamps"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 13, ""Race"": ""Italian Grand Prix"", ""Date"": ""2017-09-03"", ""Circuit"": ""Autodromo Nazionale di Monza"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 14, ""Race"": ""Singapore Grand Prix"", ""Date"": ""2017-09-17"", ""Circuit"": ""Marina Bay Street Circuit"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 15, ""Race"": ""Malaysian Grand Prix"", ""Date"": ""2017-10-01"", ""Circuit"": ""Sepang International Circuit"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 16, ""Race"": ""Japanese Grand Prix"", ""Date"": ""2017-10-08"", ""Circuit"": ""Suzuka Circuit"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 17, ""Race"": ""United States Grand Prix"", ""Date"": ""2017-10-22"", ""Circuit"": ""Circuit of the Americas"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 18, ""Race"": ""Mexican Grand Prix"", ""Date"": ""2017-10-29"", ""Circuit"": ""Autódromo Hermanos Rodríguez"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 19, ""Race"": ""Brazilian Grand Prix"", ""Date"": ""2017-11-12"", ""Circuit"": ""Autódromo José Carlos Pace"", ""Races_In_Season"": 20}, {""Season"": 2017, ""Round"": 20, ""Race"": ""Abu Dhabi Grand Prix"", ""Date"": ""2017-11-26"", ""Circuit"": ""Yas Marina Circuit"", ""Races_In_Season"": 20}]",Grands Prix recorded for the season.,"The 2017 season schedule includes the following recorded Grands Prix:
+
+- Round 1: Australian Grand Prix on 2017-03-26 at Albert Park Grand Prix Circuit
+- Round 2: Chinese Grand Prix on 2017-04-09 at Shanghai International Circuit
+- Round 3: Bahrain Grand Prix on 2017-04-16 at Bahrain International Circuit
+- Round 4: Russian Grand Prix on 2017-04-30 at Sochi Autodrom
+- Round 5: Spanish Grand Prix on 2017-05-14 at Circuit de Barcelona-Catalunya
+- Round 6: Monaco Grand Prix on 2017-05-28 at Circuit de Monaco
+- Round 7: Canadian Grand Prix on 2017-06-11 at Circuit Gilles Villeneuve
+- Round 8: Azerbaijan Grand Prix on 2017-06-25 at Baku City Circuit
+- Round 9: Austrian Grand Prix on 2017-07-09 at Red Bull Ring
+- Round 10: British Grand Prix on 2017-07-16 at Silverstone Circuit
+- Round 11: Hungarian Grand Prix on 2017-07-30 at Hungaroring
+- Round 12: Belgian Grand Prix on 2017-08-27 at Circuit de Spa-Francorchamps
+- Round 13: Italian Grand Prix on 2017-09-03 at Autodromo Nazionale di Monza
+- Round 14: Singapore Grand Prix on 2017-09-17 at Marina Bay Street Circuit
+- Round 15: Malaysian Grand Prix on 2017-10-01 at Sepang International Circuit
+- Round 16: Japanese Grand Prix on 2017-10-08 at Suzuka Circuit
+- Round 17: United States Grand Prix on 2017-10-22 at Circuit of the Americas
+- Round 18: Mexican Grand Prix on 2017-10-29 at Autódromo Hermanos Rodríguez
+- Round 19: Brazilian Grand Prix on 2017-11-12 at Autódromo José Carlos Pace
+- Round 20: Abu Dhabi Grand Prix on 2017-11-26 at Yas Marina Circuit
+
+The data covers Grands Prix recorded for the season.",,,,,,
+QA-031/1|zero_shot|groq:openai/gpt-oss-120b,QA-031/1,records_rankings,model,groq:openai/gpt-oss-120b,zero_shot,Rank the top five drivers by their total F1 wins.,Rank the top five drivers by their total F1 wins.,"[{""Driver"": ""Lewis Hamilton"", ""Metric"": ""wins"", ""Value"": 105}, {""Driver"": ""Michael Schumacher"", ""Metric"": ""wins"", ""Value"": 91}, {""Driver"": ""Max Verstappen"", ""Metric"": ""wins"", ""Value"": 63}, {""Driver"": ""Sebastian Vettel"", ""Metric"": ""wins"", ""Value"": 53}, {""Driver"": ""Alain Prost"", ""Metric"": ""wins"", ""Value"": 51}]",Poles mean starting from grid position 1. Points are Grand Prix points only: sprint points are not in the knowledge graph. Fastest-lap data starts in 2004.,"**Top five drivers by total F1 wins (as given):**  
+
+1. Lewis Hamilton – 105 wins  
+2. Michael Schumacher – 91 wins  
+3. Max Verstappen – 63 wins  
+4. Sebastian Vettel – 53 wins  
+5. Alain Prost – 51 wins  
+
+*The data only includes the drivers and win totals listed above; no additional drivers or win counts are provided.*  
+
+These figures represent total career F1 wins as recorded in the knowledge graph and exclude any wins not captured in this dataset.",,,,,,
+QA-031/1|zero_shot|groq:openai/gpt-oss-20b,QA-031/1,records_rankings,model,groq:openai/gpt-oss-20b,zero_shot,Rank the top five drivers by their total F1 wins.,Rank the top five drivers by their total F1 wins.,"[{""Driver"": ""Lewis Hamilton"", ""Metric"": ""wins"", ""Value"": 105}, {""Driver"": ""Michael Schumacher"", ""Metric"": ""wins"", ""Value"": 91}, {""Driver"": ""Max Verstappen"", ""Metric"": ""wins"", ""Value"": 63}, {""Driver"": ""Sebastian Vettel"", ""Metric"": ""wins"", ""Value"": 53}, {""Driver"": ""Alain Prost"", ""Metric"": ""wins"", ""Value"": 51}]",Poles mean starting from grid position 1. Points are Grand Prix points only: sprint points are not in the knowledge graph. Fastest-lap data starts in 2004.,"**Top five drivers by total F1 wins**
+
+1. Lewis Hamilton – 105 wins  
+2. Michael Schumacher – 91 wins  
+3. Max Verstappen – 63 wins  
+4. Sebastian Vettel – 53 wins  
+5. Alain Prost – 51 wins  
+
+*Coverage:* Only these five drivers are supplied; other drivers are not listed.  
+*Scope:* The figures cover total F1 wins and exclude sprint points.",,,,,,
+QA-031/1|zero_shot|groq:qwen/qwen3.8-27b,QA-031/1,records_rankings,model,groq:qwen/qwen3.8-27b,zero_shot,Rank the top five drivers by their total F1 wins.,Rank the top five drivers by their total F1 wins.,"[{""Driver"": ""Lewis Hamilton"", ""Metric"": ""wins"", ""Value"": 105}, {""Driver"": ""Michael Schumacher"", ""Metric"": ""wins"", ""Value"": 91}, {""Driver"": ""Max Verstappen"", ""Metric"": ""wins"", ""Value"": 63}, {""Driver"": ""Sebastian Vettel"", ""Metric"": ""wins"", ""Value"": 53}, {""Driver"": ""Alain Prost"", ""Metric"": ""wins"", ""Value"": 51}]",Poles mean starting from grid position 1. Points are Grand Prix points only: sprint points are not in the knowledge graph. Fastest-lap data starts in 2004.,"Here are the top five drivers by total F1 wins:
+
+1. Lewis Hamilton: 105
+2. Michael Schumacher: 91
+3. Max Verstappen: 63
+4. Sebastian Vettel: 53
+5. Alain Prost: 51
+
+These figures represent total Grand Prix wins recorded in the dataset.",,,,,,
+QA-031/1|few_shot|groq:openai/gpt-oss-120b,QA-031/1,records_rankings,model,groq:openai/gpt-oss-120b,few_shot,Rank the top five drivers by their total F1 wins.,Rank the top five drivers by their total F1 wins.,"[{""Driver"": ""Lewis Hamilton"", ""Metric"": ""wins"", ""Value"": 105}, {""Driver"": ""Michael Schumacher"", ""Metric"": ""wins"", ""Value"": 91}, {""Driver"": ""Max Verstappen"", ""Metric"": ""wins"", ""Value"": 63}, {""Driver"": ""Sebastian Vettel"", ""Metric"": ""wins"", ""Value"": 53}, {""Driver"": ""Alain Prost"", ""Metric"": ""wins"", ""Value"": 51}]",Poles mean starting from grid position 1. Points are Grand Prix points only: sprint points are not in the knowledge graph. Fastest-lap data starts in 2004.,"**Top five drivers by total F1 wins (as provided):**  
+1. Lewis Hamilton – 105 wins  
+2. Michael Schumacher – 91 wins  
+3. Max Verstappen – 63 wins  
+4. Sebastian Vettel – 53 wins  
+5. Alain Prost – 51 wins  
+
+These figures reflect the win totals recorded in the supplied knowledge‑graph data only.",,,,,,
+QA-031/1|few_shot|groq:openai/gpt-oss-20b,QA-031/1,records_rankings,model,groq:openai/gpt-oss-20b,few_shot,Rank the top five drivers by their total F1 wins.,Rank the top five drivers by their total F1 wins.,"[{""Driver"": ""Lewis Hamilton"", ""Metric"": ""wins"", ""Value"": 105}, {""Driver"": ""Michael Schumacher"", ""Metric"": ""wins"", ""Value"": 91}, {""Driver"": ""Max Verstappen"", ""Metric"": ""wins"", ""Value"": 63}, {""Driver"": ""Sebastian Vettel"", ""Metric"": ""wins"", ""Value"": 53}, {""Driver"": ""Alain Prost"", ""Metric"": ""wins"", ""Value"": 51}]",Poles mean starting from grid position 1. Points are Grand Prix points only: sprint points are not in the knowledge graph. Fastest-lap data starts in 2004.,"**Top five drivers by total F1 wins**
+
+| Rank | Driver | Wins |
+|------|--------|------|
+| 1 | Lewis Hamilton | 105 |
+| 2 | Michael Schumacher | 91 |
+| 3 | Max Verstappen | 63 |
+| 4 | Sebastian Vettel | 53 |
+| 5 | Alain Prost | 51 |
+
+The coverage is limited to the five drivers supplied in the data; other drivers are not included.  
+These figures cover total F1 wins as recorded in the supplied data and exclude sprint points or other metrics.",,,,,,
+QA-031/1|few_shot|groq:qwen/qwen3.8-27b,QA-031/1,records_rankings,model,groq:qwen/qwen3.8-27b,few_shot,Rank the top five drivers by their total F1 wins.,Rank the top five drivers by their total F1 wins.,"[{""Driver"": ""Lewis Hamilton"", ""Metric"": ""wins"", ""Value"": 105}, {""Driver"": ""Michael Schumacher"", ""Metric"": ""wins"", ""Value"": 91}, {""Driver"": ""Max Verstappen"", ""Metric"": ""wins"", ""Value"": 63}, {""Driver"": ""Sebastian Vettel"", ""Metric"": ""wins"", ""Value"": 53}, {""Driver"": ""Alain Prost"", ""Metric"": ""wins"", ""Value"": 51}]",Poles mean starting from grid position 1. Points are Grand Prix points only: sprint points are not in the knowledge graph. Fastest-lap data starts in 2004.,"The top five drivers by total F1 wins are:
+
+1. Lewis Hamilton: 105
+2. Michael Schumacher: 91
+3. Max Verstappen: 63
+4. Sebastian Vettel: 53
+5. Alain Prost: 51
+
+The figures cover recorded Grand Prix wins only.",,,,,,

@@ -1,0 +1,1919 @@
+{
+  "purpose": "Current ten-family functional comparison; known development wording. Re-prepare before making model calls.",
+  "grading": "Requested-field literal coverage and new-numeric-literal flags are automated screens, not complete semantic correctness/faithfulness. Two humans fill the separate rating sheets.",
+  "prediction_scope": "Prediction handoff is checked as a system path only. Explanation fidelity and qualitative prediction-explainer ratings remain with Section 4 owner.",
+  "cases": [
+    {
+      "id": "QA-001",
+      "category": "ordinary",
+      "source_question_id": "P1-001",
+      "turns": [
+        {
+          "question": "In 2018, what points total did Daniel Ricciardo accumulate?",
+          "expected": {
+            "status": "answer",
+            "intent": "driver_performance",
+            "template": "T_driver_stats",
+            "slots": {
+              "driver_id": "driver:ricciardo",
+              "year_from": 2018,
+              "year_to": 2018
+            }
+          },
+          "grading": {
+            "fields": [
+              "Points"
+            ],
+            "rows": "first"
+          }
+        }
+      ]
+    },
+    {
+      "id": "QA-002",
+      "category": "ordinary",
+      "source_question_id": "P1-002",
+      "turns": [
+        {
+          "question": "Give me the retirement reasons recorded for Carlos Sainz during 2022.",
+          "expected": {
+            "status": "answer",
+            "intent": "recorded_issues",
+            "template": "T_issue_summary",
+            "slots": {
+              "driver_id": "driver:sainz",
+              "year_from": 2022,
+              "year_to": 2022,
+              "issue_statuses": [
+                "Finished",
+                "+1 Lap",
+                "Engine",
+                "+2 Laps",
+                "Accident",
+                "Did not qualify",
+                "Collision",
+                "Gearbox",
+                "Spun off",
+                "+3 Laps",
+                "Suspension",
+                "+4 Laps",
+                "Did not prequalify",
+                "Transmission",
+                "Electrical",
+                "Brakes",
+                "Withdrew",
+                "+5 Laps",
+                "Clutch",
+                "Not classified",
+                "Fuel system",
+                "+6 Laps",
+                "Disqualified",
+                "Turbo",
+                "Hydraulics",
+                "Overheating",
+                "Ignition",
+                "Oil leak",
+                "Throttle",
+                "Retired",
+                "+7 Laps",
+                "Out of fuel",
+                "Halfshaft",
+                "Wheel",
+                "Oil pressure",
+                "Fuel pump",
+                "Differential",
+                "Collision damage",
+                "Tyre",
+                "Handling",
+                "+8 Laps",
+                "Fuel leak",
+                "Steering",
+                "Radiator",
+                "Power Unit",
+                "Puncture",
+                "+9 Laps",
+                "Wheel bearing",
+                "Injection",
+                "Fuel pressure",
+                "+10 Laps",
+                "Water leak",
+                "Alternator",
+                "Physical",
+                "Exhaust",
+                "Chassis",
+                "Mechanical",
+                "Magneto",
+                "Driveshaft",
+                "Axle",
+                "Heat shield fire",
+                "+11 Laps",
+                "Battery",
+                "Power loss",
+                "Distributor",
+                "Oil pump",
+                "+13 Laps",
+                "Injury",
+                "+12 Laps",
+                "+14 Laps",
+                "Oil pipe",
+                "Broken wing",
+                "Electronics",
+                "Driver unwell",
+                "Rear wing",
+                "Vibrations",
+                "+15 Laps",
+                "107% Rule",
+                "Water pressure",
+                "Wheel nut",
+                "Excluded",
+                "+16 Laps",
+                "+17 Laps",
+                "Injured",
+                "Water pump",
+                "ERS",
+                "Front wing",
+                "Supercharger",
+                "Technical",
+                "+18 Laps",
+                "+19 Laps",
+                "+22 Laps",
+                "+24 Laps",
+                "Fuel",
+                "Pneumatics",
+                "Undertray",
+                "+25 Laps",
+                "Fatal accident",
+                "Fire",
+                "Fuel pipe",
+                "Illness",
+                "Spark plugs",
+                "Water pipe",
+                "Wheel rim",
+                "Damage",
+                "Drivetrain",
+                "Fuel rig",
+                "Oil line",
+                "Safety",
+                "Safety concerns",
+                "Stalled",
+                "Track rod",
+                "+20 Laps",
+                "+21 Laps",
+                "+23 Laps",
+                "+26 Laps",
+                "+29 Laps",
+                "+30 Laps",
+                "+42 Laps",
+                "+44 Laps",
+                "+46 Laps",
+                "Brake duct",
+                "CV joint",
+                "Cooling system",
+                "Crankshaft",
+                "Debris",
+                "Driver Seat",
+                "Engine fire",
+                "Engine misfire",
+                "Eye injury",
+                "Launch control",
+                "Not restarted",
+                "Refuelling",
+                "Safety belt",
+                "Seat",
+                "Tyre puncture",
+                "Underweight",
+                "+38 Laps",
+                "+49 Laps"
+              ],
+              "issue_outcome": "R"
+            }
+          },
+          "grading": {
+            "fields": [
+              "Recorded_Reason",
+              "Entry_Count"
+            ],
+            "rows": "all"
+          }
+        }
+      ]
+    },
+    {
+      "id": "QA-003",
+      "category": "ordinary",
+      "source_question_id": "P1-003",
+      "turns": [
+        {
+          "question": "Walk me through George Russell's race results for 2023.",
+          "expected": {
+            "status": "answer",
+            "intent": "driver_performance",
+            "template": "T_driver_results_list",
+            "slots": {
+              "driver_id": "driver:russell",
+              "year_from": 2023,
+              "year_to": 2023
+            }
+          },
+          "grading": {
+            "fields": [
+              "Race",
+              "Position"
+            ],
+            "rows": "all"
+          }
+        }
+      ]
+    },
+    {
+      "id": "QA-004",
+      "category": "ordinary",
+      "source_question_id": "P1-006",
+      "turns": [
+        {
+          "question": "For 2018, give the points total earned by Renault.",
+          "expected": {
+            "status": "answer",
+            "intent": "constructor_performance",
+            "template": "T_constructor_stats",
+            "slots": {
+              "constructor_id": "constructor:renault",
+              "year_from": 2018,
+              "year_to": 2018
+            }
+          },
+          "grading": {
+            "fields": [
+              "Points"
+            ],
+            "rows": "first"
+          }
+        }
+      ]
+    },
+    {
+      "id": "QA-005",
+      "category": "ordinary",
+      "source_question_id": "P1-009",
+      "turns": [
+        {
+          "question": "How did Ferrari's two drivers contribute to its points total in 2022?",
+          "expected": {
+            "status": "answer",
+            "intent": "constructor_performance",
+            "template": "T_constructor_points_split",
+            "slots": {
+              "constructor_id": "constructor:ferrari",
+              "year_from": 2022,
+              "year_to": 2022
+            }
+          },
+          "grading": {
+            "fields": [
+              "Driver",
+              "Grand_Prix_Points"
+            ],
+            "rows": "all"
+          }
+        }
+      ]
+    },
+    {
+      "id": "QA-006",
+      "category": "ordinary",
+      "source_question_id": "P1-010",
+      "turns": [
+        {
+          "question": "Give McLaren's points totals year by year from 2018 to 2020.",
+          "expected": {
+            "status": "answer",
+            "intent": "constructor_performance",
+            "template": "T_constructor_points_by_season",
+            "slots": {
+              "constructor_id": "constructor:mclaren",
+              "year_from": 2018,
+              "year_to": 2020
+            }
+          },
+          "grading": {
+            "fields": [
+              "Year",
+              "Grand_Prix_Points"
+            ],
+            "rows": "all"
+          }
+        }
+      ]
+    },
+    {
+      "id": "QA-007",
+      "category": "ordinary",
+      "source_question_id": "P1-011",
+      "turns": [
+        {
+          "question": "Between Sebastian Vettel and Mark Webber at Red Bull, who finished ahead more frequently?",
+          "expected": {
+            "status": "answer",
+            "intent": "head_to_head",
+            "template": "T_h2h_teammates",
+            "slots": {
+              "driver_id": "driver:vettel",
+              "driver2_id": "driver:webber",
+              "constructor_id": "constructor:red_bull"
+            }
+          },
+          "grading": {
+            "fields": [
+              "Driver_1_Ahead",
+              "Driver_2_Ahead"
+            ],
+            "rows": "first",
+            "winner_from": [
+              "Driver_1",
+              "Driver_1_Ahead",
+              "Driver_2",
+              "Driver_2_Ahead"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "QA-008",
+      "category": "ordinary",
+      "source_question_id": "P1-012",
+      "turns": [
+        {
+          "question": "Put Kimi Raikkonen versus Fernando Alonso side by side for career wins and podiums.",
+          "expected": {
+            "status": "answer",
+            "intent": "head_to_head",
+            "template": "T_h2h_drivers_totals",
+            "slots": {
+              "driver_id": "driver:raikkonen",
+              "driver2_id": "driver:alonso"
+            }
+          },
+          "grading": {
+            "fields": [
+              "Driver",
+              "Wins",
+              "Podiums"
+            ],
+            "rows": "all"
+          }
+        }
+      ]
+    },
+    {
+      "id": "QA-009",
+      "category": "ordinary",
+      "source_question_id": "P1-014",
+      "turns": [
+        {
+          "question": "Compare the points and victories of McLaren versus Ferrari during 2021.",
+          "expected": {
+            "status": "answer",
+            "intent": "head_to_head",
+            "template": "T_h2h_constructors",
+            "slots": {
+              "constructor_id": "constructor:mclaren",
+              "constructor2_id": "constructor:ferrari",
+              "year_from": 2021,
+              "year_to": 2021
+            }
+          },
+          "grading": {
+            "fields": [
+              "Team_1_Points",
+              "Team_2_Points",
+              "Team_1_Wins",
+              "Team_2_Wins"
+            ],
+            "rows": "first"
+          }
+        }
+      ]
+    },
+    {
+      "id": "QA-010",
+      "category": "ordinary",
+      "source_question_id": "P1-016",
+      "turns": [
+        {
+          "question": "Tell me who won the Brazilian Grand Prix in 2019.",
+          "expected": {
+            "status": "answer",
+            "intent": "race_circuit_facts",
+            "template": "T_race_classification",
+            "slots": {
+              "race_id": "race:2019 Brazilian Grand Prix",
+              "limit": 3
+            }
+          },
+          "grading": {
+            "fields": [
+              "Driver"
+            ],
+            "rows": "first"
+          }
+        }
+      ]
+    },
+    {
+      "id": "QA-011",
+      "category": "ordinary",
+      "source_question_id": "P1-017",
+      "turns": [
+        {
+          "question": "At the 2020 Sakhir Grand Prix, where did George Russell finish?",
+          "expected": {
+            "status": "answer",
+            "intent": "race_circuit_facts",
+            "template": "T_race_driver_result",
+            "slots": {
+              "race_id": "race:2020 Sakhir Grand Prix",
+              "driver_id": "driver:russell"
+            }
+          },
+          "grading": {
+            "fields": [
+              "Finishing_Order"
+            ],
+            "rows": "first"
+          }
+        }
+      ]
+    },
+    {
+      "id": "QA-012",
+      "category": "ordinary",
+      "source_question_id": "P1-018",
+      "turns": [
+        {
+          "question": "Give the drivers who retired at the 2021 Azerbaijan Grand Prix and their recorded reasons.",
+          "expected": {
+            "status": "answer",
+            "intent": "recorded_issues",
+            "template": "T_issue_event",
+            "slots": {
+              "race_id": "race:2021 Azerbaijan Grand Prix",
+              "issue_statuses": [
+                "Finished",
+                "+1 Lap",
+                "Engine",
+                "+2 Laps",
+                "Accident",
+                "Did not qualify",
+                "Collision",
+                "Gearbox",
+                "Spun off",
+                "+3 Laps",
+                "Suspension",
+                "+4 Laps",
+                "Did not prequalify",
+                "Transmission",
+                "Electrical",
+                "Brakes",
+                "Withdrew",
+                "+5 Laps",
+                "Clutch",
+                "Not classified",
+                "Fuel system",
+                "+6 Laps",
+                "Disqualified",
+                "Turbo",
+                "Hydraulics",
+                "Overheating",
+                "Ignition",
+                "Oil leak",
+                "Throttle",
+                "Retired",
+                "+7 Laps",
+                "Out of fuel",
+                "Halfshaft",
+                "Wheel",
+                "Oil pressure",
+                "Fuel pump",
+                "Differential",
+                "Collision damage",
+                "Tyre",
+                "Handling",
+                "+8 Laps",
+                "Fuel leak",
+                "Steering",
+                "Radiator",
+                "Power Unit",
+                "Puncture",
+                "+9 Laps",
+                "Wheel bearing",
+                "Injection",
+                "Fuel pressure",
+                "+10 Laps",
+                "Water leak",
+                "Alternator",
+                "Physical",
+                "Exhaust",
+                "Chassis",
+                "Mechanical",
+                "Magneto",
+                "Driveshaft",
+                "Axle",
+                "Heat shield fire",
+                "+11 Laps",
+                "Battery",
+                "Power loss",
+                "Distributor",
+                "Oil pump",
+                "+13 Laps",
+                "Injury",
+                "+12 Laps",
+                "+14 Laps",
+                "Oil pipe",
+                "Broken wing",
+                "Electronics",
+                "Driver unwell",
+                "Rear wing",
+                "Vibrations",
+                "+15 Laps",
+                "107% Rule",
+                "Water pressure",
+                "Wheel nut",
+                "Excluded",
+                "+16 Laps",
+                "+17 Laps",
+                "Injured",
+                "Water pump",
+                "ERS",
+                "Front wing",
+                "Supercharger",
+                "Technical",
+                "+18 Laps",
+                "+19 Laps",
+                "+22 Laps",
+                "+24 Laps",
+                "Fuel",
+                "Pneumatics",
+                "Undertray",
+                "+25 Laps",
+                "Fatal accident",
+                "Fire",
+                "Fuel pipe",
+                "Illness",
+                "Spark plugs",
+                "Water pipe",
+                "Wheel rim",
+                "Damage",
+                "Drivetrain",
+                "Fuel rig",
+                "Oil line",
+                "Safety",
+                "Safety concerns",
+                "Stalled",
+                "Track rod",
+                "+20 Laps",
+                "+21 Laps",
+                "+23 Laps",
+                "+26 Laps",
+                "+29 Laps",
+                "+30 Laps",
+                "+42 Laps",
+                "+44 Laps",
+                "+46 Laps",
+                "Brake duct",
+                "CV joint",
+                "Cooling system",
+                "Crankshaft",
+                "Debris",
+                "Driver Seat",
+                "Engine fire",
+                "Engine misfire",
+                "Eye injury",
+                "Launch control",
+                "Not restarted",
+                "Refuelling",
+                "Safety belt",
+                "Seat",
+                "Tyre puncture",
+                "Underweight",
+                "+38 Laps",
+                "+49 Laps"
+              ],
+              "issue_outcome": "R",
+              "year_from": 2021,
+              "year_to": 2021
+            }
+          },
+          "grading": {
+            "fields": [
+              "Driver",
+              "Recorded_Reason"
+            ],
+            "rows": "all"
+          }
+        }
+      ]
+    },
+    {
+      "id": "QA-013",
+      "category": "ordinary",
+      "source_question_id": "P1-021",
+      "turns": [
+        {
+          "question": "Tell me the country where Interlagos is located.",
+          "expected": {
+            "status": "answer",
+            "intent": "race_circuit_facts",
+            "template": "T_circuit_profile",
+            "slots": {
+              "circuit_id": "circuit:interlagos"
+            }
+          },
+          "grading": {
+            "fields": [
+              "Country"
+            ],
+            "rows": "first"
+          }
+        }
+      ]
+    },
+    {
+      "id": "QA-014",
+      "category": "ordinary",
+      "source_question_id": "P1-023",
+      "turns": [
+        {
+          "question": "List the circuits located in Spain.",
+          "expected": {
+            "status": "answer",
+            "intent": "race_circuit_facts",
+            "template": "T_circuit_search",
+            "slots": {
+              "country": "Spain"
+            }
+          },
+          "grading": {
+            "fields": [
+              "Circuit"
+            ],
+            "rows": "all"
+          }
+        }
+      ]
+    },
+    {
+      "id": "QA-015",
+      "category": "ordinary",
+      "source_question_id": "P1-025",
+      "turns": [
+        {
+          "question": "Give me the winners at Suzuka for each year since 2018.",
+          "expected": {
+            "status": "answer",
+            "intent": "race_circuit_facts",
+            "template": "T_circuit_winners",
+            "slots": {
+              "circuit_id": "circuit:suzuka",
+              "year_from": 2018,
+              "year_to": 2024
+            }
+          },
+          "grading": {
+            "fields": [
+              "Year",
+              "Winner"
+            ],
+            "rows": "all"
+          }
+        }
+      ]
+    },
+    {
+      "id": "QA-016",
+      "category": "ordinary",
+      "source_question_id": "P1-026",
+      "turns": [
+        {
+          "question": "Show the qualifying order for the 2022 Dutch Grand Prix.",
+          "expected": {
+            "status": "answer",
+            "intent": "qualifying_grid",
+            "template": "T_race_qualifying",
+            "slots": {
+              "race_id": "race:2022 Dutch Grand Prix"
+            }
+          },
+          "grading": {
+            "fields": [
+              "Driver",
+              "Qualifying_Position"
+            ],
+            "rows": "all"
+          }
+        }
+      ]
+    },
+    {
+      "id": "QA-017",
+      "category": "ordinary",
+      "source_question_id": "P1-027",
+      "turns": [
+        {
+          "question": "Give Carlos Sainz's Q1, Q2 and Q3 times from the 2023 Singapore Grand Prix.",
+          "expected": {
+            "status": "answer",
+            "intent": "qualifying_grid",
+            "template": "T_driver_qualifying_race",
+            "slots": {
+              "race_id": "race:2023 Singapore Grand Prix",
+              "driver_id": "driver:sainz"
+            }
+          },
+          "grading": {
+            "fields": [
+              "Q1",
+              "Q2",
+              "Q3"
+            ],
+            "rows": "first"
+          }
+        }
+      ]
+    },
+    {
+      "id": "QA-018",
+      "category": "ordinary",
+      "source_question_id": "P1-030",
+      "turns": [
+        {
+          "question": "At the 2023 Las Vegas Grand Prix, who gained the most positions from the grid to the finish?",
+          "expected": {
+            "status": "answer",
+            "intent": "qualifying_grid",
+            "template": "T_race_grid_gains",
+            "slots": {
+              "race_id": "race:2023 Las Vegas Grand Prix"
+            }
+          },
+          "grading": {
+            "fields": [
+              "Driver",
+              "Places_Gained"
+            ],
+            "rows": "first"
+          }
+        }
+      ]
+    },
+    {
+      "id": "QA-019",
+      "category": "ordinary",
+      "source_question_id": "P1-031",
+      "turns": [
+        {
+          "question": "Which pit stop was quickest during the 2022 Bahrain Grand Prix?",
+          "expected": {
+            "status": "answer",
+            "intent": "pit_stops",
+            "template": "T_race_pitstop_extremes",
+            "slots": {
+              "race_id": "race:2022 Bahrain Grand Prix",
+              "slowest": false
+            }
+          },
+          "grading": {
+            "fields": [
+              "Driver",
+              "Duration"
+            ],
+            "rows": "first"
+          }
+        }
+      ]
+    },
+    {
+      "id": "QA-020",
+      "category": "ordinary",
+      "source_question_id": "P1-032",
+      "turns": [
+        {
+          "question": "For the 2023 Spanish Grand Prix, give the mean number of pit stops per driver.",
+          "expected": {
+            "status": "answer",
+            "intent": "pit_stops",
+            "template": "T_race_pitstop_average",
+            "slots": {
+              "race_id": "race:2023 Spanish Grand Prix"
+            }
+          },
+          "grading": {
+            "fields": [
+              "Average_Stops_Per_Classified_Finisher"
+            ],
+            "rows": "first"
+          }
+        }
+      ]
+    },
+    {
+      "id": "QA-021",
+      "category": "ordinary",
+      "source_question_id": "P1-033",
+      "turns": [
+        {
+          "question": "On which laps did Sergio Perez pit during the 2021 French Grand Prix?",
+          "expected": {
+            "status": "answer",
+            "intent": "pit_stops",
+            "template": "T_driver_pitstops_race",
+            "slots": {
+              "race_id": "race:2021 French Grand Prix",
+              "driver_id": "driver:perez"
+            }
+          },
+          "grading": {
+            "fields": [
+              "Lap"
+            ],
+            "rows": "all"
+          }
+        }
+      ]
+    },
+    {
+      "id": "QA-022",
+      "category": "ordinary",
+      "source_question_id": "P1-036",
+      "turns": [
+        {
+          "question": "Give me the race schedule for the 2017 season.",
+          "expected": {
+            "status": "answer",
+            "intent": "season_overview",
+            "template": "T_season_calendar",
+            "slots": {
+              "year": 2017
+            }
+          },
+          "grading": {
+            "fields": [
+              "Race",
+              "Date"
+            ],
+            "rows": "all"
+          }
+        }
+      ]
+    },
+    {
+      "id": "QA-023",
+      "category": "ordinary",
+      "source_question_id": "P1-038",
+      "turns": [
+        {
+          "question": "Name the driver who led the Grand Prix points totals for 2009.",
+          "expected": {
+            "status": "answer",
+            "intent": "season_overview",
+            "template": "T_season_driver_points",
+            "slots": {
+              "year": 2009
+            }
+          },
+          "grading": {
+            "fields": [
+              "Driver",
+              "Grand_Prix_Points"
+            ],
+            "rows": "first"
+          }
+        }
+      ]
+    },
+    {
+      "id": "QA-024",
+      "category": "ordinary",
+      "source_question_id": "P1-040",
+      "turns": [
+        {
+          "question": "Show the drivers whose primary team changed between 2018 and 2019.",
+          "expected": {
+            "status": "answer",
+            "intent": "season_overview",
+            "template": "T_team_changes",
+            "slots": {
+              "year_from": 2018,
+              "year_to": 2019
+            }
+          },
+          "grading": {
+            "fields": [
+              "Driver",
+              "Old_Team",
+              "New_Team"
+            ],
+            "rows": "all"
+          }
+        }
+      ]
+    },
+    {
+      "id": "QA-025",
+      "category": "ordinary",
+      "source_question_id": "P1-041",
+      "turns": [
+        {
+          "question": "Tell me which nationality Daniel Ricciardo has.",
+          "expected": {
+            "status": "answer",
+            "intent": "driver_performance",
+            "template": "T_driver_profile",
+            "slots": {
+              "driver_id": "driver:ricciardo"
+            }
+          },
+          "grading": {
+            "fields": [
+              "Nationality"
+            ],
+            "rows": "first"
+          }
+        }
+      ]
+    },
+    {
+      "id": "QA-026",
+      "category": "ordinary",
+      "source_question_id": "P1-042",
+      "turns": [
+        {
+          "question": "Give the date of birth of Lando Norris.",
+          "expected": {
+            "status": "answer",
+            "intent": "driver_performance",
+            "template": "T_driver_profile",
+            "slots": {
+              "driver_id": "driver:norris"
+            }
+          },
+          "grading": {
+            "fields": [
+              "Date_Of_Birth"
+            ],
+            "rows": "first"
+          }
+        }
+      ]
+    },
+    {
+      "id": "QA-027",
+      "category": "ordinary",
+      "source_question_id": "P1-044",
+      "turns": [
+        {
+          "question": "List the teams Sergio Perez has driven for.",
+          "expected": {
+            "status": "answer",
+            "intent": "driver_performance",
+            "template": "T_driver_teams",
+            "slots": {
+              "driver_id": "driver:perez"
+            }
+          },
+          "grading": {
+            "fields": [
+              "Constructor"
+            ],
+            "rows": "all"
+          }
+        }
+      ]
+    },
+    {
+      "id": "QA-028",
+      "category": "ordinary",
+      "source_question_id": "P1-046",
+      "turns": [
+        {
+          "question": "Tell me the nationality recorded for Sauber.",
+          "expected": {
+            "status": "answer",
+            "intent": "constructor_performance",
+            "template": "T_constructor_profile",
+            "slots": {
+              "constructor_id": "constructor:sauber"
+            }
+          },
+          "grading": {
+            "fields": [
+              "Nationality"
+            ],
+            "rows": "first"
+          }
+        }
+      ]
+    },
+    {
+      "id": "QA-029",
+      "category": "ordinary",
+      "source_question_id": "P1-048",
+      "turns": [
+        {
+          "question": "Name the drivers who raced for Renault during 2019.",
+          "expected": {
+            "status": "answer",
+            "intent": "constructor_performance",
+            "template": "T_constructor_drivers",
+            "slots": {
+              "constructor_id": "constructor:renault",
+              "year_from": 2019,
+              "year_to": 2019
+            }
+          },
+          "grading": {
+            "fields": [
+              "Driver"
+            ],
+            "rows": "all"
+          }
+        }
+      ]
+    },
+    {
+      "id": "QA-030",
+      "category": "ordinary",
+      "source_question_id": "P1-049",
+      "turns": [
+        {
+          "question": "List drivers who raced for both Williams and McLaren.",
+          "expected": {
+            "status": "answer",
+            "intent": "constructor_performance",
+            "template": "T_drivers_for_both",
+            "slots": {
+              "constructor_id": "constructor:williams",
+              "constructor2_id": "constructor:mclaren"
+            }
+          },
+          "grading": {
+            "fields": [
+              "Driver"
+            ],
+            "rows": "all"
+          }
+        }
+      ]
+    },
+    {
+      "id": "QA-031",
+      "category": "ordinary",
+      "source_question_id": "P1-051",
+      "turns": [
+        {
+          "question": "Rank the top five drivers by their total F1 wins.",
+          "expected": {
+            "status": "answer",
+            "intent": "driver_performance",
+            "template": "T_rank_drivers",
+            "slots": {
+              "metric": "wins",
+              "limit": 5
+            }
+          },
+          "grading": {
+            "fields": [
+              "Driver",
+              "Value"
+            ],
+            "rows": "all"
+          }
+        }
+      ]
+    },
+    {
+      "id": "QA-032",
+      "category": "ordinary",
+      "source_question_id": "P1-052",
+      "turns": [
+        {
+          "question": "Which constructors have the most podium finishes in history?",
+          "expected": {
+            "status": "answer",
+            "intent": "constructor_performance",
+            "template": "T_rank_constructors",
+            "slots": {
+              "metric": "podiums"
+            }
+          },
+          "grading": {
+            "fields": [
+              "Constructor",
+              "Value"
+            ],
+            "rows": "all"
+          }
+        }
+      ]
+    },
+    {
+      "id": "QA-033",
+      "category": "ordinary",
+      "source_question_id": "P1-054",
+      "turns": [
+        {
+          "question": "Which drivers hold the most fastest laps in F1 history?",
+          "expected": {
+            "status": "answer",
+            "intent": "driver_performance",
+            "template": "T_rank_drivers",
+            "slots": {
+              "metric": "fastest_laps"
+            }
+          },
+          "grading": {
+            "fields": [
+              "Driver",
+              "Value"
+            ],
+            "rows": "first"
+          }
+        }
+      ]
+    },
+    {
+      "id": "QA-034",
+      "category": "removed_metadata",
+      "source_question_id": "P1-056",
+      "turns": [
+        {
+          "question": "Give the total number of driver records stored in the database.",
+          "expected": {
+            "status": "out_of_scope",
+            "intent": "out_of_scope"
+          }
+        }
+      ]
+    },
+    {
+      "id": "QA-035",
+      "category": "removed_metadata",
+      "source_question_id": "P1-058",
+      "turns": [
+        {
+          "question": "What is the earliest year with qualifying data in this database?",
+          "expected": {
+            "status": "out_of_scope",
+            "intent": "out_of_scope"
+          }
+        }
+      ]
+    },
+    {
+      "id": "QA-036",
+      "category": "removed_metadata",
+      "source_question_id": "P1-059",
+      "turns": [
+        {
+          "question": "Show status descriptions containing the word accident.",
+          "expected": {
+            "status": "out_of_scope",
+            "intent": "out_of_scope"
+          }
+        }
+      ]
+    },
+    {
+      "id": "QA-037",
+      "category": "missing_information",
+      "turns": [
+        {
+          "question": "Tell me who won the Canadian Grand Prix.",
+          "expected": {
+            "status": "clarify",
+            "intent": "race_circuit_facts",
+            "slot": "year"
+          }
+        },
+        {
+          "question": "2018",
+          "expected": {
+            "status": "answer",
+            "intent": "race_circuit_facts",
+            "template": "T_race_classification",
+            "slots": {
+              "race_id": "race:2018 Canadian Grand Prix",
+              "limit": 3
+            }
+          },
+          "grading": {
+            "fields": [
+              "Driver"
+            ],
+            "rows": "first"
+          }
+        }
+      ]
+    },
+    {
+      "id": "QA-038",
+      "category": "ambiguous_name",
+      "turns": [
+        {
+          "question": "Tell me Schumacher's nationality.",
+          "expected": {
+            "status": "clarify",
+            "intent": "driver_performance",
+            "slot": "driver_id",
+            "option_replies": [
+              "Michael Schumacher",
+              "Ralf Schumacher",
+              "Mick Schumacher"
+            ]
+          }
+        },
+        {
+          "question": "Ralf Schumacher",
+          "expected": {
+            "status": "answer",
+            "intent": "driver_performance",
+            "template": "T_driver_profile",
+            "slots": {
+              "driver_id": "driver:ralf_schumacher"
+            }
+          },
+          "grading": {
+            "fields": [
+              "Nationality"
+            ],
+            "rows": "first"
+          }
+        }
+      ]
+    },
+    {
+      "id": "QA-039",
+      "category": "follow_up_year",
+      "turns": [
+        {
+          "question": "How many points did Norris score in 2023?",
+          "expected": {
+            "status": "answer",
+            "intent": "driver_performance",
+            "template": "T_driver_stats",
+            "slots": {
+              "driver_id": "driver:norris",
+              "year_from": 2023,
+              "year_to": 2023
+            }
+          },
+          "grading": {
+            "fields": [
+              "Points"
+            ],
+            "rows": "first"
+          }
+        },
+        {
+          "question": "And in 2019?",
+          "expected": {
+            "status": "answer",
+            "intent": "driver_performance",
+            "template": "T_driver_stats",
+            "slots": {
+              "driver_id": "driver:norris",
+              "year_from": 2019,
+              "year_to": 2019
+            }
+          },
+          "grading": {
+            "fields": [
+              "Points"
+            ],
+            "rows": "first"
+          }
+        }
+      ]
+    },
+    {
+      "id": "QA-040",
+      "category": "topic_change",
+      "turns": [
+        {
+          "question": "How many wins did Leclerc get at Monza in 2019?",
+          "expected": {
+            "status": "answer",
+            "intent": "driver_performance",
+            "template": "T_driver_stats",
+            "slots": {
+              "driver_id": "driver:leclerc",
+              "circuit_id": "circuit:monza",
+              "year_from": 2019,
+              "year_to": 2019
+            }
+          },
+          "grading": {
+            "fields": [
+              "Wins"
+            ],
+            "rows": "first"
+          }
+        },
+        {
+          "question": "And how many points did Norris score in 2022?",
+          "expected": {
+            "status": "answer",
+            "intent": "driver_performance",
+            "template": "T_driver_stats",
+            "slots": {
+              "driver_id": "driver:norris",
+              "year_from": 2022,
+              "year_to": 2022
+            }
+          },
+          "grading": {
+            "fields": [
+              "Points"
+            ],
+            "rows": "first"
+          }
+        }
+      ]
+    },
+    {
+      "id": "QA-041",
+      "category": "out_of_scope",
+      "turns": [
+        {
+          "question": "Who supplies the engine used by McLaren?",
+          "expected": {
+            "status": "out_of_scope",
+            "intent": "out_of_scope"
+          }
+        }
+      ]
+    },
+    {
+      "id": "QA-042",
+      "category": "empty_results",
+      "turns": [
+        {
+          "question": "How many points did Norris score in 1900?",
+          "expected": {
+            "status": "no_data",
+            "intent": "driver_performance",
+            "template": "T_driver_stats",
+            "slots": {
+              "driver_id": "driver:norris",
+              "year_from": 1900,
+              "year_to": 1900
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "QA-043",
+      "category": "missing_data_coverage",
+      "turns": [
+        {
+          "question": "How many pit stops did Lewis Hamilton make in 2008?",
+          "expected": {
+            "status": "no_data",
+            "intent": "pit_stops",
+            "template": "T_driver_pitstops_season",
+            "slots": {
+              "driver_id": "driver:hamilton",
+              "year": 2008
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "QA-044",
+      "category": "unsupported_operation",
+      "turns": [
+        {
+          "question": "Who outqualified whom, Alonso or Vettel, in 2013?",
+          "expected": {
+            "status": "unsupported",
+            "intent": "head_to_head",
+            "reply_contains": "qualifying"
+          }
+        }
+      ]
+    },
+    {
+      "id": "QA-045",
+      "category": "ordinary",
+      "source_question_id": "P1-004",
+      "turns": [
+        {
+          "question": "Break Fernando Alonso's points down by season.",
+          "expected": {
+            "status": "answer",
+            "intent": "driver_performance",
+            "template": "T_driver_points_by_season",
+            "slots": {
+              "driver_id": "driver:alonso"
+            }
+          },
+          "grading": {
+            "fields": [
+              "Year",
+              "Grand_Prix_Points"
+            ],
+            "rows": "all"
+          }
+        }
+      ]
+    },
+    {
+      "id": "QA-046",
+      "category": "ordinary",
+      "source_question_id": "P1-007",
+      "turns": [
+        {
+          "question": "What classified-finish rate did Sauber achieve between 2010 and 2013?",
+          "expected": {
+            "status": "answer",
+            "intent": "constructor_performance",
+            "template": "T_constructor_stats",
+            "slots": {
+              "constructor_id": "constructor:sauber",
+              "year_from": 2010,
+              "year_to": 2013
+            }
+          },
+          "grading": {
+            "fields": [
+              "Classified_Finish_Rate"
+            ],
+            "rows": "all"
+          }
+        }
+      ]
+    },
+    {
+      "id": "QA-047",
+      "category": "ordinary",
+      "source_question_id": "P1-013",
+      "turns": [
+        {
+          "question": "In 2022, which of Charles Leclerc and Carlos Sainz started ahead of the other more often?",
+          "expected": {
+            "status": "answer",
+            "intent": "head_to_head",
+            "template": "T_h2h_drivers_grid",
+            "slots": {
+              "driver_id": "driver:leclerc",
+              "driver2_id": "driver:sainz",
+              "year_from": 2022,
+              "year_to": 2022
+            }
+          },
+          "grading": {
+            "fields": [
+              "Driver_1_Started_Ahead",
+              "Driver_2_Started_Ahead"
+            ],
+            "rows": "all",
+            "winner_from": [
+              "Driver_1",
+              "Driver_1_Started_Ahead",
+              "Driver_2",
+              "Driver_2_Started_Ahead"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "QA-048",
+      "category": "ordinary",
+      "source_question_id": "P1-019",
+      "turns": [
+        {
+          "question": "Give the date and round number of the 2018 Belgian Grand Prix.",
+          "expected": {
+            "status": "answer",
+            "intent": "race_circuit_facts",
+            "template": "T_race_details",
+            "slots": {
+              "race_id": "race:2018 Belgian Grand Prix"
+            }
+          },
+          "grading": {
+            "fields": [
+              "Date",
+              "Round"
+            ],
+            "rows": "all"
+          }
+        }
+      ]
+    },
+    {
+      "id": "QA-049",
+      "category": "ordinary",
+      "source_question_id": "P1-022",
+      "turns": [
+        {
+          "question": "Give the recorded altitude for the Spa circuit.",
+          "expected": {
+            "status": "answer",
+            "intent": "race_circuit_facts",
+            "template": "T_circuit_profile",
+            "slots": {
+              "circuit_id": "circuit:spa"
+            }
+          },
+          "grading": {
+            "fields": [
+              "Altitude_m"
+            ],
+            "rows": "all"
+          }
+        }
+      ]
+    },
+    {
+      "id": "QA-050",
+      "category": "ordinary",
+      "source_question_id": "P1-028",
+      "turns": [
+        {
+          "question": "During 2016, how many pole positions did Nico Rosberg take?",
+          "expected": {
+            "status": "answer",
+            "intent": "qualifying_grid",
+            "template": "T_driver_poles",
+            "slots": {
+              "driver_id": "driver:rosberg",
+              "year_from": 2016,
+              "year_to": 2016
+            }
+          },
+          "grading": {
+            "fields": [
+              "Poles"
+            ],
+            "rows": "all"
+          }
+        }
+      ]
+    },
+    {
+      "id": "QA-051",
+      "category": "ordinary",
+      "source_question_id": "P1-034",
+      "turns": [
+        {
+          "question": "Across 2022, how many pit stops did Valtteri Bottas make?",
+          "expected": {
+            "status": "answer",
+            "intent": "pit_stops",
+            "template": "T_driver_pitstops_season",
+            "slots": {
+              "driver_id": "driver:bottas",
+              "year": 2022
+            }
+          },
+          "grading": {
+            "fields": [
+              "Total_Stops"
+            ],
+            "rows": "all"
+          }
+        }
+      ]
+    },
+    {
+      "id": "QA-052",
+      "category": "ordinary",
+      "source_question_id": "P1-039",
+      "turns": [
+        {
+          "question": "List the constructors that participated in the 2015 season.",
+          "expected": {
+            "status": "answer",
+            "intent": "season_overview",
+            "template": "T_season_participants",
+            "slots": {
+              "year": 2015,
+              "kind": "team"
+            }
+          },
+          "grading": {
+            "fields": [
+              "Name"
+            ],
+            "rows": "all"
+          }
+        }
+      ]
+    },
+    {
+      "id": "QA-053",
+      "category": "ordinary",
+      "source_question_id": "P1-045",
+      "turns": [
+        {
+          "question": "Give Kimi Raikkonen's debut race and last race.",
+          "expected": {
+            "status": "answer",
+            "intent": "driver_performance",
+            "template": "T_driver_career_span",
+            "slots": {
+              "driver_id": "driver:raikkonen"
+            }
+          },
+          "grading": {
+            "fields": [
+              "First_Race_Date",
+              "Last_Race_Date"
+            ],
+            "rows": "all"
+          }
+        }
+      ]
+    },
+    {
+      "id": "QA-054",
+      "category": "ordinary",
+      "source_question_id": "P1-047",
+      "turns": [
+        {
+          "question": "List constructors with British nationality.",
+          "expected": {
+            "status": "answer",
+            "intent": "constructor_performance",
+            "template": "T_constructor_search",
+            "slots": {
+              "nationality": "British"
+            }
+          },
+          "grading": {
+            "fields": [
+              "Constructor"
+            ],
+            "rows": "all"
+          }
+        }
+      ]
+    },
+    {
+      "id": "QA-055",
+      "category": "ordinary",
+      "source_question_id": "P1-053",
+      "turns": [
+        {
+          "question": "Give the all-time driver leaderboard for race starts.",
+          "expected": {
+            "status": "answer",
+            "intent": "driver_performance",
+            "template": "T_rank_drivers",
+            "slots": {
+              "metric": "starts"
+            }
+          },
+          "grading": {
+            "fields": [
+              "Driver",
+              "Value"
+            ],
+            "rows": "all"
+          }
+        }
+      ]
+    },
+    {
+      "id": "QA-056",
+      "category": "removed_metadata",
+      "source_question_id": "P1-060",
+      "turns": [
+        {
+          "question": "List the years represented in the knowledge graph.",
+          "expected": {
+            "status": "out_of_scope",
+            "intent": "out_of_scope"
+          }
+        }
+      ]
+    },
+    {
+      "id": "QA-057",
+      "category": "system_path",
+      "source_question_id": "P1-067",
+      "turns": [
+        {
+          "question": "Give Charles Leclerc's lap time on lap 17 of the 2022 Austrian Grand Prix.",
+          "expected": {
+            "status": "out_of_scope",
+            "intent": "out_of_scope"
+          }
+        }
+      ]
+    },
+    {
+      "id": "QA-058",
+      "category": "system_path",
+      "source_question_id": "P1-068",
+      "turns": [
+        {
+          "question": "Was there rain during the 2023 Dutch Grand Prix?",
+          "expected": {
+            "status": "out_of_scope",
+            "intent": "out_of_scope"
+          }
+        }
+      ]
+    },
+    {
+      "id": "QA-059",
+      "category": "system_path",
+      "source_question_id": "P1-069",
+      "turns": [
+        {
+          "question": "What salary does Max Verstappen receive?",
+          "expected": {
+            "status": "out_of_scope",
+            "intent": "out_of_scope"
+          }
+        }
+      ]
+    },
+    {
+      "id": "QA-060",
+      "category": "system_path",
+      "source_question_id": "P1-061",
+      "turns": [
+        {
+          "question": "Predict a podium for Carlos Sainz at the 2024 Australian Grand Prix starting from P2.",
+          "expected": {
+            "status": "prediction",
+            "intent": "podium_prediction"
+          }
+        }
+      ]
+    },
+    {
+      "id": "QA-061",
+      "category": "system_path",
+      "source_question_id": "P1-062",
+      "turns": [
+        {
+          "question": "What probability would you give Lando Norris of a podium at the 2024 British Grand Prix?",
+          "expected": {
+            "status": "prediction",
+            "intent": "podium_prediction"
+          }
+        }
+      ]
+    },
+    {
+      "id": "QA-062",
+      "category": "system_path",
+      "source_question_id": "P1-063",
+      "turns": [
+        {
+          "question": "Is Charles Leclerc likely to finish in the top three at Monaco in 2024?",
+          "expected": {
+            "status": "prediction",
+            "intent": "podium_prediction"
+          }
+        }
+      ]
+    },
+    {
+      "id": "QA-063",
+      "category": "system_path",
+      "source_question_id": "P1-064",
+      "turns": [
+        {
+          "question": "Forecast a podium finish for George Russell starting from P4.",
+          "expected": {
+            "status": "prediction",
+            "intent": "podium_prediction"
+          }
+        }
+      ]
+    },
+    {
+      "id": "QA-ISSUE-1",
+      "category": "ordinary",
+      "question_type": "event_issue",
+      "turns": [
+        {
+          "question": "What issue was recorded for Gasly at Monza in 2021?",
+          "expected": {
+            "status": "answer",
+            "intent": "recorded_issues",
+            "template": "T_issue_event",
+            "slots": {
+              "race_id": "race:2021 Italian Grand Prix",
+              "driver_id": "driver:gasly",
+              "year_from": 2021,
+              "year_to": 2021,
+              "circuit_id": "circuit:monza"
+            }
+          },
+          "grading": {
+            "fields": [
+              "Driver",
+              "Recorded_Reason",
+              "Outcome_Code"
+            ],
+            "rows": "all"
+          }
+        }
+      ]
+    },
+    {
+      "id": "QA-ISSUE-2",
+      "category": "ordinary",
+      "question_type": "issue_frequency",
+      "turns": [
+        {
+          "question": "What were the most common recorded issues for Ferrari in 2022?",
+          "expected": {
+            "status": "answer",
+            "intent": "recorded_issues",
+            "template": "T_issue_summary",
+            "slots": {
+              "constructor_id": "constructor:ferrari",
+              "year_from": 2022,
+              "year_to": 2022
+            }
+          },
+          "grading": {
+            "fields": [
+              "Recorded_Reason",
+              "Entry_Count"
+            ],
+            "rows": "all"
+          }
+        }
+      ]
+    },
+    {
+      "id": "QA-ISSUE-3",
+      "category": "ordinary",
+      "question_type": "affected_events",
+      "turns": [
+        {
+          "question": "Which races had Engine issues for Lewis Hamilton?",
+          "expected": {
+            "status": "answer",
+            "intent": "recorded_issues",
+            "template": "T_issue_events",
+            "slots": {
+              "driver_id": "driver:hamilton",
+              "issue_statuses": [
+                "Engine"
+              ]
+            }
+          },
+          "grading": {
+            "fields": [
+              "Race",
+              "Year",
+              "Recorded_Reason"
+            ],
+            "rows": "all"
+          }
+        }
+      ]
+    },
+    {
+      "id": "QA-ISSUE-4",
+      "category": "ordinary",
+      "question_type": "season_comparison",
+      "turns": [
+        {
+          "question": "Compare Ferrari recorded issues between 2022 and 2023.",
+          "expected": {
+            "status": "answer",
+            "intent": "recorded_issues",
+            "template": "T_issue_comparison",
+            "slots": {
+              "constructor_id": "constructor:ferrari",
+              "year_from": 2022,
+              "year_to": 2023
+            }
+          },
+          "grading": {
+            "fields": [
+              "Year",
+              "Recorded_Reason",
+              "Entry_Count"
+            ],
+            "rows": "all"
+          }
+        }
+      ]
+    }
+  ],
+  "taxonomy_update": "Ten families approved by Youssef; issue questions moved to recorded_issues. Current known development/regression wording, not unseen accuracy. Historical snapshots preserved."
+}

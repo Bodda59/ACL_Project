@@ -1,0 +1,3339 @@
+[
+  {
+    "job_id": "QA-001/1|zero_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-001/1|zero_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-001/1|zero_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-001/1|few_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-001/1|few_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-001/1|few_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-002/1|zero_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 12,
+      "missing_literals": [
+        "Times=1",
+        "Times=1",
+        "Times=1",
+        "Times=1",
+        "Times=1",
+        "Times=1"
+      ],
+      "new_numeric_literals": [],
+      "review_flag": true
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-002/1|zero_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 12,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-002/1|zero_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 12,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-002/1|few_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 12,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-002/1|few_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 12,
+      "missing_literals": [
+        "Times=1",
+        "Times=1",
+        "Times=1",
+        "Times=1",
+        "Times=1",
+        "Times=1"
+      ],
+      "new_numeric_literals": [],
+      "review_flag": true
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-002/1|few_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 12,
+      "missing_literals": [
+        "Times=1",
+        "Times=1",
+        "Times=1",
+        "Times=1",
+        "Times=1",
+        "Times=1"
+      ],
+      "new_numeric_literals": [],
+      "review_flag": true
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-003/1|zero_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 44,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-003/1|zero_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 44,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-003/1|zero_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 44,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-003/1|few_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 44,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-003/1|few_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 44,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-003/1|few_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 44,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-004/1|zero_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-004/1|zero_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-004/1|zero_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-004/1|few_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-004/1|few_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-004/1|few_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-005/1|zero_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 4,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-005/1|zero_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 4,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-005/1|zero_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 4,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-005/1|few_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 4,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-005/1|few_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 4,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-005/1|few_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 4,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-006/1|zero_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 6,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-006/1|zero_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 6,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-006/1|zero_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 6,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-006/1|few_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 6,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-006/1|few_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 6,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-006/1|few_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 6,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-007/1|zero_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 2,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-007/1|zero_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 2,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-007/1|zero_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 2,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-007/1|few_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 2,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-007/1|few_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 2,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-007/1|few_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 2,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-008/1|zero_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 6,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-008/1|zero_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 6,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-008/1|zero_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 6,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-008/1|few_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 6,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-008/1|few_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 6,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-008/1|few_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 6,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-009/1|zero_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 4,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-009/1|zero_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 4,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-009/1|zero_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 4,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-009/1|few_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 4,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-009/1|few_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 4,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-009/1|few_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 4,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-010/1|zero_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-010/1|zero_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-010/1|zero_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-010/1|few_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-010/1|few_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-010/1|few_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-011/1|zero_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-011/1|zero_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-011/1|zero_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-011/1|few_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-011/1|few_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-011/1|few_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-012/1|zero_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 8,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-012/1|zero_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 8,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-012/1|zero_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 8,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-012/1|few_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 8,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-012/1|few_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 8,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-012/1|few_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 8,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-013/1|zero_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-013/1|zero_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-013/1|zero_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-013/1|few_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-013/1|few_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-013/1|few_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-014/1|zero_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 6,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-014/1|zero_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 6,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-014/1|zero_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 6,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-014/1|few_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 6,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-014/1|few_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 6,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-014/1|few_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 6,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-015/1|zero_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 10,
+      "missing_literals": [
+        "Winner=Max Verstappen",
+        "Year=2023",
+        "Winner=Max Verstappen",
+        "Winner=Max Verstappen",
+        "Winner=Valtteri Bottas",
+        "Winner=Lewis Hamilton"
+      ],
+      "new_numeric_literals": [
+        "2.02E+3",
+        "2021"
+      ],
+      "review_flag": true
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-015/1|zero_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 10,
+      "missing_literals": [
+        "Winner=Max Verstappen",
+        "Year=2023",
+        "Winner=Max Verstappen",
+        "Year=2022",
+        "Winner=Max Verstappen",
+        "Year=2019",
+        "Winner=Valtteri Bottas",
+        "Winner=Lewis Hamilton"
+      ],
+      "new_numeric_literals": [],
+      "review_flag": true
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-015/1|zero_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 10,
+      "missing_literals": [],
+      "new_numeric_literals": [
+        "2021"
+      ],
+      "review_flag": true
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-015/1|few_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 10,
+      "missing_literals": [
+        "Year=2024",
+        "Winner=Max Verstappen",
+        "Year=2023",
+        "Winner=Max Verstappen",
+        "Year=2022",
+        "Winner=Max Verstappen",
+        "Year=2019",
+        "Winner=Valtteri Bottas",
+        "Winner=Lewis Hamilton"
+      ],
+      "new_numeric_literals": [
+        "2.02E+3",
+        "2021"
+      ],
+      "review_flag": true
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-015/1|few_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 10,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-015/1|few_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 10,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-016/1|zero_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 20,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-016/1|zero_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 20,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-016/1|zero_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 20,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-016/1|few_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 20,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-016/1|few_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 20,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-016/1|few_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 20,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-017/1|zero_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 3,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-017/1|zero_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 3,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-017/1|zero_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 3,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-017/1|few_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 3,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-017/1|few_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 3,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-017/1|few_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 3,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-018/1|zero_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 2,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-018/1|zero_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 2,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-018/1|zero_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 2,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-018/1|few_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 2,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-018/1|few_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 2,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-018/1|few_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 2,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-019/1|zero_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 2,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-019/1|zero_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 2,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-019/1|zero_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 2,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-019/1|few_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 2,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-019/1|few_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 2,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-019/1|few_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 2,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-020/1|zero_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-020/1|zero_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-020/1|zero_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-020/1|few_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-020/1|few_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-020/1|few_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-021/1|zero_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-021/1|zero_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-021/1|zero_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-021/1|few_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-021/1|few_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-021/1|few_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-022/1|zero_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 40,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-022/1|zero_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 40,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-022/1|zero_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 40,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-022/1|few_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 40,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-022/1|few_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 40,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-022/1|few_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 40,
+      "missing_literals": [
+        "Race=Chinese Grand Prix",
+        "Date=2017-04-09",
+        "Race=Bahrain Grand Prix",
+        "Date=2017-04-16",
+        "Race=Russian Grand Prix",
+        "Date=2017-04-30",
+        "Race=Spanish Grand Prix",
+        "Date=2017-05-14",
+        "Race=Monaco Grand Prix",
+        "Date=2017-05-28",
+        "Race=Canadian Grand Prix",
+        "Date=2017-06-11",
+        "Race=Azerbaijan Grand Prix",
+        "Date=2017-06-25",
+        "Race=Austrian Grand Prix",
+        "Date=2017-07-09",
+        "Race=British Grand Prix",
+        "Date=2017-07-16",
+        "Race=Hungarian Grand Prix",
+        "Date=2017-07-30",
+        "Race=Belgian Grand Prix",
+        "Date=2017-08-27",
+        "Race=Italian Grand Prix",
+        "Date=2017-09-03",
+        "Race=Singapore Grand Prix",
+        "Date=2017-09-17",
+        "Race=Malaysian Grand Prix",
+        "Date=2017-10-01",
+        "Race=Japanese Grand Prix",
+        "Date=2017-10-08",
+        "Race=United States Grand Prix",
+        "Date=2017-10-22",
+        "Race=Mexican Grand Prix",
+        "Date=2017-10-29",
+        "Race=Brazilian Grand Prix",
+        "Date=2017-11-12"
+      ],
+      "new_numeric_literals": [],
+      "review_flag": true
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-023/1|zero_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 2,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-023/1|zero_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 2,
+      "missing_literals": [
+        "Grand_Prix_Points=95.0"
+      ],
+      "new_numeric_literals": [],
+      "review_flag": true
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-023/1|zero_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 2,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-023/1|few_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 2,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-023/1|few_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 2,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-023/1|few_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 2,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-024/1|zero_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 21,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-024/1|zero_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 21,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-024/1|zero_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 21,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-024/1|few_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 21,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-024/1|few_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 21,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-024/1|few_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 21,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-025/1|zero_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-025/1|zero_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-025/1|zero_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-025/1|few_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-025/1|few_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-025/1|few_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-026/1|zero_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-026/1|zero_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-026/1|zero_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-026/1|few_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-026/1|few_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-026/1|few_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-027/1|zero_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 5,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-027/1|zero_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 5,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-027/1|zero_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 5,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-027/1|few_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 5,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-027/1|few_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 5,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-027/1|few_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 5,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-028/1|zero_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-028/1|zero_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-028/1|zero_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-028/1|few_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-028/1|few_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-028/1|few_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-029/1|zero_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 2,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-029/1|zero_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 2,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-029/1|zero_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 2,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-029/1|few_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 2,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-029/1|few_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 2,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-029/1|few_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 2,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-030/1|zero_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 10,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-030/1|zero_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 10,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-030/1|zero_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 10,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-030/1|few_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 10,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-030/1|few_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 10,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-030/1|few_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 10,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-031/1|zero_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 10,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-031/1|zero_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 10,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-031/1|zero_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 10,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-031/1|few_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 10,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-031/1|few_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 10,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-031/1|few_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 10,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-032/1|zero_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 10,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-032/1|zero_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 10,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-032/1|zero_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 10,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-032/1|few_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 10,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-032/1|few_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 10,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-032/1|few_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 10,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-033/1|zero_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 2,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-033/1|zero_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 2,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-033/1|zero_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 2,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-033/1|few_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 2,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-033/1|few_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 2,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-033/1|few_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 2,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-034/1|zero_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-034/1|zero_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-034/1|zero_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-034/1|few_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-034/1|few_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-034/1|few_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-035/1|zero_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-035/1|zero_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-035/1|zero_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-035/1|few_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-035/1|few_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-035/1|few_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-036/1|zero_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 2,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-036/1|zero_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 2,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-036/1|zero_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 2,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-036/1|few_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 2,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-036/1|few_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 2,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-036/1|few_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 2,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-037/2|zero_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-037/2|zero_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-037/2|zero_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-037/2|few_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-037/2|few_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-037/2|few_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-038/2|zero_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-038/2|zero_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-038/2|zero_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-038/2|few_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-038/2|few_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-038/2|few_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-039/1|zero_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-039/1|zero_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-039/1|zero_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-039/1|few_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-039/1|few_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-039/1|few_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-039/2|zero_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-039/2|zero_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-039/2|zero_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-039/2|few_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-039/2|few_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-039/2|few_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-040/1|zero_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-040/1|zero_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-040/1|zero_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-040/1|few_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-040/1|few_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-040/1|few_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-040/2|zero_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-040/2|zero_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-040/2|zero_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-040/2|few_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-040/2|few_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-040/2|few_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-045/1|zero_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 42,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-045/1|zero_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 42,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-045/1|zero_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 42,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-045/1|few_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 42,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-045/1|few_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 42,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-045/1|few_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 42,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-046/1|zero_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-046/1|zero_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-046/1|zero_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-046/1|few_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-046/1|few_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-046/1|few_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-047/1|zero_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 2,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-047/1|zero_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 2,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-047/1|zero_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 2,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-047/1|few_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 2,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-047/1|few_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 2,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-047/1|few_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 2,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-048/1|zero_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 2,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-048/1|zero_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 2,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-048/1|zero_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 2,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-048/1|few_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 2,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-048/1|few_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 2,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-048/1|few_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 2,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-049/1|zero_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-049/1|zero_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-049/1|zero_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-049/1|few_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-049/1|few_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-049/1|few_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-050/1|zero_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-050/1|zero_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-050/1|zero_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-050/1|few_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-050/1|few_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-050/1|few_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-051/1|zero_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-051/1|zero_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-051/1|zero_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-051/1|few_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-051/1|few_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-051/1|few_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 1,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-052/1|zero_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 10,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-052/1|zero_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 10,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-052/1|zero_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 10,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-052/1|few_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 10,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-052/1|few_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 10,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-052/1|few_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 10,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-053/1|zero_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 2,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-053/1|zero_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 2,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-053/1|zero_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 2,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-053/1|few_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 2,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-053/1|few_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 2,
+      "missing_literals": [
+        "First_Race_Date=2001-03-04",
+        "Last_Race_Date=2021-12-12"
+      ],
+      "new_numeric_literals": [],
+      "review_flag": true
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-053/1|few_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 2,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-054/1|zero_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 60,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-054/1|zero_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 60,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-054/1|zero_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 60,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-054/1|few_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 60,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-054/1|few_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 60,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-054/1|few_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 60,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-055/1|zero_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 10,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-055/1|zero_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 10,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-055/1|zero_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 10,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-055/1|few_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 10,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-055/1|few_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 10,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-055/1|few_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 10,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-056/1|zero_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 2,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-056/1|zero_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 2,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-056/1|zero_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 2,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-056/1|few_shot|groq:openai/gpt-oss-120b",
+    "screen": {
+      "target_literals": 2,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-056/1|few_shot|groq:openai/gpt-oss-20b",
+    "screen": {
+      "target_literals": 2,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  },
+  {
+    "job_id": "QA-056/1|few_shot|groq:qwen/qwen3.8-27b",
+    "screen": {
+      "target_literals": 2,
+      "missing_literals": [],
+      "new_numeric_literals": [],
+      "review_flag": false
+    },
+    "error": null
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "metric": "Selected target-value presence (automatic literal screen, not semantic correctness)",
+  "cases": [
+    "QA-015/1",
+    "QA-022/1"
+  ],
+  "comparison": [
+    {
+      "run": "llm_baseline_2026_11_29",
+      "selected_answers": 12,
+      "all_target_values_present": 8,
+      "target_presence_rate": 0.6666666666666666
+    },
+    {
+      "run": "llm_partial_context_fix_2026_11_29",
+      "selected_answers": 12,
+      "all_target_values_present": 11,
+      "target_presence_rate": 0.9166666666666666
+    }
+  ],
+  "scope_check": "All six revised wins-ranking answers call the values wins; some still mention irrelevant sprint-point exclusions.",
+  "limitations": "Only three selected development cases rerun. One revised calendar response changed a date; Qwen few-shot included self-correction text. Some responses enumerate missing years. No complete faithfulness claim; human ratings remain blank. A full weakest-metric rerun remains after scoring the baseline."
+}

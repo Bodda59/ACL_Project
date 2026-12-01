@@ -1,0 +1,462 @@
+{
+  "purpose": "development threshold selection only; not final evaluation",
+  "objective": "minimize 3 * wrong accepted labels + missed labels; ties prefer existing thresholds",
+  "selected": {
+    "minimum_score": 0.77,
+    "minimum_margin": 0.015,
+    "correct": 88,
+    "wrong_label": 0,
+    "clarify_instead_of_label": 6,
+    "loss": 6
+  },
+  "candidates": [
+    {
+      "minimum_score": 0.77,
+      "minimum_margin": 0.015,
+      "correct": 88,
+      "wrong_label": 0,
+      "clarify_instead_of_label": 6,
+      "loss": 6
+    },
+    {
+      "minimum_score": 0.77,
+      "minimum_margin": 0.02,
+      "correct": 88,
+      "wrong_label": 0,
+      "clarify_instead_of_label": 6,
+      "loss": 6
+    },
+    {
+      "minimum_score": 0.8,
+      "minimum_margin": 0.015,
+      "correct": 88,
+      "wrong_label": 0,
+      "clarify_instead_of_label": 6,
+      "loss": 6
+    },
+    {
+      "minimum_score": 0.8,
+      "minimum_margin": 0.02,
+      "correct": 88,
+      "wrong_label": 0,
+      "clarify_instead_of_label": 6,
+      "loss": 6
+    },
+    {
+      "minimum_score": 0.82,
+      "minimum_margin": 0.015,
+      "correct": 88,
+      "wrong_label": 0,
+      "clarify_instead_of_label": 6,
+      "loss": 6
+    },
+    {
+      "minimum_score": 0.82,
+      "minimum_margin": 0.02,
+      "correct": 88,
+      "wrong_label": 0,
+      "clarify_instead_of_label": 6,
+      "loss": 6
+    },
+    {
+      "minimum_score": 0.85,
+      "minimum_margin": 0.015,
+      "correct": 88,
+      "wrong_label": 0,
+      "clarify_instead_of_label": 6,
+      "loss": 6
+    },
+    {
+      "minimum_score": 0.85,
+      "minimum_margin": 0.02,
+      "correct": 88,
+      "wrong_label": 0,
+      "clarify_instead_of_label": 6,
+      "loss": 6
+    },
+    {
+      "minimum_score": 0.77,
+      "minimum_margin": 0.005,
+      "correct": 92,
+      "wrong_label": 2,
+      "clarify_instead_of_label": 0,
+      "loss": 6
+    },
+    {
+      "minimum_score": 0.77,
+      "minimum_margin": 0.002,
+      "correct": 92,
+      "wrong_label": 2,
+      "clarify_instead_of_label": 0,
+      "loss": 6
+    },
+    {
+      "minimum_score": 0.77,
+      "minimum_margin": 0.0,
+      "correct": 92,
+      "wrong_label": 2,
+      "clarify_instead_of_label": 0,
+      "loss": 6
+    },
+    {
+      "minimum_score": 0.8,
+      "minimum_margin": 0.005,
+      "correct": 92,
+      "wrong_label": 2,
+      "clarify_instead_of_label": 0,
+      "loss": 6
+    },
+    {
+      "minimum_score": 0.8,
+      "minimum_margin": 0.002,
+      "correct": 92,
+      "wrong_label": 2,
+      "clarify_instead_of_label": 0,
+      "loss": 6
+    },
+    {
+      "minimum_score": 0.8,
+      "minimum_margin": 0.0,
+      "correct": 92,
+      "wrong_label": 2,
+      "clarify_instead_of_label": 0,
+      "loss": 6
+    },
+    {
+      "minimum_score": 0.82,
+      "minimum_margin": 0.005,
+      "correct": 92,
+      "wrong_label": 2,
+      "clarify_instead_of_label": 0,
+      "loss": 6
+    },
+    {
+      "minimum_score": 0.82,
+      "minimum_margin": 0.002,
+      "correct": 92,
+      "wrong_label": 2,
+      "clarify_instead_of_label": 0,
+      "loss": 6
+    },
+    {
+      "minimum_score": 0.82,
+      "minimum_margin": 0.0,
+      "correct": 92,
+      "wrong_label": 2,
+      "clarify_instead_of_label": 0,
+      "loss": 6
+    },
+    {
+      "minimum_score": 0.85,
+      "minimum_margin": 0.005,
+      "correct": 92,
+      "wrong_label": 2,
+      "clarify_instead_of_label": 0,
+      "loss": 6
+    },
+    {
+      "minimum_score": 0.85,
+      "minimum_margin": 0.002,
+      "correct": 92,
+      "wrong_label": 2,
+      "clarify_instead_of_label": 0,
+      "loss": 6
+    },
+    {
+      "minimum_score": 0.85,
+      "minimum_margin": 0.0,
+      "correct": 92,
+      "wrong_label": 2,
+      "clarify_instead_of_label": 0,
+      "loss": 6
+    },
+    {
+      "minimum_score": 0.77,
+      "minimum_margin": 0.01,
+      "correct": 90,
+      "wrong_label": 2,
+      "clarify_instead_of_label": 2,
+      "loss": 8
+    },
+    {
+      "minimum_score": 0.8,
+      "minimum_margin": 0.01,
+      "correct": 90,
+      "wrong_label": 2,
+      "clarify_instead_of_label": 2,
+      "loss": 8
+    },
+    {
+      "minimum_score": 0.82,
+      "minimum_margin": 0.01,
+      "correct": 90,
+      "wrong_label": 2,
+      "clarify_instead_of_label": 2,
+      "loss": 8
+    },
+    {
+      "minimum_score": 0.85,
+      "minimum_margin": 0.01,
+      "correct": 90,
+      "wrong_label": 2,
+      "clarify_instead_of_label": 2,
+      "loss": 8
+    },
+    {
+      "minimum_score": 0.77,
+      "minimum_margin": 0.03,
+      "correct": 85,
+      "wrong_label": 0,
+      "clarify_instead_of_label": 9,
+      "loss": 9
+    },
+    {
+      "minimum_score": 0.8,
+      "minimum_margin": 0.03,
+      "correct": 85,
+      "wrong_label": 0,
+      "clarify_instead_of_label": 9,
+      "loss": 9
+    },
+    {
+      "minimum_score": 0.82,
+      "minimum_margin": 0.03,
+      "correct": 85,
+      "wrong_label": 0,
+      "clarify_instead_of_label": 9,
+      "loss": 9
+    },
+    {
+      "minimum_score": 0.85,
+      "minimum_margin": 0.03,
+      "correct": 85,
+      "wrong_label": 0,
+      "clarify_instead_of_label": 9,
+      "loss": 9
+    },
+    {
+      "minimum_score": 0.75,
+      "minimum_margin": 0.015,
+      "correct": 87,
+      "wrong_label": 1,
+      "clarify_instead_of_label": 6,
+      "loss": 9
+    },
+    {
+      "minimum_score": 0.75,
+      "minimum_margin": 0.02,
+      "correct": 87,
+      "wrong_label": 1,
+      "clarify_instead_of_label": 6,
+      "loss": 9
+    },
+    {
+      "minimum_score": 0.7,
+      "minimum_margin": 0.02,
+      "correct": 87,
+      "wrong_label": 1,
+      "clarify_instead_of_label": 6,
+      "loss": 9
+    },
+    {
+      "minimum_score": 0.65,
+      "minimum_margin": 0.02,
+      "correct": 87,
+      "wrong_label": 1,
+      "clarify_instead_of_label": 6,
+      "loss": 9
+    },
+    {
+      "minimum_score": 0.75,
+      "minimum_margin": 0.005,
+      "correct": 91,
+      "wrong_label": 3,
+      "clarify_instead_of_label": 0,
+      "loss": 9
+    },
+    {
+      "minimum_score": 0.75,
+      "minimum_margin": 0.002,
+      "correct": 91,
+      "wrong_label": 3,
+      "clarify_instead_of_label": 0,
+      "loss": 9
+    },
+    {
+      "minimum_score": 0.75,
+      "minimum_margin": 0.0,
+      "correct": 91,
+      "wrong_label": 3,
+      "clarify_instead_of_label": 0,
+      "loss": 9
+    },
+    {
+      "minimum_score": 0.75,
+      "minimum_margin": 0.01,
+      "correct": 89,
+      "wrong_label": 3,
+      "clarify_instead_of_label": 2,
+      "loss": 11
+    },
+    {
+      "minimum_score": 0.75,
+      "minimum_margin": 0.03,
+      "correct": 84,
+      "wrong_label": 1,
+      "clarify_instead_of_label": 9,
+      "loss": 12
+    },
+    {
+      "minimum_score": 0.7,
+      "minimum_margin": 0.03,
+      "correct": 84,
+      "wrong_label": 1,
+      "clarify_instead_of_label": 9,
+      "loss": 12
+    },
+    {
+      "minimum_score": 0.65,
+      "minimum_margin": 0.03,
+      "correct": 84,
+      "wrong_label": 1,
+      "clarify_instead_of_label": 9,
+      "loss": 12
+    },
+    {
+      "minimum_score": 0.7,
+      "minimum_margin": 0.015,
+      "correct": 86,
+      "wrong_label": 2,
+      "clarify_instead_of_label": 6,
+      "loss": 12
+    },
+    {
+      "minimum_score": 0.65,
+      "minimum_margin": 0.015,
+      "correct": 86,
+      "wrong_label": 2,
+      "clarify_instead_of_label": 6,
+      "loss": 12
+    },
+    {
+      "minimum_score": 0.7,
+      "minimum_margin": 0.005,
+      "correct": 90,
+      "wrong_label": 4,
+      "clarify_instead_of_label": 0,
+      "loss": 12
+    },
+    {
+      "minimum_score": 0.7,
+      "minimum_margin": 0.002,
+      "correct": 90,
+      "wrong_label": 4,
+      "clarify_instead_of_label": 0,
+      "loss": 12
+    },
+    {
+      "minimum_score": 0.7,
+      "minimum_margin": 0.0,
+      "correct": 90,
+      "wrong_label": 4,
+      "clarify_instead_of_label": 0,
+      "loss": 12
+    },
+    {
+      "minimum_score": 0.65,
+      "minimum_margin": 0.005,
+      "correct": 90,
+      "wrong_label": 4,
+      "clarify_instead_of_label": 0,
+      "loss": 12
+    },
+    {
+      "minimum_score": 0.65,
+      "minimum_margin": 0.002,
+      "correct": 90,
+      "wrong_label": 4,
+      "clarify_instead_of_label": 0,
+      "loss": 12
+    },
+    {
+      "minimum_score": 0.65,
+      "minimum_margin": 0.0,
+      "correct": 90,
+      "wrong_label": 4,
+      "clarify_instead_of_label": 0,
+      "loss": 12
+    },
+    {
+      "minimum_score": 0.77,
+      "minimum_margin": 0.05,
+      "correct": 80,
+      "wrong_label": 0,
+      "clarify_instead_of_label": 14,
+      "loss": 14
+    },
+    {
+      "minimum_score": 0.75,
+      "minimum_margin": 0.05,
+      "correct": 80,
+      "wrong_label": 0,
+      "clarify_instead_of_label": 14,
+      "loss": 14
+    },
+    {
+      "minimum_score": 0.8,
+      "minimum_margin": 0.05,
+      "correct": 80,
+      "wrong_label": 0,
+      "clarify_instead_of_label": 14,
+      "loss": 14
+    },
+    {
+      "minimum_score": 0.82,
+      "minimum_margin": 0.05,
+      "correct": 80,
+      "wrong_label": 0,
+      "clarify_instead_of_label": 14,
+      "loss": 14
+    },
+    {
+      "minimum_score": 0.7,
+      "minimum_margin": 0.05,
+      "correct": 80,
+      "wrong_label": 0,
+      "clarify_instead_of_label": 14,
+      "loss": 14
+    },
+    {
+      "minimum_score": 0.85,
+      "minimum_margin": 0.05,
+      "correct": 80,
+      "wrong_label": 0,
+      "clarify_instead_of_label": 14,
+      "loss": 14
+    },
+    {
+      "minimum_score": 0.65,
+      "minimum_margin": 0.05,
+      "correct": 80,
+      "wrong_label": 0,
+      "clarify_instead_of_label": 14,
+      "loss": 14
+    },
+    {
+      "minimum_score": 0.7,
+      "minimum_margin": 0.01,
+      "correct": 88,
+      "wrong_label": 4,
+      "clarify_instead_of_label": 2,
+      "loss": 14
+    },
+    {
+      "minimum_score": 0.65,
+      "minimum_margin": 0.01,
+      "correct": 88,
+      "wrong_label": 4,
+      "clarify_instead_of_label": 2,
+      "loss": 14
+    }
+  ]
+}

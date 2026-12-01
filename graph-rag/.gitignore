@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.DS_Store
+evaluation/results/
+eval/results/turns.jsonl
+eval/results/**/.evaluation.lock
+logs/
+*.inspect.ndjson
+.cache/

@@ -1,0 +1,48 @@
+{
+  "created": "2026-11-29T19:21:54.599772+00:00",
+  "models": [
+    "groq:openai/gpt-oss-120b",
+    "groq:openai/gpt-oss-20b",
+    "groq:qwen/qwen3.8-27b"
+  ],
+  "max_completion_tokens": 3072,
+  "limitations": "Known development wording; literal screens are review aids, not correctness/faithfulness. System refusals are not model refusals. Prediction explanations excluded. Human ratings remain blank.",
+  "parent_baseline": "eval/results/llm_baseline_2026_11_29",
+  "experiment": "Focused regression on three demonstrated answer-completeness/scope cases, all 3 models and both styles. Not a full benchmark rerun or weakest-metric claim.",
+  "changed": "Task 4 returns available facts despite incomplete coverage; final instruction preserves requested list items; scope sentence follows actual metric.",
+  "prompt_sha256": "936244f4eb16aceab036fe058a40c8657d7c1f9845a5c1b722f69036672dda9e",
+  "baseline_fingerprints": {
+    "eval/llm_questions.json": "c2d719187676da1c58bebbf4b05f1dead64ee97ae3766d155039893b61e115be",
+    "scripts/evaluate_llm.py": "2caf15dbaafb040db1a8b260b1b9819ff21b6414ce7501aff0db8e3b0831ce67",
+    "src/acl_ms3/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/acl_ms3/config.py": "9ec692486203df0c6fe7d6c3bdb2be6f5f55d7c329249a6762e564fe7a65d547",
+    "src/acl_ms3/llm/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/acl_ms3/llm/fallback.py": "122774b4727a9420446dd6901344ae6e020daf3ddac4d86b12249a34f9ac6c8e",
+    "src/acl_ms3/llm/prompts.py": "7036d2d00a7c22092fec12ccfa44fc915e2e284410876c53d19988f4c211265b",
+    "src/acl_ms3/llm/providers.py": "ec72cb9d87120a7e120028cb9ae7acb5b8293381764b13ff5619b56f1888b724",
+    "src/acl_ms3/pipeline.py": "acda90f2eb46c890aebbd6d7fee2048b072038f05c8c8f26003df8cab3868d87",
+    "src/acl_ms3/retrieval/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/acl_ms3/retrieval/neo4j_client.py": "e6a29ae4a632dc06ec3a1da92a2de7cfc9ae29257e36e87742d37f6fa86fd0f7",
+    "src/acl_ms3/retrieval/router.py": "4004c9bc67a1e7495bd4f2345a801cd0efa8d8e6a5de5018ba1d4401533f1111",
+    "src/acl_ms3/retrieval/subgraph.py": "5bda5cb0c62f5b19191d375086189f0003a64debae4f25c7570edc0826396081",
+    "src/acl_ms3/retrieval/templates.py": "54134612420a976112e6bfd00cc7ed3a12c202f001b1ce80468d5f06c7eeda14",
+    "src/acl_ms3/turnlog.py": "21e0eb715e13554de2e0d781f038813b7791f7ede9c55284012613317c283bc2",
+    "src/acl_ms3/understanding/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/acl_ms3/understanding/embeddings.py": "d0fbe98dbbed09fa4b4687bee47d37451e0c9af3cad7594bf9a72b9241c08b98",
+    "src/acl_ms3/understanding/entities.py": "116b5e80f4316f5d9f3015ca2a5cc3baa1979bb8c584e39bf5d15660e4a43eff",
+    "src/acl_ms3/understanding/gazetteer.py": "c9eafc6715123e66fb34f108bc75bf691bb6ab428cc9c3baa55b48178f9d7695",
+    "src/acl_ms3/understanding/intents.py": "5a6b9b97a248a5da9eb70230a8925c7b61a99414d1a82b7218a0c7c5da2f618d",
+    "src/acl_ms3/understanding/rules.py": "9e146e242fa9b7026b057caa55e75d770b97630b52939642eadf707705a305f7",
+    "src/acl_ms3/understanding/session.py": "8060a7e5947546b80d49fdba6cad7fdb1ae51fae9248912efee2d4c4717a8859",
+    "data/aliases.json": "8fd8dca722bfdbd57f57e16706c81d89724c28785bf99a61291c03f26dffb0c4",
+    "data/classifier_development.json": "50a79a1efc900cc9b64489010eaf1d70cd60da26f26b32e456f3e4a7aa756817",
+    "data/embedding_settings.json": "acefc2636f03e05d5c33acdcd883d833de8190393f125b87bdff386f5adff1b7",
+    "data/gazetteer.json": "e80b361da4f9d53c035ae9fe42835cea4b6056c5a5573a0142d662862a25c919",
+    "data/intent_examples.json": "abf831560b07e3b78d0670ecfbac999e44d6f00fb329324e5796cfcaaf47f0cf"
+  },
+  "fingerprints": {
+    "scripts/evaluate_llm.py": "115c1b119a058b2f476b3ac205aa2090c459c95064ccdef471e8ed737434066b",
+    "src/acl_ms3/llm/prompts.py": "936244f4eb16aceab036fe058a40c8657d7c1f9845a5c1b722f69036672dda9e",
+    "src/acl_ms3/llm/providers.py": "ec72cb9d87120a7e120028cb9ae7acb5b8293381764b13ff5619b56f1888b724"
+  }
+}

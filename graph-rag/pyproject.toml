@@ -1,0 +1,23 @@
+[project]
+name = "acl-ms3"
+version = "0.1.0"
+description = "F1 question understanding and Neo4j graph retrieval"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastembed>=0.4",
+    "neo4j>=5.20",
+    "numpy>=1.26",
+    "python-dotenv>=1.0",
+]
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["uv_build>=0.8,<1"]
+build-backend = "uv_build"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-p no:cacheprovider"

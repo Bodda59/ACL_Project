@@ -1,0 +1,53 @@
+{
+  "created": "2026-11-30T18:19:59.317646+00:00",
+  "models": [
+    "groq:openai/gpt-oss-120b",
+    "gemini:gemini-3.5-flash-lite",
+    "openrouter:nvidia/nemotron-3.5-lightning:free"
+  ],
+  "intent_labels": [
+    "driver_performance",
+    "constructor_performance",
+    "head_to_head",
+    "race_circuit_facts",
+    "qualifying_grid",
+    "pit_stops",
+    "season_overview",
+    "recorded_issues",
+    "podium_prediction",
+    "out_of_scope"
+  ],
+  "max_completion_tokens": 3072,
+  "limitations": "Known development wording; literal screens are review aids, not correctness/faithfulness. System refusals are not model refusals. Prediction explanations excluded. Human ratings remain blank.",
+  "fingerprints": {
+    "eval/llm_questions.json": "933b1dd1ef09b4ee0f903f317b31cb0cf1369fef29c2c4d6eef3146ade2f8f72",
+    "scripts/evaluate_llm.py": "d6cb4fc45b883e6e072f7c4fbe49e291e959300053ac6c25748309490dbbd8c4",
+    "src/acl_ms3/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/acl_ms3/config.py": "9ec692486203df0c6fe7d6c3bdb2be6f5f55d7c329249a6762e564fe7a65d547",
+    "src/acl_ms3/llm/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/acl_ms3/llm/fallback.py": "122774b4727a9420446dd6901344ae6e020daf3ddac4d86b12249a34f9ac6c8e",
+    "src/acl_ms3/llm/prompts.py": "5c7a41016bf64bb8e8ee538f796c0129e14eca8fd6afc75fa388093b43bb2bd6",
+    "src/acl_ms3/llm/providers.py": "a70e0bf72db7908b2d13608e04a2368e166f29d02ea4239ac7694b9e87f5c054",
+    "src/acl_ms3/pipeline.py": "2ebed0c470b794e84a2a42793cd8b54c295950200eb931d7016a5012278c2dd9",
+    "src/acl_ms3/retrieval/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/acl_ms3/retrieval/neo4j_client.py": "e6a29ae4a632dc06ec3a1da92a2de7cfc9ae29257e36e87742d37f6fa86fd0f7",
+    "src/acl_ms3/retrieval/router.py": "29ece057d89563eb5674f4ed7a887e75d8fac76dc22f6c338c1567f1d72d07d7",
+    "src/acl_ms3/retrieval/subgraph.py": "5bda5cb0c62f5b19191d375086189f0003a64debae4f25c7570edc0826396081",
+    "src/acl_ms3/retrieval/templates.py": "d476a38ad68cfab3010c03f7c8c524b1c1482be3b4f3fd2eb3c1aa1554774aad",
+    "src/acl_ms3/turnlog.py": "21e0eb715e13554de2e0d781f038813b7791f7ede9c55284012613317c283bc2",
+    "src/acl_ms3/understanding/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/acl_ms3/understanding/embeddings.py": "790994100d4567455f0874b00d5424c3b47d0c8e7bd3c8ee55aa0c01f3d060a8",
+    "src/acl_ms3/understanding/entities.py": "9c1aeda7c8d54192d7e1533293fe56ae1bb32ea9ee5860200675001681caf751",
+    "src/acl_ms3/understanding/gazetteer.py": "c9eafc6715123e66fb34f108bc75bf691bb6ab428cc9c3baa55b48178f9d7695",
+    "src/acl_ms3/understanding/intents.py": "90f198893a8d282793302e2c776075cee7da2fd2c62ab138095632a1474b8434",
+    "src/acl_ms3/understanding/issues.py": "fa7e94248ab53068db2e0783289b2ecc30a846e5377c88bfd8ccfcee58fbdfa4",
+    "src/acl_ms3/understanding/rules.py": "1623d1fee9baddb612712b27d8413080d3f8aeeac7e49d7d4da96a1c49abdedc",
+    "src/acl_ms3/understanding/session.py": "0c00eb9a821517e8f916d6ae5d322e5899bfabb97728b5888d289ebc46c96112",
+    "data/aliases.json": "8fd8dca722bfdbd57f57e16706c81d89724c28785bf99a61291c03f26dffb0c4",
+    "data/classifier_development.json": "7a5bc640bee2d8b652d6f5e16a10e62bb05cba8f367366540e50788c65d4036a",
+    "data/embedding_settings.json": "ca01d90f5d0c7e373c48a2cec9397b97736654e3061d6ebc5877e7bd9104ba81",
+    "data/gazetteer.json": "e80b361da4f9d53c035ae9fe42835cea4b6056c5a5573a0142d662862a25c919",
+    "data/intent_examples.json": "a4c3bcc6ed9d56a7d50062d24c1ca23841e336f1cbd7a6d072fa072c2863c7b2",
+    "data/issue_statuses.json": "3188c00972cc7b116eccc375fc64aaba3df16914c51e9cf80c85d8778e4fead5"
+  }
+}

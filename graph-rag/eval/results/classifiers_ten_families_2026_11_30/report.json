@@ -1,0 +1,6534 @@
+{
+  "purpose": "development review; not final evaluation",
+  "timestamp": "2026-11-30T18:15:50.351797+00:00",
+  "model": "BAAI/bge-small-en-v1.5",
+  "minimum_score": 0.77,
+  "minimum_margin": 0.015,
+  "fingerprints": {
+    "src/acl_ms3/understanding/rules.py": "1623d1fee9baddb612712b27d8413080d3f8aeeac7e49d7d4da96a1c49abdedc",
+    "src/acl_ms3/understanding/intents.py": "e050ed8318fd7af71a0feaf95d41c0a942607987170676f72abcdb9625e4ff96",
+    "src/acl_ms3/understanding/embeddings.py": "790994100d4567455f0874b00d5424c3b47d0c8e7bd3c8ee55aa0c01f3d060a8",
+    "data/intent_examples.json": "a4c3bcc6ed9d56a7d50062d24c1ca23841e336f1cbd7a6d072fa072c2863c7b2",
+    "data/classifier_development.json": "7a5bc640bee2d8b652d6f5e16a10e62bb05cba8f367366540e50788c65d4036a"
+  },
+  "summary": {
+    "rules": {
+      "cases": 94,
+      "correct": 94,
+      "wrong_label": 0,
+      "clarify_instead_of_label": 0,
+      "accuracy": 1.0,
+      "scope": "development only; known overlap; not held-out performance"
+    },
+    "embedding": {
+      "cases": 94,
+      "correct": 88,
+      "wrong_label": 0,
+      "clarify_instead_of_label": 6,
+      "accuracy": 0.9362,
+      "scope": "development only; known overlap; not held-out performance"
+    }
+  },
+  "rows": [
+    {
+      "question": "How many points did Norris score in 2023?",
+      "expected_intent": "driver_performance",
+      "source": "existing development query case",
+      "id": "DEV-001",
+      "masked": "how many points did <driver> score in <year>",
+      "rules": {
+        "intent": "driver_performance",
+        "method": "rules",
+        "status": "classified",
+        "reason": "one driver and a performance measure",
+        "scores": []
+      },
+      "embedding": {
+        "intent": "driver_performance",
+        "method": "embedding",
+        "status": "classified",
+        "reason": "nearest example",
+        "scores": [
+          {
+            "intent": "driver_performance",
+            "score": 1.0
+          },
+          {
+            "intent": "constructor_performance",
+            "score": 0.8644
+          },
+          {
+            "intent": "qualifying_grid",
+            "score": 0.8531
+          }
+        ]
+      },
+      "embedding_ranking_raw": [
+        [
+          "driver_performance",
+          0.9999998534991923
+        ],
+        [
+          "constructor_performance",
+          0.8643957575172558
+        ],
+        [
+          "qualifying_grid",
+          0.8531399195821474
+        ],
+        [
+          "head_to_head",
+          0.846191387532477
+        ],
+        [
+          "pit_stops",
+          0.8458753241043555
+        ],
+        [
+          "recorded_issues",
+          0.8446723137018475
+        ],
+        [
+          "season_overview",
+          0.8435873951221238
+        ],
+        [
+          "podium_prediction",
+          0.8091633803012513
+        ],
+        [
+          "race_circuit_facts",
+          0.7996627494777491
+        ],
+        [
+          "out_of_scope",
+          0.6902036672914618
+        ]
+      ]
+    },
+    {
+      "question": "How many times did Ocon retire in 2021, and why?",
+      "expected_intent": "recorded_issues",
+      "source": "existing development query case",
+      "id": "DEV-002",
+      "masked": "how many times did <driver> retire in <year> and why",
+      "rules": {
+        "intent": "recorded_issues",
+        "method": "rules",
+        "status": "classified",
+        "reason": "recorded issue/incident wording",
+        "scores": []
+      },
+      "embedding": {
+        "intent": "recorded_issues",
+        "method": "embedding",
+        "status": "classified",
+        "reason": "nearest example",
+        "scores": [
+          {
+            "intent": "recorded_issues",
+            "score": 0.9817
+          },
+          {
+            "intent": "driver_performance",
+            "score": 0.8731
+          },
+          {
+            "intent": "qualifying_grid",
+            "score": 0.8688
+          }
+        ]
+      },
+      "embedding_ranking_raw": [
+        [
+          "recorded_issues",
+          0.9816764561425263
+        ],
+        [
+          "driver_performance",
+          0.8731145268320726
+        ],
+        [
+          "qualifying_grid",
+          0.8688264086100844
+        ],
+        [
+          "season_overview",
+          0.8167527025182564
+        ],
+        [
+          "pit_stops",
+          0.8153765549194397
+        ],
+        [
+          "constructor_performance",
+          0.8143883456375138
+        ],
+        [
+          "head_to_head",
+          0.8064129270332955
+        ],
+        [
+          "podium_prediction",
+          0.8020599424794377
+        ],
+        [
+          "race_circuit_facts",
+          0.7885382161179066
+        ],
+        [
+          "out_of_scope",
+          0.706457951648418
+        ]
+      ]
+    },
+    {
+      "question": "What is Alonso's average finish at Monaco?",
+      "expected_intent": "driver_performance",
+      "source": "existing development query case",
+      "id": "DEV-003",
+      "masked": "what is <driver> average finish at <circuit>",
+      "rules": {
+        "intent": "driver_performance",
+        "method": "rules",
+        "status": "classified",
+        "reason": "one driver and a performance measure",
+        "scores": []
+      },
+      "embedding": {
+        "intent": "driver_performance",
+        "method": "embedding",
+        "status": "classified",
+        "reason": "nearest example",
+        "scores": [
+          {
+            "intent": "driver_performance",
+            "score": 0.9699
+          },
+          {
+            "intent": "podium_prediction",
+            "score": 0.7959
+          },
+          {
+            "intent": "head_to_head",
+            "score": 0.7802
+          }
+        ]
+      },
+      "embedding_ranking_raw": [
+        [
+          "driver_performance",
+          0.9699184827489309
+        ],
+        [
+          "podium_prediction",
+          0.7959492756038352
+        ],
+        [
+          "head_to_head",
+          0.7802424414579793
+        ],
+        [
+          "race_circuit_facts",
+          0.7705478289284449
+        ],
+        [
+          "qualifying_grid",
+          0.7654011890789424
+        ],
+        [
+          "recorded_issues",
+          0.7622521612487629
+        ],
+        [
+          "out_of_scope",
+          0.7532726422508598
+        ],
+        [
+          "constructor_performance",
+          0.7513550431653777
+        ],
+        [
+          "pit_stops",
+          0.7370652283143637
+        ],
+        [
+          "season_overview",
+          0.6806987759560192
+        ]
+      ]
+    },
+    {
+      "question": "Show Piastri's results in every race of 2023.",
+      "expected_intent": "driver_performance",
+      "source": "existing development query case",
+      "id": "DEV-004",
+      "masked": "show <driver> results in every race of <year>",
+      "rules": {
+        "intent": "driver_performance",
+        "method": "rules",
+        "status": "classified",
+        "reason": "one driver and a performance measure",
+        "scores": []
+      },
+      "embedding": {
+        "intent": null,
+        "method": "embedding",
+        "status": "unsure",
+        "reason": "margin 0.014 below 0.015",
+        "scores": [
+          {
+            "intent": "season_overview",
+            "score": 0.9172
+          },
+          {
+            "intent": "driver_performance",
+            "score": 0.9035
+          },
+          {
+            "intent": "race_circuit_facts",
+            "score": 0.8815
+          }
+        ]
+      },
+      "embedding_ranking_raw": [
+        [
+          "season_overview",
+          0.9171625696440313
+        ],
+        [
+          "driver_performance",
+          0.9035018643407837
+        ],
+        [
+          "race_circuit_facts",
+          0.881476566660573
+        ],
+        [
+          "pit_stops",
+          0.8731802601274135
+        ],
+        [
+          "constructor_performance",
+          0.8588001877290014
+        ],
+        [
+          "qualifying_grid",
+          0.8558393871198129
+        ],
+        [
+          "head_to_head",
+          0.8424351691269869
+        ],
+        [
+          "podium_prediction",
+          0.8415903076179581
+        ],
+        [
+          "recorded_issues",
+          0.7952137584376064
+        ],
+        [
+          "out_of_scope",
+          0.7056168265940315
+        ]
+      ]
+    },
+    {
+      "question": "How many points did Leclerc score in each season?",
+      "expected_intent": "driver_performance",
+      "source": "existing development query case",
+      "id": "DEV-005",
+      "masked": "how many points did <driver> score in each season",
+      "rules": {
+        "intent": "driver_performance",
+        "method": "rules",
+        "status": "classified",
+        "reason": "one driver and a performance measure",
+        "scores": []
+      },
+      "embedding": {
+        "intent": "driver_performance",
+        "method": "embedding",
+        "status": "classified",
+        "reason": "nearest example",
+        "scores": [
+          {
+            "intent": "driver_performance",
+            "score": 0.8907
+          },
+          {
+            "intent": "constructor_performance",
+            "score": 0.8237
+          },
+          {
+            "intent": "season_overview",
+            "score": 0.8015
+          }
+        ]
+      },
+      "embedding_ranking_raw": [
+        [
+          "driver_performance",
+          0.890662548107653
+        ],
+        [
+          "constructor_performance",
+          0.8236544763557432
+        ],
+        [
+          "season_overview",
+          0.8014670137000088
+        ],
+        [
+          "qualifying_grid",
+          0.768028265644714
+        ],
+        [
+          "pit_stops",
+          0.766908173029979
+        ],
+        [
+          "head_to_head",
+          0.7627442678250944
+        ],
+        [
+          "recorded_issues",
+          0.7408966759746882
+        ],
+        [
+          "out_of_scope",
+          0.7247348386962487
+        ],
+        [
+          "podium_prediction",
+          0.7162487192979266
+        ],
+        [
+          "race_circuit_facts",
+          0.7127438098056901
+        ]
+      ]
+    },
+    {
+      "question": "How many points did McLaren score in 2024?",
+      "expected_intent": "constructor_performance",
+      "source": "existing development query case",
+      "id": "DEV-006",
+      "masked": "how many points did <team> score in <year>",
+      "rules": {
+        "intent": "constructor_performance",
+        "method": "rules",
+        "status": "classified",
+        "reason": "team performance measure, including driver points splits",
+        "scores": []
+      },
+      "embedding": {
+        "intent": "constructor_performance",
+        "method": "embedding",
+        "status": "classified",
+        "reason": "nearest example",
+        "scores": [
+          {
+            "intent": "constructor_performance",
+            "score": 1.0
+          },
+          {
+            "intent": "head_to_head",
+            "score": 0.91
+          },
+          {
+            "intent": "season_overview",
+            "score": 0.8749
+          }
+        ]
+      },
+      "embedding_ranking_raw": [
+        [
+          "constructor_performance",
+          0.9999996582089805
+        ],
+        [
+          "head_to_head",
+          0.9100318007007212
+        ],
+        [
+          "season_overview",
+          0.8749117073800207
+        ],
+        [
+          "driver_performance",
+          0.8596121682277539
+        ],
+        [
+          "recorded_issues",
+          0.834802292526638
+        ],
+        [
+          "qualifying_grid",
+          0.7382074102042109
+        ],
+        [
+          "pit_stops",
+          0.7278079660456873
+        ],
+        [
+          "race_circuit_facts",
+          0.7201582788981328
+        ],
+        [
+          "podium_prediction",
+          0.7054015595291493
+        ],
+        [
+          "out_of_scope",
+          0.6512993774086493
+        ]
+      ]
+    },
+    {
+      "question": "How reliable was Williams between 2014 and 2021?",
+      "expected_intent": "constructor_performance",
+      "source": "existing development query case",
+      "id": "DEV-007",
+      "masked": "how reliable was <team> <range>",
+      "rules": {
+        "intent": "constructor_performance",
+        "method": "rules",
+        "status": "classified",
+        "reason": "team performance measure, including driver points splits",
+        "scores": []
+      },
+      "embedding": {
+        "intent": "constructor_performance",
+        "method": "embedding",
+        "status": "classified",
+        "reason": "nearest example",
+        "scores": [
+          {
+            "intent": "constructor_performance",
+            "score": 0.8971
+          },
+          {
+            "intent": "recorded_issues",
+            "score": 0.8706
+          },
+          {
+            "intent": "head_to_head",
+            "score": 0.8307
+          }
+        ]
+      },
+      "embedding_ranking_raw": [
+        [
+          "constructor_performance",
+          0.8970739453909835
+        ],
+        [
+          "recorded_issues",
+          0.870572262505409
+        ],
+        [
+          "head_to_head",
+          0.8306664728104235
+        ],
+        [
+          "season_overview",
+          0.7957043806072055
+        ],
+        [
+          "driver_performance",
+          0.7812355899993992
+        ],
+        [
+          "race_circuit_facts",
+          0.7370341091443566
+        ],
+        [
+          "qualifying_grid",
+          0.6944818104162834
+        ],
+        [
+          "podium_prediction",
+          0.6935844626488008
+        ],
+        [
+          "pit_stops",
+          0.6877811848899602
+        ],
+        [
+          "out_of_scope",
+          0.6641846383665839
+        ]
+      ]
+    },
+    {
+      "question": "Why did Haas cars retire in 2023?",
+      "expected_intent": "recorded_issues",
+      "source": "existing development query case",
+      "id": "DEV-008",
+      "masked": "why did <team> cars retire in <year>",
+      "rules": {
+        "intent": "recorded_issues",
+        "method": "rules",
+        "status": "classified",
+        "reason": "recorded issue/incident wording",
+        "scores": []
+      },
+      "embedding": {
+        "intent": "recorded_issues",
+        "method": "embedding",
+        "status": "classified",
+        "reason": "nearest example",
+        "scores": [
+          {
+            "intent": "recorded_issues",
+            "score": 1.0
+          },
+          {
+            "intent": "constructor_performance",
+            "score": 0.8245
+          },
+          {
+            "intent": "season_overview",
+            "score": 0.7885
+          }
+        ]
+      },
+      "embedding_ranking_raw": [
+        [
+          "recorded_issues",
+          0.9999997924186762
+        ],
+        [
+          "constructor_performance",
+          0.8244585533327591
+        ],
+        [
+          "season_overview",
+          0.7884609737601972
+        ],
+        [
+          "head_to_head",
+          0.7349752439703905
+        ],
+        [
+          "driver_performance",
+          0.7152292777461151
+        ],
+        [
+          "qualifying_grid",
+          0.7054362532013417
+        ],
+        [
+          "pit_stops",
+          0.6923895113849781
+        ],
+        [
+          "race_circuit_facts",
+          0.681614237260189
+        ],
+        [
+          "podium_prediction",
+          0.6655644536415001
+        ],
+        [
+          "out_of_scope",
+          0.6183251130007448
+        ]
+      ]
+    },
+    {
+      "question": "How were Red Bull's 2023 points split between its drivers?",
+      "expected_intent": "constructor_performance",
+      "source": "existing development query case",
+      "id": "DEV-009",
+      "masked": "how were <team> <year> points split between its drivers",
+      "rules": {
+        "intent": "constructor_performance",
+        "method": "rules",
+        "status": "classified",
+        "reason": "team performance measure, including driver points splits",
+        "scores": []
+      },
+      "embedding": {
+        "intent": "constructor_performance",
+        "method": "embedding",
+        "status": "classified",
+        "reason": "nearest example",
+        "scores": [
+          {
+            "intent": "constructor_performance",
+            "score": 0.9127
+          },
+          {
+            "intent": "season_overview",
+            "score": 0.8742
+          },
+          {
+            "intent": "driver_performance",
+            "score": 0.8661
+          }
+        ]
+      },
+      "embedding_ranking_raw": [
+        [
+          "constructor_performance",
+          0.9127342533565529
+        ],
+        [
+          "season_overview",
+          0.8742261098665618
+        ],
+        [
+          "driver_performance",
+          0.8660839896689152
+        ],
+        [
+          "head_to_head",
+          0.8504736803682527
+        ],
+        [
+          "pit_stops",
+          0.8241915248092386
+        ],
+        [
+          "qualifying_grid",
+          0.8209803090056906
+        ],
+        [
+          "recorded_issues",
+          0.7937137171365777
+        ],
+        [
+          "podium_prediction",
+          0.7762446625607791
+        ],
+        [
+          "race_circuit_facts",
+          0.7726385441795014
+        ],
+        [
+          "out_of_scope",
+          0.6870921774973306
+        ]
+      ]
+    },
+    {
+      "question": "How many points did Aston Martin score each season from 2021 to 2024?",
+      "expected_intent": "constructor_performance",
+      "source": "existing development query case",
+      "id": "DEV-010",
+      "masked": "how many points did <team> score each season <range>",
+      "rules": {
+        "intent": "constructor_performance",
+        "method": "rules",
+        "status": "classified",
+        "reason": "team performance measure, including driver points splits",
+        "scores": []
+      },
+      "embedding": {
+        "intent": "constructor_performance",
+        "method": "embedding",
+        "status": "classified",
+        "reason": "nearest example",
+        "scores": [
+          {
+            "intent": "constructor_performance",
+            "score": 0.9341
+          },
+          {
+            "intent": "head_to_head",
+            "score": 0.8655
+          },
+          {
+            "intent": "driver_performance",
+            "score": 0.8654
+          }
+        ]
+      },
+      "embedding_ranking_raw": [
+        [
+          "constructor_performance",
+          0.9340944341565127
+        ],
+        [
+          "head_to_head",
+          0.8655059526857898
+        ],
+        [
+          "driver_performance",
+          0.8653503542466605
+        ],
+        [
+          "season_overview",
+          0.8109672600311417
+        ],
+        [
+          "recorded_issues",
+          0.8069317613272738
+        ],
+        [
+          "race_circuit_facts",
+          0.7518512068102515
+        ],
+        [
+          "qualifying_grid",
+          0.6795793865861128
+        ],
+        [
+          "pit_stops",
+          0.6780537547532941
+        ],
+        [
+          "out_of_scope",
+          0.6622120498400008
+        ],
+        [
+          "podium_prediction",
+          0.6536047834023043
+        ]
+      ]
+    },
+    {
+      "question": "Who finished ahead more often, Norris or Ricciardo at McLaren?",
+      "expected_intent": "head_to_head",
+      "source": "existing development query case",
+      "id": "DEV-011",
+      "masked": "who finished ahead more often <driver> or <driver> at <team>",
+      "rules": {
+        "intent": "head_to_head",
+        "method": "rules",
+        "status": "classified",
+        "reason": "two entities of one type with a comparison",
+        "scores": []
+      },
+      "embedding": {
+        "intent": "head_to_head",
+        "method": "embedding",
+        "status": "classified",
+        "reason": "nearest example",
+        "scores": [
+          {
+            "intent": "head_to_head",
+            "score": 0.9952
+          },
+          {
+            "intent": "constructor_performance",
+            "score": 0.8638
+          },
+          {
+            "intent": "driver_performance",
+            "score": 0.8459
+          }
+        ]
+      },
+      "embedding_ranking_raw": [
+        [
+          "head_to_head",
+          0.9951520920835412
+        ],
+        [
+          "constructor_performance",
+          0.8637748436678119
+        ],
+        [
+          "driver_performance",
+          0.845906110423662
+        ],
+        [
+          "podium_prediction",
+          0.7738623987552403
+        ],
+        [
+          "out_of_scope",
+          0.7737972435407576
+        ],
+        [
+          "season_overview",
+          0.769113913218324
+        ],
+        [
+          "qualifying_grid",
+          0.752021076603195
+        ],
+        [
+          "recorded_issues",
+          0.7359864331400742
+        ],
+        [
+          "race_circuit_facts",
+          0.721848733167114
+        ],
+        [
+          "pit_stops",
+          0.7187491323527102
+        ]
+      ]
+    },
+    {
+      "question": "Compare Ayrton Senna's and Prost's career wins and podiums.",
+      "expected_intent": "head_to_head",
+      "source": "existing development query case",
+      "id": "DEV-012",
+      "masked": "compare <driver> and <driver> career wins and podiums",
+      "rules": {
+        "intent": "head_to_head",
+        "method": "rules",
+        "status": "classified",
+        "reason": "two entities of one type with a comparison",
+        "scores": []
+      },
+      "embedding": {
+        "intent": "head_to_head",
+        "method": "embedding",
+        "status": "classified",
+        "reason": "nearest example",
+        "scores": [
+          {
+            "intent": "head_to_head",
+            "score": 0.9795
+          },
+          {
+            "intent": "driver_performance",
+            "score": 0.8699
+          },
+          {
+            "intent": "podium_prediction",
+            "score": 0.8084
+          }
+        ]
+      },
+      "embedding_ranking_raw": [
+        [
+          "head_to_head",
+          0.9794547687997222
+        ],
+        [
+          "driver_performance",
+          0.869877690126122
+        ],
+        [
+          "podium_prediction",
+          0.8084122168190938
+        ],
+        [
+          "season_overview",
+          0.779954142668688
+        ],
+        [
+          "constructor_performance",
+          0.7721749809769153
+        ],
+        [
+          "qualifying_grid",
+          0.7648189640490153
+        ],
+        [
+          "race_circuit_facts",
+          0.7545537427140765
+        ],
+        [
+          "pit_stops",
+          0.7503024022053308
+        ],
+        [
+          "out_of_scope",
+          0.7187394553621556
+        ],
+        [
+          "recorded_issues",
+          0.7146397876334034
+        ]
+      ]
+    },
+    {
+      "question": "Who started ahead more often in 2023, Russell or Lewis Hamilton?",
+      "expected_intent": "head_to_head",
+      "source": "existing development query case",
+      "id": "DEV-013",
+      "masked": "who started ahead more often in <year> <driver> or <driver>",
+      "rules": {
+        "intent": "head_to_head",
+        "method": "rules",
+        "status": "classified",
+        "reason": "two entities of one type with a comparison",
+        "scores": []
+      },
+      "embedding": {
+        "intent": "head_to_head",
+        "method": "embedding",
+        "status": "classified",
+        "reason": "nearest example",
+        "scores": [
+          {
+            "intent": "head_to_head",
+            "score": 0.8607
+          },
+          {
+            "intent": "driver_performance",
+            "score": 0.8162
+          },
+          {
+            "intent": "season_overview",
+            "score": 0.8153
+          }
+        ]
+      },
+      "embedding_ranking_raw": [
+        [
+          "head_to_head",
+          0.8607297997588863
+        ],
+        [
+          "driver_performance",
+          0.8161756427857592
+        ],
+        [
+          "season_overview",
+          0.8152917147124961
+        ],
+        [
+          "recorded_issues",
+          0.8082897494052923
+        ],
+        [
+          "qualifying_grid",
+          0.8039436409446568
+        ],
+        [
+          "out_of_scope",
+          0.7936137165771027
+        ],
+        [
+          "constructor_performance",
+          0.7889891704394831
+        ],
+        [
+          "race_circuit_facts",
+          0.7533385158430785
+        ],
+        [
+          "podium_prediction",
+          0.7531205860202944
+        ],
+        [
+          "pit_stops",
+          0.7487490449230094
+        ]
+      ]
+    },
+    {
+      "question": "Compare Ferrari and Mercedes points in 2022.",
+      "expected_intent": "head_to_head",
+      "source": "existing development query case",
+      "id": "DEV-014",
+      "masked": "compare <team> and <team> points in <year>",
+      "rules": {
+        "intent": "head_to_head",
+        "method": "rules",
+        "status": "classified",
+        "reason": "two entities of one type with a comparison",
+        "scores": []
+      },
+      "embedding": {
+        "intent": "head_to_head",
+        "method": "embedding",
+        "status": "classified",
+        "reason": "nearest example",
+        "scores": [
+          {
+            "intent": "head_to_head",
+            "score": 1.0
+          },
+          {
+            "intent": "constructor_performance",
+            "score": 0.9101
+          },
+          {
+            "intent": "season_overview",
+            "score": 0.8349
+          }
+        ]
+      },
+      "embedding_ranking_raw": [
+        [
+          "head_to_head",
+          0.9999998575553419
+        ],
+        [
+          "constructor_performance",
+          0.9100667304786938
+        ],
+        [
+          "season_overview",
+          0.834932790747904
+        ],
+        [
+          "recorded_issues",
+          0.8246391270474756
+        ],
+        [
+          "driver_performance",
+          0.8193978391718402
+        ],
+        [
+          "race_circuit_facts",
+          0.7354066209098307
+        ],
+        [
+          "qualifying_grid",
+          0.7178872090272808
+        ],
+        [
+          "pit_stops",
+          0.7122659213947992
+        ],
+        [
+          "out_of_scope",
+          0.7005952344150674
+        ],
+        [
+          "podium_prediction",
+          0.695051073768877
+        ]
+      ]
+    },
+    {
+      "question": "Who won the 2019 German Grand Prix?",
+      "expected_intent": "race_circuit_facts",
+      "source": "existing development query case",
+      "id": "DEV-015",
+      "masked": "who won the <year> <gp>",
+      "rules": {
+        "intent": "race_circuit_facts",
+        "method": "rules",
+        "status": "classified",
+        "reason": "one named race",
+        "scores": []
+      },
+      "embedding": {
+        "intent": "race_circuit_facts",
+        "method": "embedding",
+        "status": "classified",
+        "reason": "nearest example",
+        "scores": [
+          {
+            "intent": "race_circuit_facts",
+            "score": 1.0
+          },
+          {
+            "intent": "qualifying_grid",
+            "score": 0.921
+          },
+          {
+            "intent": "driver_performance",
+            "score": 0.8909
+          }
+        ]
+      },
+      "embedding_ranking_raw": [
+        [
+          "race_circuit_facts",
+          0.9999999999999998
+        ],
+        [
+          "qualifying_grid",
+          0.9210017458987628
+        ],
+        [
+          "driver_performance",
+          0.8908654109355947
+        ],
+        [
+          "recorded_issues",
+          0.8837917181413729
+        ],
+        [
+          "season_overview",
+          0.8791345531496524
+        ],
+        [
+          "pit_stops",
+          0.8764336984998145
+        ],
+        [
+          "podium_prediction",
+          0.8611944133210967
+        ],
+        [
+          "constructor_performance",
+          0.8323387938818912
+        ],
+        [
+          "head_to_head",
+          0.8163709247476039
+        ],
+        [
+          "out_of_scope",
+          0.6659038886201472
+        ]
+      ]
+    },
+    {
+      "question": "Where did Albon finish at the 2020 Tuscan Grand Prix?",
+      "expected_intent": "race_circuit_facts",
+      "source": "existing development query case",
+      "id": "DEV-016",
+      "masked": "where did <driver> finish at the <year> <gp>",
+      "rules": {
+        "intent": "race_circuit_facts",
+        "method": "rules",
+        "status": "classified",
+        "reason": "one named race",
+        "scores": []
+      },
+      "embedding": {
+        "intent": "race_circuit_facts",
+        "method": "embedding",
+        "status": "classified",
+        "reason": "nearest example",
+        "scores": [
+          {
+            "intent": "race_circuit_facts",
+            "score": 1.0
+          },
+          {
+            "intent": "qualifying_grid",
+            "score": 0.9161
+          },
+          {
+            "intent": "pit_stops",
+            "score": 0.8979
+          }
+        ]
+      },
+      "embedding_ranking_raw": [
+        [
+          "race_circuit_facts",
+          0.9999999999999998
+        ],
+        [
+          "qualifying_grid",
+          0.9160675278833612
+        ],
+        [
+          "pit_stops",
+          0.8979099967653636
+        ],
+        [
+          "podium_prediction",
+          0.8853060610740302
+        ],
+        [
+          "driver_performance",
+          0.8812577083653185
+        ],
+        [
+          "recorded_issues",
+          0.8738156854748784
+        ],
+        [
+          "season_overview",
+          0.8643722590242842
+        ],
+        [
+          "head_to_head",
+          0.8433388870729004
+        ],
+        [
+          "constructor_performance",
+          0.821636719172902
+        ],
+        [
+          "out_of_scope",
+          0.7487648975544219
+        ]
+      ]
+    },
+    {
+      "question": "How did Ferrari's drivers finish at the 2022 Monaco Grand Prix?",
+      "expected_intent": "race_circuit_facts",
+      "source": "existing development query case",
+      "id": "DEV-017",
+      "masked": "how did <team> drivers finish at the <year> <gp>",
+      "rules": {
+        "intent": "race_circuit_facts",
+        "method": "rules",
+        "status": "classified",
+        "reason": "one named race",
+        "scores": []
+      },
+      "embedding": {
+        "intent": "race_circuit_facts",
+        "method": "embedding",
+        "status": "classified",
+        "reason": "nearest example",
+        "scores": [
+          {
+            "intent": "race_circuit_facts",
+            "score": 0.9182
+          },
+          {
+            "intent": "pit_stops",
+            "score": 0.8933
+          },
+          {
+            "intent": "qualifying_grid",
+            "score": 0.885
+          }
+        ]
+      },
+      "embedding_ranking_raw": [
+        [
+          "race_circuit_facts",
+          0.9181508290283165
+        ],
+        [
+          "pit_stops",
+          0.8932534518162506
+        ],
+        [
+          "qualifying_grid",
+          0.8850488057263146
+        ],
+        [
+          "recorded_issues",
+          0.86197234781773
+        ],
+        [
+          "podium_prediction",
+          0.8591709108841492
+        ],
+        [
+          "constructor_performance",
+          0.858018422069141
+        ],
+        [
+          "driver_performance",
+          0.8502361057308838
+        ],
+        [
+          "season_overview",
+          0.8436726202086655
+        ],
+        [
+          "head_to_head",
+          0.8214845119332119
+        ],
+        [
+          "out_of_scope",
+          0.736218787040609
+        ]
+      ]
+    },
+    {
+      "question": "Who retired from the 2022 Bahrain Grand Prix, and why?",
+      "expected_intent": "recorded_issues",
+      "source": "existing development query case",
+      "id": "DEV-018",
+      "masked": "who retired from the <year> <gp> and why",
+      "rules": {
+        "intent": "recorded_issues",
+        "method": "rules",
+        "status": "classified",
+        "reason": "recorded issue/incident wording",
+        "scores": []
+      },
+      "embedding": {
+        "intent": "recorded_issues",
+        "method": "embedding",
+        "status": "classified",
+        "reason": "nearest example",
+        "scores": [
+          {
+            "intent": "recorded_issues",
+            "score": 0.9846
+          },
+          {
+            "intent": "race_circuit_facts",
+            "score": 0.8661
+          },
+          {
+            "intent": "qualifying_grid",
+            "score": 0.8518
+          }
+        ]
+      },
+      "embedding_ranking_raw": [
+        [
+          "recorded_issues",
+          0.9846221699744818
+        ],
+        [
+          "race_circuit_facts",
+          0.866084251516551
+        ],
+        [
+          "qualifying_grid",
+          0.8518303309458533
+        ],
+        [
+          "podium_prediction",
+          0.8233587830308678
+        ],
+        [
+          "driver_performance",
+          0.8163985160042454
+        ],
+        [
+          "pit_stops",
+          0.8149630202684028
+        ],
+        [
+          "season_overview",
+          0.81301985526791
+        ],
+        [
+          "head_to_head",
+          0.7940209968243087
+        ],
+        [
+          "constructor_performance",
+          0.7823942161231904
+        ],
+        [
+          "out_of_scope",
+          0.6563076024551862
+        ]
+      ]
+    },
+    {
+      "question": "Who set the fastest lap at the 2019 Italian Grand Prix?",
+      "expected_intent": "race_circuit_facts",
+      "source": "existing development query case",
+      "id": "DEV-019",
+      "masked": "who set the fastest lap at the <year> <gp>",
+      "rules": {
+        "intent": "race_circuit_facts",
+        "method": "rules",
+        "status": "classified",
+        "reason": "one named race",
+        "scores": []
+      },
+      "embedding": {
+        "intent": "race_circuit_facts",
+        "method": "embedding",
+        "status": "classified",
+        "reason": "nearest example",
+        "scores": [
+          {
+            "intent": "race_circuit_facts",
+            "score": 0.9544
+          },
+          {
+            "intent": "pit_stops",
+            "score": 0.9116
+          },
+          {
+            "intent": "qualifying_grid",
+            "score": 0.8877
+          }
+        ]
+      },
+      "embedding_ranking_raw": [
+        [
+          "race_circuit_facts",
+          0.9543747171943776
+        ],
+        [
+          "pit_stops",
+          0.9115974206582267
+        ],
+        [
+          "qualifying_grid",
+          0.8877019618247718
+        ],
+        [
+          "recorded_issues",
+          0.8623081395373836
+        ],
+        [
+          "podium_prediction",
+          0.8593652430210392
+        ],
+        [
+          "driver_performance",
+          0.8521014050051483
+        ],
+        [
+          "season_overview",
+          0.847124371845767
+        ],
+        [
+          "head_to_head",
+          0.8427817723018258
+        ],
+        [
+          "constructor_performance",
+          0.7899915352117142
+        ],
+        [
+          "out_of_scope",
+          0.7202915251446396
+        ]
+      ]
+    },
+    {
+      "question": "When was the 2019 German Grand Prix held, and which round was it?",
+      "expected_intent": "race_circuit_facts",
+      "source": "existing development query case",
+      "id": "DEV-020",
+      "masked": "when was the <year> <gp> held and which round was it",
+      "rules": {
+        "intent": "race_circuit_facts",
+        "method": "rules",
+        "status": "classified",
+        "reason": "one named race",
+        "scores": []
+      },
+      "embedding": {
+        "intent": "race_circuit_facts",
+        "method": "embedding",
+        "status": "classified",
+        "reason": "nearest example",
+        "scores": [
+          {
+            "intent": "race_circuit_facts",
+            "score": 0.9513
+          },
+          {
+            "intent": "season_overview",
+            "score": 0.9073
+          },
+          {
+            "intent": "pit_stops",
+            "score": 0.8859
+          }
+        ]
+      },
+      "embedding_ranking_raw": [
+        [
+          "race_circuit_facts",
+          0.951278886906626
+        ],
+        [
+          "season_overview",
+          0.9073426380308697
+        ],
+        [
+          "pit_stops",
+          0.8859258139100319
+        ],
+        [
+          "qualifying_grid",
+          0.8629010715937593
+        ],
+        [
+          "recorded_issues",
+          0.8414683493972617
+        ],
+        [
+          "driver_performance",
+          0.8233070668686117
+        ],
+        [
+          "constructor_performance",
+          0.8085936892759293
+        ],
+        [
+          "podium_prediction",
+          0.7854855481582137
+        ],
+        [
+          "head_to_head",
+          0.7836484053999988
+        ],
+        [
+          "out_of_scope",
+          0.6493215832062662
+        ]
+      ]
+    },
+    {
+      "question": "Where is Suzuka?",
+      "expected_intent": "race_circuit_facts",
+      "source": "existing development query case",
+      "id": "DEV-021",
+      "masked": "where is <circuit>",
+      "rules": {
+        "intent": "race_circuit_facts",
+        "method": "rules",
+        "status": "classified",
+        "reason": "about a place",
+        "scores": []
+      },
+      "embedding": {
+        "intent": "race_circuit_facts",
+        "method": "embedding",
+        "status": "classified",
+        "reason": "nearest example",
+        "scores": [
+          {
+            "intent": "race_circuit_facts",
+            "score": 1.0
+          },
+          {
+            "intent": "constructor_performance",
+            "score": 0.7306
+          },
+          {
+            "intent": "driver_performance",
+            "score": 0.7279
+          }
+        ]
+      },
+      "embedding_ranking_raw": [
+        [
+          "race_circuit_facts",
+          0.9999998256163012
+        ],
+        [
+          "constructor_performance",
+          0.7305690312054891
+        ],
+        [
+          "driver_performance",
+          0.7278772629956384
+        ],
+        [
+          "recorded_issues",
+          0.7119571541272776
+        ],
+        [
+          "qualifying_grid",
+          0.6590170856861064
+        ],
+        [
+          "podium_prediction",
+          0.6395175582844256
+        ],
+        [
+          "head_to_head",
+          0.571070599907354
+        ],
+        [
+          "pit_stops",
+          0.566440352590661
+        ],
+        [
+          "season_overview",
+          0.5510695824806596
+        ],
+        [
+          "out_of_scope",
+          0.5474850423992905
+        ]
+      ]
+    },
+    {
+      "question": "How many races were held at Monza between 2010 and 2020?",
+      "expected_intent": "race_circuit_facts",
+      "source": "existing development query case",
+      "id": "DEV-022",
+      "masked": "how many races were held at <circuit> <range>",
+      "rules": {
+        "intent": "race_circuit_facts",
+        "method": "rules",
+        "status": "classified",
+        "reason": "about a place",
+        "scores": []
+      },
+      "embedding": {
+        "intent": "race_circuit_facts",
+        "method": "embedding",
+        "status": "classified",
+        "reason": "nearest example",
+        "scores": [
+          {
+            "intent": "race_circuit_facts",
+            "score": 1.0
+          },
+          {
+            "intent": "season_overview",
+            "score": 0.8844
+          },
+          {
+            "intent": "driver_performance",
+            "score": 0.8532
+          }
+        ]
+      },
+      "embedding_ranking_raw": [
+        [
+          "race_circuit_facts",
+          0.9999998840547053
+        ],
+        [
+          "season_overview",
+          0.8843967750142812
+        ],
+        [
+          "driver_performance",
+          0.8532442340090702
+        ],
+        [
+          "pit_stops",
+          0.8248088843982659
+        ],
+        [
+          "recorded_issues",
+          0.824556423508081
+        ],
+        [
+          "podium_prediction",
+          0.8113320162615263
+        ],
+        [
+          "qualifying_grid",
+          0.8088327723364096
+        ],
+        [
+          "constructor_performance",
+          0.7754095552901623
+        ],
+        [
+          "head_to_head",
+          0.7747651908257099
+        ],
+        [
+          "out_of_scope",
+          0.6869454010513768
+        ]
+      ]
+    },
+    {
+      "question": "Which circuits are in Italy?",
+      "expected_intent": "race_circuit_facts",
+      "source": "existing development query case",
+      "id": "DEV-023",
+      "masked": "which circuits are in <country>",
+      "rules": {
+        "intent": "race_circuit_facts",
+        "method": "rules",
+        "status": "classified",
+        "reason": "about a place",
+        "scores": []
+      },
+      "embedding": {
+        "intent": "race_circuit_facts",
+        "method": "embedding",
+        "status": "classified",
+        "reason": "nearest example",
+        "scores": [
+          {
+            "intent": "race_circuit_facts",
+            "score": 1.0
+          },
+          {
+            "intent": "driver_performance",
+            "score": 0.6764
+          },
+          {
+            "intent": "constructor_performance",
+            "score": 0.6597
+          }
+        ]
+      },
+      "embedding_ranking_raw": [
+        [
+          "race_circuit_facts",
+          0.999999807238363
+        ],
+        [
+          "driver_performance",
+          0.6763790525763881
+        ],
+        [
+          "constructor_performance",
+          0.6596824644939008
+        ],
+        [
+          "qualifying_grid",
+          0.6393594180681023
+        ],
+        [
+          "recorded_issues",
+          0.6366299940507819
+        ],
+        [
+          "season_overview",
+          0.5929549281921007
+        ],
+        [
+          "podium_prediction",
+          0.5922666657070967
+        ],
+        [
+          "pit_stops",
+          0.5845033886376335
+        ],
+        [
+          "head_to_head",
+          0.5423166125146003
+        ],
+        [
+          "out_of_scope",
+          0.5322286841971462
+        ]
+      ]
+    },
+    {
+      "question": "Who won at Interlagos each year since 2015?",
+      "expected_intent": "race_circuit_facts",
+      "source": "existing development query case",
+      "id": "DEV-024",
+      "masked": "who won at <circuit> each year <range>",
+      "rules": {
+        "intent": "race_circuit_facts",
+        "method": "rules",
+        "status": "classified",
+        "reason": "about a place",
+        "scores": []
+      },
+      "embedding": {
+        "intent": "race_circuit_facts",
+        "method": "embedding",
+        "status": "classified",
+        "reason": "nearest example",
+        "scores": [
+          {
+            "intent": "race_circuit_facts",
+            "score": 0.9333
+          },
+          {
+            "intent": "driver_performance",
+            "score": 0.8358
+          },
+          {
+            "intent": "season_overview",
+            "score": 0.819
+          }
+        ]
+      },
+      "embedding_ranking_raw": [
+        [
+          "race_circuit_facts",
+          0.9332861109918732
+        ],
+        [
+          "driver_performance",
+          0.8357662656566098
+        ],
+        [
+          "season_overview",
+          0.8190140874536226
+        ],
+        [
+          "podium_prediction",
+          0.8084930909099655
+        ],
+        [
+          "qualifying_grid",
+          0.8007940668021969
+        ],
+        [
+          "constructor_performance",
+          0.7601148839412805
+        ],
+        [
+          "pit_stops",
+          0.7590952806257658
+        ],
+        [
+          "recorded_issues",
+          0.756339797559532
+        ],
+        [
+          "head_to_head",
+          0.73818938343407
+        ],
+        [
+          "out_of_scope",
+          0.6411095355354959
+        ]
+      ]
+    },
+    {
+      "question": "Who took pole for the 2023 Japanese Grand Prix?",
+      "expected_intent": "qualifying_grid",
+      "source": "existing development query case",
+      "id": "DEV-025",
+      "masked": "who took pole for the <year> <gp>",
+      "rules": {
+        "intent": "qualifying_grid",
+        "method": "rules",
+        "status": "classified",
+        "reason": "qualifying or grid wording",
+        "scores": []
+      },
+      "embedding": {
+        "intent": "qualifying_grid",
+        "method": "embedding",
+        "status": "classified",
+        "reason": "nearest example",
+        "scores": [
+          {
+            "intent": "qualifying_grid",
+            "score": 1.0
+          },
+          {
+            "intent": "race_circuit_facts",
+            "score": 0.921
+          },
+          {
+            "intent": "recorded_issues",
+            "score": 0.8708
+          }
+        ]
+      },
+      "embedding_ranking_raw": [
+        [
+          "qualifying_grid",
+          0.9999998704073927
+        ],
+        [
+          "race_circuit_facts",
+          0.9210179279514508
+        ],
+        [
+          "recorded_issues",
+          0.8707766969714772
+        ],
+        [
+          "podium_prediction",
+          0.8519260274908218
+        ],
+        [
+          "pit_stops",
+          0.8414555308174917
+        ],
+        [
+          "season_overview",
+          0.8398118119904296
+        ],
+        [
+          "driver_performance",
+          0.8325640837247354
+        ],
+        [
+          "constructor_performance",
+          0.8155764996645961
+        ],
+        [
+          "head_to_head",
+          0.8020856585794334
+        ],
+        [
+          "out_of_scope",
+          0.6567732367145682
+        ]
+      ]
+    },
+    {
+      "question": "What were Leclerc's qualifying times at the 2019 Italian Grand Prix?",
+      "expected_intent": "qualifying_grid",
+      "source": "existing development query case",
+      "id": "DEV-026",
+      "masked": "what were <driver> qualifying times at the <year> <gp>",
+      "rules": {
+        "intent": "qualifying_grid",
+        "method": "rules",
+        "status": "classified",
+        "reason": "qualifying or grid wording",
+        "scores": []
+      },
+      "embedding": {
+        "intent": "qualifying_grid",
+        "method": "embedding",
+        "status": "classified",
+        "reason": "nearest example",
+        "scores": [
+          {
+            "intent": "qualifying_grid",
+            "score": 1.0
+          },
+          {
+            "intent": "pit_stops",
+            "score": 0.8967
+          },
+          {
+            "intent": "head_to_head",
+            "score": 0.8956
+          }
+        ]
+      },
+      "embedding_ranking_raw": [
+        [
+          "qualifying_grid",
+          0.9999997347732125
+        ],
+        [
+          "pit_stops",
+          0.8966613319067528
+        ],
+        [
+          "head_to_head",
+          0.895614617714683
+        ],
+        [
+          "race_circuit_facts",
+          0.8910280461722971
+        ],
+        [
+          "driver_performance",
+          0.8664683605302173
+        ],
+        [
+          "season_overview",
+          0.8538385634690338
+        ],
+        [
+          "podium_prediction",
+          0.8523764416680883
+        ],
+        [
+          "constructor_performance",
+          0.8516128275595665
+        ],
+        [
+          "recorded_issues",
+          0.842775049645125
+        ],
+        [
+          "out_of_scope",
+          0.7186521571322405
+        ]
+      ]
+    },
+    {
+      "question": "How many poles did Max Verstappen get in 2023?",
+      "expected_intent": "qualifying_grid",
+      "source": "existing development query case",
+      "id": "DEV-027",
+      "masked": "how many poles did <driver> get in <year>",
+      "rules": {
+        "intent": "qualifying_grid",
+        "method": "rules",
+        "status": "classified",
+        "reason": "qualifying or grid wording",
+        "scores": []
+      },
+      "embedding": {
+        "intent": "qualifying_grid",
+        "method": "embedding",
+        "status": "classified",
+        "reason": "nearest example",
+        "scores": [
+          {
+            "intent": "qualifying_grid",
+            "score": 0.9082
+          },
+          {
+            "intent": "driver_performance",
+            "score": 0.8511
+          },
+          {
+            "intent": "recorded_issues",
+            "score": 0.8342
+          }
+        ]
+      },
+      "embedding_ranking_raw": [
+        [
+          "qualifying_grid",
+          0.908225936067391
+        ],
+        [
+          "driver_performance",
+          0.8510963795204969
+        ],
+        [
+          "recorded_issues",
+          0.834194932987701
+        ],
+        [
+          "pit_stops",
+          0.822256435659212
+        ],
+        [
+          "head_to_head",
+          0.8133848219983589
+        ],
+        [
+          "podium_prediction",
+          0.8055454552029535
+        ],
+        [
+          "constructor_performance",
+          0.8022247131877132
+        ],
+        [
+          "season_overview",
+          0.7993913852577447
+        ],
+        [
+          "race_circuit_facts",
+          0.7960830421833371
+        ],
+        [
+          "out_of_scope",
+          0.6974892518765825
+        ]
+      ]
+    },
+    {
+      "question": "How many times did Hulkenberg reach Q3 in 2023?",
+      "expected_intent": "qualifying_grid",
+      "source": "existing development query case",
+      "id": "DEV-028",
+      "masked": "how many times did <driver> reach q3 in <year>",
+      "rules": {
+        "intent": "qualifying_grid",
+        "method": "rules",
+        "status": "classified",
+        "reason": "qualifying or grid wording",
+        "scores": []
+      },
+      "embedding": {
+        "intent": "qualifying_grid",
+        "method": "embedding",
+        "status": "classified",
+        "reason": "nearest example",
+        "scores": [
+          {
+            "intent": "qualifying_grid",
+            "score": 1.0
+          },
+          {
+            "intent": "recorded_issues",
+            "score": 0.8664
+          },
+          {
+            "intent": "driver_performance",
+            "score": 0.8493
+          }
+        ]
+      },
+      "embedding_ranking_raw": [
+        [
+          "qualifying_grid",
+          0.9999997455228093
+        ],
+        [
+          "recorded_issues",
+          0.8664061801511613
+        ],
+        [
+          "driver_performance",
+          0.8493286787211689
+        ],
+        [
+          "head_to_head",
+          0.8270926617020004
+        ],
+        [
+          "pit_stops",
+          0.8180498604764945
+        ],
+        [
+          "podium_prediction",
+          0.7941047529346932
+        ],
+        [
+          "season_overview",
+          0.7826861978048051
+        ],
+        [
+          "constructor_performance",
+          0.7803834099414975
+        ],
+        [
+          "race_circuit_facts",
+          0.7605946814894577
+        ],
+        [
+          "out_of_scope",
+          0.726203479573593
+        ]
+      ]
+    },
+    {
+      "question": "Which driver gained the most places from the grid at Monza in 2021?",
+      "expected_intent": "qualifying_grid",
+      "source": "existing development query case",
+      "id": "DEV-029",
+      "masked": "which driver gained the most places from the grid at <circuit> in <year>",
+      "rules": {
+        "intent": "qualifying_grid",
+        "method": "rules",
+        "status": "classified",
+        "reason": "qualifying or grid wording",
+        "scores": []
+      },
+      "embedding": {
+        "intent": "qualifying_grid",
+        "method": "embedding",
+        "status": "classified",
+        "reason": "nearest example",
+        "scores": [
+          {
+            "intent": "qualifying_grid",
+            "score": 1.0
+          },
+          {
+            "intent": "race_circuit_facts",
+            "score": 0.8767
+          },
+          {
+            "intent": "driver_performance",
+            "score": 0.846
+          }
+        ]
+      },
+      "embedding_ranking_raw": [
+        [
+          "qualifying_grid",
+          0.9999999999999997
+        ],
+        [
+          "race_circuit_facts",
+          0.876746409189726
+        ],
+        [
+          "driver_performance",
+          0.8460381026050068
+        ],
+        [
+          "head_to_head",
+          0.8438607553467532
+        ],
+        [
+          "podium_prediction",
+          0.8429152315202733
+        ],
+        [
+          "recorded_issues",
+          0.8320001204052452
+        ],
+        [
+          "pit_stops",
+          0.8222607098046207
+        ],
+        [
+          "season_overview",
+          0.8222012780084709
+        ],
+        [
+          "constructor_performance",
+          0.8053423974816895
+        ],
+        [
+          "out_of_scope",
+          0.7669443587220608
+        ]
+      ]
+    },
+    {
+      "question": "How many places did Perez gain at the 2022 Saudi Arabian Grand Prix?",
+      "expected_intent": "qualifying_grid",
+      "source": "existing development query case",
+      "id": "DEV-030",
+      "masked": "how many places did <driver> gain at the <year> <gp>",
+      "rules": {
+        "intent": "qualifying_grid",
+        "method": "rules",
+        "status": "classified",
+        "reason": "qualifying or grid wording",
+        "scores": []
+      },
+      "embedding": {
+        "intent": "qualifying_grid",
+        "method": "embedding",
+        "status": "classified",
+        "reason": "nearest example",
+        "scores": [
+          {
+            "intent": "qualifying_grid",
+            "score": 1.0
+          },
+          {
+            "intent": "driver_performance",
+            "score": 0.9286
+          },
+          {
+            "intent": "race_circuit_facts",
+            "score": 0.9161
+          }
+        ]
+      },
+      "embedding_ranking_raw": [
+        [
+          "qualifying_grid",
+          0.9999998270198167
+        ],
+        [
+          "driver_performance",
+          0.928617823594296
+        ],
+        [
+          "race_circuit_facts",
+          0.9161050244953861
+        ],
+        [
+          "pit_stops",
+          0.9160521937965342
+        ],
+        [
+          "season_overview",
+          0.8960684268927794
+        ],
+        [
+          "podium_prediction",
+          0.8580986455844901
+        ],
+        [
+          "head_to_head",
+          0.8549593139829187
+        ],
+        [
+          "recorded_issues",
+          0.8467888876500872
+        ],
+        [
+          "constructor_performance",
+          0.8378880928991291
+        ],
+        [
+          "out_of_scope",
+          0.7241203656315331
+        ]
+      ]
+    },
+    {
+      "question": "What was the fastest pit stop at the 2023 Qatar Grand Prix?",
+      "expected_intent": "pit_stops",
+      "source": "existing development query case",
+      "id": "DEV-031",
+      "masked": "what was the fastest pit stop at the <year> <gp>",
+      "rules": {
+        "intent": "pit_stops",
+        "method": "rules",
+        "status": "classified",
+        "reason": "pit wording",
+        "scores": []
+      },
+      "embedding": {
+        "intent": "pit_stops",
+        "method": "embedding",
+        "status": "classified",
+        "reason": "nearest example",
+        "scores": [
+          {
+            "intent": "pit_stops",
+            "score": 1.0
+          },
+          {
+            "intent": "race_circuit_facts",
+            "score": 0.8977
+          },
+          {
+            "intent": "qualifying_grid",
+            "score": 0.8407
+          }
+        ]
+      },
+      "embedding_ranking_raw": [
+        [
+          "pit_stops",
+          0.9999998733033341
+        ],
+        [
+          "race_circuit_facts",
+          0.8976547690804326
+        ],
+        [
+          "qualifying_grid",
+          0.8407102803441653
+        ],
+        [
+          "season_overview",
+          0.8142787515150971
+        ],
+        [
+          "recorded_issues",
+          0.8117757930305758
+        ],
+        [
+          "podium_prediction",
+          0.8088058298485852
+        ],
+        [
+          "driver_performance",
+          0.8076140444149349
+        ],
+        [
+          "head_to_head",
+          0.7926247909688298
+        ],
+        [
+          "constructor_performance",
+          0.7708304153787984
+        ],
+        [
+          "out_of_scope",
+          0.7095060223164031
+        ]
+      ]
+    },
+    {
+      "question": "How many stops did each driver make at the 2021 Hungarian Grand Prix?",
+      "expected_intent": "pit_stops",
+      "source": "existing development query case",
+      "id": "DEV-032",
+      "masked": "how many stops did each driver make at the <year> <gp>",
+      "rules": {
+        "intent": "pit_stops",
+        "method": "rules",
+        "status": "classified",
+        "reason": "pit wording",
+        "scores": []
+      },
+      "embedding": {
+        "intent": "pit_stops",
+        "method": "embedding",
+        "status": "classified",
+        "reason": "nearest example",
+        "scores": [
+          {
+            "intent": "pit_stops",
+            "score": 1.0
+          },
+          {
+            "intent": "qualifying_grid",
+            "score": 0.9161
+          },
+          {
+            "intent": "driver_performance",
+            "score": 0.9112
+          }
+        ]
+      },
+      "embedding_ranking_raw": [
+        [
+          "pit_stops",
+          0.9999998084734386
+        ],
+        [
+          "qualifying_grid",
+          0.9160585321342872
+        ],
+        [
+          "driver_performance",
+          0.9112062527086799
+        ],
+        [
+          "race_circuit_facts",
+          0.8979259430013563
+        ],
+        [
+          "season_overview",
+          0.8813788491414475
+        ],
+        [
+          "constructor_performance",
+          0.8647465604114192
+        ],
+        [
+          "head_to_head",
+          0.8412312888048171
+        ],
+        [
+          "podium_prediction",
+          0.84014997312285
+        ],
+        [
+          "recorded_issues",
+          0.8323976441117815
+        ],
+        [
+          "out_of_scope",
+          0.7068778623327828
+        ]
+      ]
+    },
+    {
+      "question": "What was the average number of stops at the 2022 Spanish Grand Prix?",
+      "expected_intent": "pit_stops",
+      "source": "existing development query case",
+      "id": "DEV-033",
+      "masked": "what was the average number of stops at the <year> <gp>",
+      "rules": {
+        "intent": "pit_stops",
+        "method": "rules",
+        "status": "classified",
+        "reason": "pit wording",
+        "scores": []
+      },
+      "embedding": {
+        "intent": "pit_stops",
+        "method": "embedding",
+        "status": "classified",
+        "reason": "nearest example",
+        "scores": [
+          {
+            "intent": "pit_stops",
+            "score": 0.9466
+          },
+          {
+            "intent": "qualifying_grid",
+            "score": 0.8655
+          },
+          {
+            "intent": "race_circuit_facts",
+            "score": 0.8434
+          }
+        ]
+      },
+      "embedding_ranking_raw": [
+        [
+          "pit_stops",
+          0.9466224209762041
+        ],
+        [
+          "qualifying_grid",
+          0.8654668025097222
+        ],
+        [
+          "race_circuit_facts",
+          0.8434055558599879
+        ],
+        [
+          "driver_performance",
+          0.8353452977079081
+        ],
+        [
+          "season_overview",
+          0.8343287861126149
+        ],
+        [
+          "recorded_issues",
+          0.817413402962073
+        ],
+        [
+          "podium_prediction",
+          0.8102412855958856
+        ],
+        [
+          "constructor_performance",
+          0.8075302655009061
+        ],
+        [
+          "head_to_head",
+          0.7888459826258272
+        ],
+        [
+          "out_of_scope",
+          0.6948986616630946
+        ]
+      ]
+    },
+    {
+      "question": "When did Lewis Hamilton pit at the 2021 Abu Dhabi Grand Prix?",
+      "expected_intent": "pit_stops",
+      "source": "existing development query case",
+      "id": "DEV-034",
+      "masked": "when did <driver> pit at the <year> <gp>",
+      "rules": {
+        "intent": "pit_stops",
+        "method": "rules",
+        "status": "classified",
+        "reason": "pit wording",
+        "scores": []
+      },
+      "embedding": {
+        "intent": "pit_stops",
+        "method": "embedding",
+        "status": "classified",
+        "reason": "nearest example",
+        "scores": [
+          {
+            "intent": "pit_stops",
+            "score": 1.0
+          },
+          {
+            "intent": "race_circuit_facts",
+            "score": 0.9067
+          },
+          {
+            "intent": "qualifying_grid",
+            "score": 0.8655
+          }
+        ]
+      },
+      "embedding_ranking_raw": [
+        [
+          "pit_stops",
+          1.0000000000000002
+        ],
+        [
+          "race_circuit_facts",
+          0.9067203426960452
+        ],
+        [
+          "qualifying_grid",
+          0.8654741834894084
+        ],
+        [
+          "recorded_issues",
+          0.842205401801958
+        ],
+        [
+          "season_overview",
+          0.8362488737827624
+        ],
+        [
+          "driver_performance",
+          0.8192400701397915
+        ],
+        [
+          "podium_prediction",
+          0.80441567091906
+        ],
+        [
+          "head_to_head",
+          0.7964271162435634
+        ],
+        [
+          "constructor_performance",
+          0.7912040763042264
+        ],
+        [
+          "out_of_scope",
+          0.7193450101291231
+        ]
+      ]
+    },
+    {
+      "question": "How many pit stops did Alonso make in 2023?",
+      "expected_intent": "pit_stops",
+      "source": "existing development query case",
+      "id": "DEV-035",
+      "masked": "how many pit stops did <driver> make in <year>",
+      "rules": {
+        "intent": "pit_stops",
+        "method": "rules",
+        "status": "classified",
+        "reason": "pit wording",
+        "scores": []
+      },
+      "embedding": {
+        "intent": "pit_stops",
+        "method": "embedding",
+        "status": "classified",
+        "reason": "nearest example",
+        "scores": [
+          {
+            "intent": "pit_stops",
+            "score": 0.8967
+          },
+          {
+            "intent": "driver_performance",
+            "score": 0.8687
+          },
+          {
+            "intent": "recorded_issues",
+            "score": 0.8531
+          }
+        ]
+      },
+      "embedding_ranking_raw": [
+        [
+          "pit_stops",
+          0.8967288158983235
+        ],
+        [
+          "driver_performance",
+          0.8687100831686434
+        ],
+        [
+          "recorded_issues",
+          0.8531407125993079
+        ],
+        [
+          "qualifying_grid",
+          0.8445322740550247
+        ],
+        [
+          "constructor_performance",
+          0.808702438511907
+        ],
+        [
+          "podium_prediction",
+          0.8050909113502468
+        ],
+        [
+          "season_overview",
+          0.80292727929369
+        ],
+        [
+          "head_to_head",
+          0.8010353901403044
+        ],
+        [
+          "race_circuit_facts",
+          0.7913475088796662
+        ],
+        [
+          "out_of_scope",
+          0.7680881188929709
+        ]
+      ]
+    },
+    {
+      "question": "How quick were Red Bull's pit stops at the 2023 Qatar Grand Prix?",
+      "expected_intent": "pit_stops",
+      "source": "existing development query case",
+      "id": "DEV-036",
+      "masked": "how quick were <team> pit stops at the <year> <gp>",
+      "rules": {
+        "intent": "pit_stops",
+        "method": "rules",
+        "status": "classified",
+        "reason": "pit wording",
+        "scores": []
+      },
+      "embedding": {
+        "intent": "pit_stops",
+        "method": "embedding",
+        "status": "classified",
+        "reason": "nearest example",
+        "scores": [
+          {
+            "intent": "pit_stops",
+            "score": 0.9198
+          },
+          {
+            "intent": "qualifying_grid",
+            "score": 0.8315
+          },
+          {
+            "intent": "recorded_issues",
+            "score": 0.825
+          }
+        ]
+      },
+      "embedding_ranking_raw": [
+        [
+          "pit_stops",
+          0.919803616433716
+        ],
+        [
+          "qualifying_grid",
+          0.831462249258315
+        ],
+        [
+          "recorded_issues",
+          0.8249935809251749
+        ],
+        [
+          "race_circuit_facts",
+          0.8245262702844541
+        ],
+        [
+          "season_overview",
+          0.7983167180045196
+        ],
+        [
+          "constructor_performance",
+          0.78056284915924
+        ],
+        [
+          "driver_performance",
+          0.7760720333054343
+        ],
+        [
+          "podium_prediction",
+          0.7733016267103816
+        ],
+        [
+          "head_to_head",
+          0.7708727304402109
+        ],
+        [
+          "out_of_scope",
+          0.7240597722059608
+        ]
+      ]
+    },
+    {
+      "question": "List the 2021 races in order.",
+      "expected_intent": "season_overview",
+      "source": "existing development query case",
+      "id": "DEV-037",
+      "masked": "list the <year> races in order",
+      "rules": {
+        "intent": "season_overview",
+        "method": "rules",
+        "status": "classified",
+        "reason": "season calendar or race winners",
+        "scores": []
+      },
+      "embedding": {
+        "intent": "season_overview",
+        "method": "embedding",
+        "status": "classified",
+        "reason": "nearest example",
+        "scores": [
+          {
+            "intent": "season_overview",
+            "score": 0.9855
+          },
+          {
+            "intent": "driver_performance",
+            "score": 0.8732
+          },
+          {
+            "intent": "race_circuit_facts",
+            "score": 0.8622
+          }
+        ]
+      },
+      "embedding_ranking_raw": [
+        [
+          "season_overview",
+          0.98547030545722
+        ],
+        [
+          "driver_performance",
+          0.8732269014983347
+        ],
+        [
+          "race_circuit_facts",
+          0.8622044208395796
+        ],
+        [
+          "qualifying_grid",
+          0.8262445330527833
+        ],
+        [
+          "constructor_performance",
+          0.8233780458569877
+        ],
+        [
+          "pit_stops",
+          0.817773128904957
+        ],
+        [
+          "head_to_head",
+          0.8019751253604175
+        ],
+        [
+          "recorded_issues",
+          0.7854269812631341
+        ],
+        [
+          "podium_prediction",
+          0.7751823220865333
+        ],
+        [
+          "out_of_scope",
+          0.6958955297520559
+        ]
+      ]
+    },
+    {
+      "question": "What was round 5 of the 2021 season?",
+      "expected_intent": "season_overview",
+      "source": "existing development query case",
+      "id": "DEV-038",
+      "masked": "what was round 5 of the <year> season",
+      "rules": {
+        "intent": "season_overview",
+        "method": "rules",
+        "status": "classified",
+        "reason": "about a season",
+        "scores": []
+      },
+      "embedding": {
+        "intent": "season_overview",
+        "method": "embedding",
+        "status": "classified",
+        "reason": "nearest example",
+        "scores": [
+          {
+            "intent": "season_overview",
+            "score": 0.9726
+          },
+          {
+            "intent": "constructor_performance",
+            "score": 0.8342
+          },
+          {
+            "intent": "driver_performance",
+            "score": 0.794
+          }
+        ]
+      },
+      "embedding_ranking_raw": [
+        [
+          "season_overview",
+          0.9725611653729007
+        ],
+        [
+          "constructor_performance",
+          0.8342366869593594
+        ],
+        [
+          "driver_performance",
+          0.7940449750954187
+        ],
+        [
+          "head_to_head",
+          0.7822779140082761
+        ],
+        [
+          "recorded_issues",
+          0.7768151231368231
+        ],
+        [
+          "race_circuit_facts",
+          0.7699107918718372
+        ],
+        [
+          "qualifying_grid",
+          0.7347513511907953
+        ],
+        [
+          "pit_stops",
+          0.7207243944219106
+        ],
+        [
+          "podium_prediction",
+          0.7056911744664109
+        ],
+        [
+          "out_of_scope",
+          0.6198973568213502
+        ]
+      ]
+    },
+    {
+      "question": "Who scored the most Grand Prix points in 2016?",
+      "expected_intent": "season_overview",
+      "source": "existing development query case",
+      "id": "DEV-039",
+      "masked": "who scored the most grand prix points in <year>",
+      "rules": {
+        "intent": "season_overview",
+        "method": "rules",
+        "status": "classified",
+        "reason": "about a season",
+        "scores": []
+      },
+      "embedding": {
+        "intent": null,
+        "method": "embedding",
+        "status": "unsure",
+        "reason": "margin 0.013 below 0.015",
+        "scores": [
+          {
+            "intent": "season_overview",
+            "score": 0.9393
+          },
+          {
+            "intent": "race_circuit_facts",
+            "score": 0.9259
+          },
+          {
+            "intent": "driver_performance",
+            "score": 0.9178
+          }
+        ]
+      },
+      "embedding_ranking_raw": [
+        [
+          "season_overview",
+          0.9393265906361621
+        ],
+        [
+          "race_circuit_facts",
+          0.925917781632523
+        ],
+        [
+          "driver_performance",
+          0.9178056235529632
+        ],
+        [
+          "qualifying_grid",
+          0.9123275155535062
+        ],
+        [
+          "pit_stops",
+          0.88325521220822
+        ],
+        [
+          "constructor_performance",
+          0.8759917274211124
+        ],
+        [
+          "recorded_issues",
+          0.8711603775484584
+        ],
+        [
+          "podium_prediction",
+          0.835693302557655
+        ],
+        [
+          "head_to_head",
+          0.8210858757204187
+        ],
+        [
+          "out_of_scope",
+          0.7070958060258933
+        ]
+      ]
+    },
+    {
+      "question": "Which team scored the most points in 2019?",
+      "expected_intent": "season_overview",
+      "source": "existing development query case",
+      "id": "DEV-040",
+      "masked": "which team scored the most points in <year>",
+      "rules": {
+        "intent": "season_overview",
+        "method": "rules",
+        "status": "classified",
+        "reason": "about a season",
+        "scores": []
+      },
+      "embedding": {
+        "intent": null,
+        "method": "embedding",
+        "status": "unsure",
+        "reason": "margin 0.010 below 0.015",
+        "scores": [
+          {
+            "intent": "constructor_performance",
+            "score": 0.9314
+          },
+          {
+            "intent": "season_overview",
+            "score": 0.921
+          },
+          {
+            "intent": "driver_performance",
+            "score": 0.8785
+          }
+        ]
+      },
+      "embedding_ranking_raw": [
+        [
+          "constructor_performance",
+          0.9313807426807428
+        ],
+        [
+          "season_overview",
+          0.9210139262338876
+        ],
+        [
+          "driver_performance",
+          0.8784895420196029
+        ],
+        [
+          "head_to_head",
+          0.8511901438691746
+        ],
+        [
+          "recorded_issues",
+          0.8193425632658607
+        ],
+        [
+          "qualifying_grid",
+          0.7461277975680594
+        ],
+        [
+          "race_circuit_facts",
+          0.7267420718707019
+        ],
+        [
+          "pit_stops",
+          0.7005818000143859
+        ],
+        [
+          "podium_prediction",
+          0.6846197502373912
+        ],
+        [
+          "out_of_scope",
+          0.6471079223237923
+        ]
+      ]
+    },
+    {
+      "question": "Who won each race in 2012?",
+      "expected_intent": "season_overview",
+      "source": "existing development query case",
+      "id": "DEV-041",
+      "masked": "who won each race in <year>",
+      "rules": {
+        "intent": "season_overview",
+        "method": "rules",
+        "status": "classified",
+        "reason": "season calendar or race winners",
+        "scores": []
+      },
+      "embedding": {
+        "intent": null,
+        "method": "embedding",
+        "status": "unsure",
+        "reason": "margin 0.007 below 0.015",
+        "scores": [
+          {
+            "intent": "season_overview",
+            "score": 0.9172
+          },
+          {
+            "intent": "driver_performance",
+            "score": 0.91
+          },
+          {
+            "intent": "race_circuit_facts",
+            "score": 0.9025
+          }
+        ]
+      },
+      "embedding_ranking_raw": [
+        [
+          "season_overview",
+          0.9172167541420684
+        ],
+        [
+          "driver_performance",
+          0.9100461352209539
+        ],
+        [
+          "race_circuit_facts",
+          0.9024960490955631
+        ],
+        [
+          "pit_stops",
+          0.8722229964811078
+        ],
+        [
+          "constructor_performance",
+          0.8417607794521775
+        ],
+        [
+          "qualifying_grid",
+          0.840340770975265
+        ],
+        [
+          "head_to_head",
+          0.8162633534331278
+        ],
+        [
+          "recorded_issues",
+          0.8121064066005854
+        ],
+        [
+          "podium_prediction",
+          0.8036830517256166
+        ],
+        [
+          "out_of_scope",
+          0.6648444940817945
+        ]
+      ]
+    },
+    {
+      "question": "Which teams competed in 2010?",
+      "expected_intent": "season_overview",
+      "source": "existing development query case",
+      "id": "DEV-042",
+      "masked": "which teams competed in <year>",
+      "rules": {
+        "intent": "season_overview",
+        "method": "rules",
+        "status": "classified",
+        "reason": "about a season",
+        "scores": []
+      },
+      "embedding": {
+        "intent": "season_overview",
+        "method": "embedding",
+        "status": "classified",
+        "reason": "nearest example",
+        "scores": [
+          {
+            "intent": "season_overview",
+            "score": 1.0
+          },
+          {
+            "intent": "constructor_performance",
+            "score": 0.8528
+          },
+          {
+            "intent": "head_to_head",
+            "score": 0.826
+          }
+        ]
+      },
+      "embedding_ranking_raw": [
+        [
+          "season_overview",
+          0.9999999999999999
+        ],
+        [
+          "constructor_performance",
+          0.8527662796143726
+        ],
+        [
+          "head_to_head",
+          0.8259800977491815
+        ],
+        [
+          "recorded_issues",
+          0.8028976433470146
+        ],
+        [
+          "race_circuit_facts",
+          0.7808711038430207
+        ],
+        [
+          "qualifying_grid",
+          0.7510269564856958
+        ],
+        [
+          "driver_performance",
+          0.7420452410410854
+        ],
+        [
+          "pit_stops",
+          0.731595129762864
+        ],
+        [
+          "podium_prediction",
+          0.7106452278069341
+        ],
+        [
+          "out_of_scope",
+          0.6438088802436344
+        ]
+      ]
+    },
+    {
+      "question": "Which drivers changed teams between 2020 and 2021?",
+      "expected_intent": "season_overview",
+      "source": "existing development query case",
+      "id": "DEV-043",
+      "masked": "which drivers changed teams <range>",
+      "rules": {
+        "intent": "season_overview",
+        "method": "rules",
+        "status": "classified",
+        "reason": "about a season",
+        "scores": []
+      },
+      "embedding": {
+        "intent": "season_overview",
+        "method": "embedding",
+        "status": "classified",
+        "reason": "nearest example",
+        "scores": [
+          {
+            "intent": "season_overview",
+            "score": 0.9759
+          },
+          {
+            "intent": "constructor_performance",
+            "score": 0.8784
+          },
+          {
+            "intent": "driver_performance",
+            "score": 0.8475
+          }
+        ]
+      },
+      "embedding_ranking_raw": [
+        [
+          "season_overview",
+          0.9759259301029661
+        ],
+        [
+          "constructor_performance",
+          0.8783652981779828
+        ],
+        [
+          "driver_performance",
+          0.8474996091933786
+        ],
+        [
+          "head_to_head",
+          0.8177101983292558
+        ],
+        [
+          "qualifying_grid",
+          0.8162663373989858
+        ],
+        [
+          "recorded_issues",
+          0.8071242187457242
+        ],
+        [
+          "pit_stops",
+          0.7981339084568526
+        ],
+        [
+          "race_circuit_facts",
+          0.7874914587687918
+        ],
+        [
+          "podium_prediction",
+          0.7693180893816621
+        ],
+        [
+          "out_of_scope",
+          0.6956823969916855
+        ]
+      ]
+    },
+    {
+      "question": "What is Hamilton's nationality in 2020?",
+      "expected_intent": "driver_performance",
+      "source": "existing development query case",
+      "id": "DEV-044",
+      "masked": "what is <driver> nationality in <year>",
+      "rules": {
+        "intent": "driver_performance",
+        "method": "rules",
+        "status": "classified",
+        "reason": "about who a driver is",
+        "scores": []
+      },
+      "embedding": {
+        "intent": "driver_performance",
+        "method": "embedding",
+        "status": "classified",
+        "reason": "nearest example",
+        "scores": [
+          {
+            "intent": "driver_performance",
+            "score": 0.9877
+          },
+          {
+            "intent": "constructor_performance",
+            "score": 0.8942
+          },
+          {
+            "intent": "head_to_head",
+            "score": 0.8689
+          }
+        ]
+      },
+      "embedding_ranking_raw": [
+        [
+          "driver_performance",
+          0.987659929200006
+        ],
+        [
+          "constructor_performance",
+          0.894191200676042
+        ],
+        [
+          "head_to_head",
+          0.8688628197158654
+        ],
+        [
+          "season_overview",
+          0.8598676095162325
+        ],
+        [
+          "qualifying_grid",
+          0.858781433323837
+        ],
+        [
+          "recorded_issues",
+          0.8445566979216472
+        ],
+        [
+          "pit_stops",
+          0.83583311321749
+        ],
+        [
+          "race_circuit_facts",
+          0.8310945161857743
+        ],
+        [
+          "podium_prediction",
+          0.8282109990547087
+        ],
+        [
+          "out_of_scope",
+          0.6980299200995799
+        ]
+      ]
+    },
+    {
+      "question": "What is Alonso's nationality?",
+      "expected_intent": "driver_performance",
+      "source": "existing development query case",
+      "id": "DEV-045",
+      "masked": "what is <driver> nationality",
+      "rules": {
+        "intent": "driver_performance",
+        "method": "rules",
+        "status": "classified",
+        "reason": "about who a driver is",
+        "scores": []
+      },
+      "embedding": {
+        "intent": "driver_performance",
+        "method": "embedding",
+        "status": "classified",
+        "reason": "nearest example",
+        "scores": [
+          {
+            "intent": "driver_performance",
+            "score": 1.0
+          },
+          {
+            "intent": "constructor_performance",
+            "score": 0.7718
+          },
+          {
+            "intent": "head_to_head",
+            "score": 0.7382
+          }
+        ]
+      },
+      "embedding_ranking_raw": [
+        [
+          "driver_performance",
+          0.9999999055246835
+        ],
+        [
+          "constructor_performance",
+          0.7718458367893911
+        ],
+        [
+          "head_to_head",
+          0.7381733299367548
+        ],
+        [
+          "qualifying_grid",
+          0.7248669670516851
+        ],
+        [
+          "out_of_scope",
+          0.7246536292276384
+        ],
+        [
+          "season_overview",
+          0.7143260440702464
+        ],
+        [
+          "recorded_issues",
+          0.692783139922789
+        ],
+        [
+          "podium_prediction",
+          0.6849213593897258
+        ],
+        [
+          "race_circuit_facts",
+          0.6674048631960658
+        ],
+        [
+          "pit_stops",
+          0.6646467546607084
+        ]
+      ]
+    },
+    {
+      "question": "Which teams did Perez drive for?",
+      "expected_intent": "driver_performance",
+      "source": "existing development query case",
+      "id": "DEV-046",
+      "masked": "which teams did <driver> drive for",
+      "rules": {
+        "intent": "driver_performance",
+        "method": "rules",
+        "status": "classified",
+        "reason": "about who a driver is",
+        "scores": []
+      },
+      "embedding": {
+        "intent": "driver_performance",
+        "method": "embedding",
+        "status": "classified",
+        "reason": "nearest example",
+        "scores": [
+          {
+            "intent": "driver_performance",
+            "score": 1.0
+          },
+          {
+            "intent": "constructor_performance",
+            "score": 0.8821
+          },
+          {
+            "intent": "season_overview",
+            "score": 0.8151
+          }
+        ]
+      },
+      "embedding_ranking_raw": [
+        [
+          "driver_performance",
+          0.9999999035943673
+        ],
+        [
+          "constructor_performance",
+          0.8821206265982123
+        ],
+        [
+          "season_overview",
+          0.8151111179396051
+        ],
+        [
+          "head_to_head",
+          0.8122174277945238
+        ],
+        [
+          "out_of_scope",
+          0.7679757958308651
+        ],
+        [
+          "qualifying_grid",
+          0.748438191595513
+        ],
+        [
+          "recorded_issues",
+          0.7403982529538584
+        ],
+        [
+          "pit_stops",
+          0.7339834617130485
+        ],
+        [
+          "podium_prediction",
+          0.7279273066301
+        ],
+        [
+          "race_circuit_facts",
+          0.7196869704573925
+        ]
+      ]
+    },
+    {
+      "question": "When did Raikkonen make his debut and when was his last race?",
+      "expected_intent": "driver_performance",
+      "source": "existing development query case",
+      "id": "DEV-047",
+      "masked": "when did <driver> make <driver> debut and when was <driver> last race",
+      "rules": {
+        "intent": "driver_performance",
+        "method": "rules",
+        "status": "classified",
+        "reason": "about who a driver is",
+        "scores": []
+      },
+      "embedding": {
+        "intent": "driver_performance",
+        "method": "embedding",
+        "status": "classified",
+        "reason": "nearest example",
+        "scores": [
+          {
+            "intent": "driver_performance",
+            "score": 0.908
+          },
+          {
+            "intent": "head_to_head",
+            "score": 0.8096
+          },
+          {
+            "intent": "constructor_performance",
+            "score": 0.7689
+          }
+        ]
+      },
+      "embedding_ranking_raw": [
+        [
+          "driver_performance",
+          0.9079534192488993
+        ],
+        [
+          "head_to_head",
+          0.8096342311829956
+        ],
+        [
+          "constructor_performance",
+          0.7689499082934954
+        ],
+        [
+          "qualifying_grid",
+          0.752578839878285
+        ],
+        [
+          "season_overview",
+          0.7495924949703151
+        ],
+        [
+          "podium_prediction",
+          0.7374417601723351
+        ],
+        [
+          "race_circuit_facts",
+          0.7341112916897292
+        ],
+        [
+          "pit_stops",
+          0.7325109941848639
+        ],
+        [
+          "recorded_issues",
+          0.7323409544118271
+        ],
+        [
+          "out_of_scope",
+          0.716327263060641
+        ]
+      ]
+    },
+    {
+      "question": "Which drivers are Finnish?",
+      "expected_intent": "driver_performance",
+      "source": "existing development query case",
+      "id": "DEV-048",
+      "masked": "which drivers are <nationality>",
+      "rules": {
+        "intent": "driver_performance",
+        "method": "rules",
+        "status": "classified",
+        "reason": "about who a driver is",
+        "scores": []
+      },
+      "embedding": {
+        "intent": "driver_performance",
+        "method": "embedding",
+        "status": "classified",
+        "reason": "nearest example",
+        "scores": [
+          {
+            "intent": "driver_performance",
+            "score": 1.0
+          },
+          {
+            "intent": "constructor_performance",
+            "score": 0.7367
+          },
+          {
+            "intent": "out_of_scope",
+            "score": 0.7275
+          }
+        ]
+      },
+      "embedding_ranking_raw": [
+        [
+          "driver_performance",
+          0.9999998214520357
+        ],
+        [
+          "constructor_performance",
+          0.7366922116733061
+        ],
+        [
+          "out_of_scope",
+          0.7275067930943109
+        ],
+        [
+          "season_overview",
+          0.7137027866157951
+        ],
+        [
+          "head_to_head",
+          0.7003567448453236
+        ],
+        [
+          "recorded_issues",
+          0.6720015015324273
+        ],
+        [
+          "qualifying_grid",
+          0.6653779004567593
+        ],
+        [
+          "pit_stops",
+          0.6553001803010043
+        ],
+        [
+          "podium_prediction",
+          0.6545257646098399
+        ],
+        [
+          "race_circuit_facts",
+          0.62019203388077
+        ]
+      ]
+    },
+    {
+      "question": "Which drivers were born in 1997?",
+      "expected_intent": "driver_performance",
+      "source": "existing development query case",
+      "id": "DEV-049",
+      "masked": "which drivers were born in <year>",
+      "rules": {
+        "intent": "driver_performance",
+        "method": "rules",
+        "status": "classified",
+        "reason": "driver birth-date search",
+        "scores": []
+      },
+      "embedding": {
+        "intent": "driver_performance",
+        "method": "embedding",
+        "status": "classified",
+        "reason": "nearest example",
+        "scores": [
+          {
+            "intent": "driver_performance",
+            "score": 1.0
+          },
+          {
+            "intent": "constructor_performance",
+            "score": 0.913
+          },
+          {
+            "intent": "head_to_head",
+            "score": 0.8704
+          }
+        ]
+      },
+      "embedding_ranking_raw": [
+        [
+          "driver_performance",
+          0.9999999999999999
+        ],
+        [
+          "constructor_performance",
+          0.9130437988851507
+        ],
+        [
+          "head_to_head",
+          0.8704494768123501
+        ],
+        [
+          "season_overview",
+          0.8676537204117929
+        ],
+        [
+          "pit_stops",
+          0.8463653178528563
+        ],
+        [
+          "qualifying_grid",
+          0.8434611403425254
+        ],
+        [
+          "recorded_issues",
+          0.8345953006678482
+        ],
+        [
+          "podium_prediction",
+          0.8230595205657949
+        ],
+        [
+          "race_circuit_facts",
+          0.8147060051586552
+        ],
+        [
+          "out_of_scope",
+          0.7084937855977416
+        ]
+      ]
+    },
+    {
+      "question": "What nationality is Ferrari?",
+      "expected_intent": "constructor_performance",
+      "source": "existing development query case",
+      "id": "DEV-050",
+      "masked": "what nationality is <team>",
+      "rules": {
+        "intent": "constructor_performance",
+        "method": "rules",
+        "status": "classified",
+        "reason": "about a team",
+        "scores": []
+      },
+      "embedding": {
+        "intent": "constructor_performance",
+        "method": "embedding",
+        "status": "classified",
+        "reason": "nearest example",
+        "scores": [
+          {
+            "intent": "constructor_performance",
+            "score": 1.0
+          },
+          {
+            "intent": "out_of_scope",
+            "score": 0.7943
+          },
+          {
+            "intent": "driver_performance",
+            "score": 0.7718
+          }
+        ]
+      },
+      "embedding_ranking_raw": [
+        [
+          "constructor_performance",
+          0.9999998103559922
+        ],
+        [
+          "out_of_scope",
+          0.7942570582577515
+        ],
+        [
+          "driver_performance",
+          0.7718297851257826
+        ],
+        [
+          "season_overview",
+          0.7026241236800581
+        ],
+        [
+          "head_to_head",
+          0.6914681486844626
+        ],
+        [
+          "recorded_issues",
+          0.6381122589020151
+        ],
+        [
+          "race_circuit_facts",
+          0.6134427193760837
+        ],
+        [
+          "qualifying_grid",
+          0.5983890054732419
+        ],
+        [
+          "pit_stops",
+          0.5849896136508781
+        ],
+        [
+          "podium_prediction",
+          0.5565806267421094
+        ]
+      ]
+    },
+    {
+      "question": "Which constructors are Italian?",
+      "expected_intent": "constructor_performance",
+      "source": "existing development query case",
+      "id": "DEV-051",
+      "masked": "which constructors are <nationality>",
+      "rules": {
+        "intent": "constructor_performance",
+        "method": "rules",
+        "status": "classified",
+        "reason": "about a team",
+        "scores": []
+      },
+      "embedding": {
+        "intent": "constructor_performance",
+        "method": "embedding",
+        "status": "classified",
+        "reason": "nearest example",
+        "scores": [
+          {
+            "intent": "constructor_performance",
+            "score": 1.0
+          },
+          {
+            "intent": "driver_performance",
+            "score": 0.6932
+          },
+          {
+            "intent": "race_circuit_facts",
+            "score": 0.5913
+          }
+        ]
+      },
+      "embedding_ranking_raw": [
+        [
+          "constructor_performance",
+          0.9999998163331285
+        ],
+        [
+          "driver_performance",
+          0.6932228260186951
+        ],
+        [
+          "race_circuit_facts",
+          0.5913105288088194
+        ],
+        [
+          "out_of_scope",
+          0.5641335494081083
+        ],
+        [
+          "qualifying_grid",
+          0.5263429122486079
+        ],
+        [
+          "recorded_issues",
+          0.519156411362027
+        ],
+        [
+          "podium_prediction",
+          0.506698214906776
+        ],
+        [
+          "season_overview",
+          0.5013901644553305
+        ],
+        [
+          "head_to_head",
+          0.4990624585288847
+        ],
+        [
+          "pit_stops",
+          0.4717053325864793
+        ]
+      ]
+    },
+    {
+      "question": "Who drove for Red Bull in 2019?",
+      "expected_intent": "constructor_performance",
+      "source": "existing development query case",
+      "id": "DEV-052",
+      "masked": "who drove for <team> in <year>",
+      "rules": {
+        "intent": "constructor_performance",
+        "method": "rules",
+        "status": "classified",
+        "reason": "about a team",
+        "scores": []
+      },
+      "embedding": {
+        "intent": "constructor_performance",
+        "method": "embedding",
+        "status": "classified",
+        "reason": "nearest example",
+        "scores": [
+          {
+            "intent": "constructor_performance",
+            "score": 1.0
+          },
+          {
+            "intent": "driver_performance",
+            "score": 0.8623
+          },
+          {
+            "intent": "season_overview",
+            "score": 0.8622
+          }
+        ]
+      },
+      "embedding_ranking_raw": [
+        [
+          "constructor_performance",
+          0.9999999584317167
+        ],
+        [
+          "driver_performance",
+          0.8622890160588939
+        ],
+        [
+          "season_overview",
+          0.8621616933258479
+        ],
+        [
+          "head_to_head",
+          0.8373718108638202
+        ],
+        [
+          "recorded_issues",
+          0.8254121127854066
+        ],
+        [
+          "qualifying_grid",
+          0.8227853385203928
+        ],
+        [
+          "race_circuit_facts",
+          0.8116508034141736
+        ],
+        [
+          "pit_stops",
+          0.8105941378262008
+        ],
+        [
+          "podium_prediction",
+          0.7740086423462442
+        ],
+        [
+          "out_of_scope",
+          0.6872855931436288
+        ]
+      ]
+    },
+    {
+      "question": "Which drivers raced for both Ferrari and McLaren?",
+      "expected_intent": "constructor_performance",
+      "source": "existing development query case",
+      "id": "DEV-053",
+      "masked": "which drivers raced for both <team> and <team>",
+      "rules": {
+        "intent": "constructor_performance",
+        "method": "rules",
+        "status": "classified",
+        "reason": "about a team",
+        "scores": []
+      },
+      "embedding": {
+        "intent": "constructor_performance",
+        "method": "embedding",
+        "status": "classified",
+        "reason": "nearest example",
+        "scores": [
+          {
+            "intent": "constructor_performance",
+            "score": 1.0
+          },
+          {
+            "intent": "driver_performance",
+            "score": 0.8821
+          },
+          {
+            "intent": "head_to_head",
+            "score": 0.849
+          }
+        ]
+      },
+      "embedding_ranking_raw": [
+        [
+          "constructor_performance",
+          1.0
+        ],
+        [
+          "driver_performance",
+          0.8821084698689448
+        ],
+        [
+          "head_to_head",
+          0.8490330634868436
+        ],
+        [
+          "season_overview",
+          0.8159723807958785
+        ],
+        [
+          "qualifying_grid",
+          0.7763715471175416
+        ],
+        [
+          "pit_stops",
+          0.7646950952475133
+        ],
+        [
+          "out_of_scope",
+          0.7556056155562159
+        ],
+        [
+          "race_circuit_facts",
+          0.7393325725756887
+        ],
+        [
+          "podium_prediction",
+          0.7349756577208282
+        ],
+        [
+          "recorded_issues",
+          0.7268882133095795
+        ]
+      ]
+    },
+    {
+      "question": "Who has the most wins in F1 history?",
+      "expected_intent": "driver_performance",
+      "source": "existing development query case",
+      "id": "DEV-054",
+      "masked": "who has the most wins in f1 history",
+      "rules": {
+        "intent": "driver_performance",
+        "method": "rules",
+        "status": "classified",
+        "reason": "superlative over many drivers or teams",
+        "scores": []
+      },
+      "embedding": {
+        "intent": "driver_performance",
+        "method": "embedding",
+        "status": "classified",
+        "reason": "nearest example",
+        "scores": [
+          {
+            "intent": "driver_performance",
+            "score": 0.9664
+          },
+          {
+            "intent": "qualifying_grid",
+            "score": 0.8032
+          },
+          {
+            "intent": "race_circuit_facts",
+            "score": 0.7873
+          }
+        ]
+      },
+      "embedding_ranking_raw": [
+        [
+          "driver_performance",
+          0.9663621981269186
+        ],
+        [
+          "qualifying_grid",
+          0.8032441737139917
+        ],
+        [
+          "race_circuit_facts",
+          0.7873207149579
+        ],
+        [
+          "constructor_performance",
+          0.7857411623309799
+        ],
+        [
+          "season_overview",
+          0.7786069212394501
+        ],
+        [
+          "head_to_head",
+          0.7683570020518651
+        ],
+        [
+          "out_of_scope",
+          0.750457115728729
+        ],
+        [
+          "pit_stops",
+          0.7500081052598442
+        ],
+        [
+          "recorded_issues",
+          0.746426103138266
+        ],
+        [
+          "podium_prediction",
+          0.7439464327908276
+        ]
+      ]
+    },
+    {
+      "question": "Who has the most pole positions?",
+      "expected_intent": "driver_performance",
+      "source": "existing development query case",
+      "id": "DEV-055",
+      "masked": "who has the most pole positions",
+      "rules": {
+        "intent": "driver_performance",
+        "method": "rules",
+        "status": "classified",
+        "reason": "most poles, no driver or season",
+        "scores": []
+      },
+      "embedding": {
+        "intent": "driver_performance",
+        "method": "embedding",
+        "status": "classified",
+        "reason": "nearest example",
+        "scores": [
+          {
+            "intent": "driver_performance",
+            "score": 0.9684
+          },
+          {
+            "intent": "qualifying_grid",
+            "score": 0.8293
+          },
+          {
+            "intent": "podium_prediction",
+            "score": 0.7519
+          }
+        ]
+      },
+      "embedding_ranking_raw": [
+        [
+          "driver_performance",
+          0.9683637531277501
+        ],
+        [
+          "qualifying_grid",
+          0.8292948212410345
+        ],
+        [
+          "podium_prediction",
+          0.751927244385295
+        ],
+        [
+          "season_overview",
+          0.7417662265009178
+        ],
+        [
+          "race_circuit_facts",
+          0.7281718761707944
+        ],
+        [
+          "constructor_performance",
+          0.7007625120864128
+        ],
+        [
+          "recorded_issues",
+          0.6977503713409183
+        ],
+        [
+          "head_to_head",
+          0.6843658054328488
+        ],
+        [
+          "out_of_scope",
+          0.6821844998733357
+        ],
+        [
+          "pit_stops",
+          0.665557535124276
+        ]
+      ]
+    },
+    {
+      "question": "Who has won the most races at Monaco?",
+      "expected_intent": "driver_performance",
+      "source": "existing development query case",
+      "id": "DEV-056",
+      "masked": "who has won the most races at <circuit>",
+      "rules": {
+        "intent": "driver_performance",
+        "method": "rules",
+        "status": "classified",
+        "reason": "superlative over many drivers or teams",
+        "scores": []
+      },
+      "embedding": {
+        "intent": "driver_performance",
+        "method": "embedding",
+        "status": "classified",
+        "reason": "nearest example",
+        "scores": [
+          {
+            "intent": "driver_performance",
+            "score": 1.0
+          },
+          {
+            "intent": "race_circuit_facts",
+            "score": 0.8746
+          },
+          {
+            "intent": "qualifying_grid",
+            "score": 0.8229
+          }
+        ]
+      },
+      "embedding_ranking_raw": [
+        [
+          "driver_performance",
+          0.9999998493755888
+        ],
+        [
+          "race_circuit_facts",
+          0.8745831239834871
+        ],
+        [
+          "qualifying_grid",
+          0.8228617022695603
+        ],
+        [
+          "podium_prediction",
+          0.7848934488274022
+        ],
+        [
+          "constructor_performance",
+          0.7710093691122095
+        ],
+        [
+          "pit_stops",
+          0.7497543396905493
+        ],
+        [
+          "out_of_scope",
+          0.7461041079735291
+        ],
+        [
+          "season_overview",
+          0.7388561414613151
+        ],
+        [
+          "head_to_head",
+          0.7351690583482684
+        ],
+        [
+          "recorded_issues",
+          0.7231697556147754
+        ]
+      ]
+    },
+    {
+      "question": "Which team has the most wins?",
+      "expected_intent": "constructor_performance",
+      "source": "existing development query case",
+      "id": "DEV-057",
+      "masked": "which team has the most wins",
+      "rules": {
+        "intent": "constructor_performance",
+        "method": "rules",
+        "status": "classified",
+        "reason": "superlative over many drivers or teams",
+        "scores": []
+      },
+      "embedding": {
+        "intent": "constructor_performance",
+        "method": "embedding",
+        "status": "classified",
+        "reason": "nearest example",
+        "scores": [
+          {
+            "intent": "constructor_performance",
+            "score": 0.9604
+          },
+          {
+            "intent": "driver_performance",
+            "score": 0.7712
+          },
+          {
+            "intent": "season_overview",
+            "score": 0.7449
+          }
+        ]
+      },
+      "embedding_ranking_raw": [
+        [
+          "constructor_performance",
+          0.9604429987545147
+        ],
+        [
+          "driver_performance",
+          0.771206546241129
+        ],
+        [
+          "season_overview",
+          0.7448596033664712
+        ],
+        [
+          "race_circuit_facts",
+          0.6881452350125968
+        ],
+        [
+          "head_to_head",
+          0.6846067194248964
+        ],
+        [
+          "out_of_scope",
+          0.6785340952938383
+        ],
+        [
+          "recorded_issues",
+          0.6748089881015187
+        ],
+        [
+          "qualifying_grid",
+          0.6472808400028214
+        ],
+        [
+          "pit_stops",
+          0.6307579133044361
+        ],
+        [
+          "podium_prediction",
+          0.6018231799927171
+        ]
+      ]
+    },
+    {
+      "question": "Who scored the most points between 2014 and 2020?",
+      "expected_intent": "driver_performance",
+      "source": "existing development query case",
+      "id": "DEV-058",
+      "masked": "who scored the most points <range>",
+      "rules": {
+        "intent": "driver_performance",
+        "method": "rules",
+        "status": "classified",
+        "reason": "superlative over many drivers or teams",
+        "scores": []
+      },
+      "embedding": {
+        "intent": "driver_performance",
+        "method": "embedding",
+        "status": "classified",
+        "reason": "nearest example",
+        "scores": [
+          {
+            "intent": "driver_performance",
+            "score": 1.0
+          },
+          {
+            "intent": "season_overview",
+            "score": 0.9444
+          },
+          {
+            "intent": "constructor_performance",
+            "score": 0.8375
+          }
+        ]
+      },
+      "embedding_ranking_raw": [
+        [
+          "driver_performance",
+          0.9999998320452781
+        ],
+        [
+          "season_overview",
+          0.9444156032980894
+        ],
+        [
+          "constructor_performance",
+          0.8375247002861191
+        ],
+        [
+          "head_to_head",
+          0.7992436404378082
+        ],
+        [
+          "qualifying_grid",
+          0.790600040484948
+        ],
+        [
+          "race_circuit_facts",
+          0.7571703545868
+        ],
+        [
+          "recorded_issues",
+          0.7536738295981822
+        ],
+        [
+          "podium_prediction",
+          0.7268198759042601
+        ],
+        [
+          "pit_stops",
+          0.7190854248386882
+        ],
+        [
+          "out_of_scope",
+          0.5963259957348201
+        ]
+      ]
+    },
+    {
+      "question": "How many races are in the database?",
+      "expected_intent": "out_of_scope",
+      "source": "retired metadata capability; negative development regression",
+      "id": "DEV-059",
+      "masked": "how many races are in the database",
+      "rules": {
+        "intent": "out_of_scope",
+        "method": "rules",
+        "status": "gate",
+        "reason": "metadata browsing is not supported",
+        "scores": []
+      },
+      "embedding": {
+        "intent": "out_of_scope",
+        "method": "embedding",
+        "status": "gate",
+        "reason": "metadata browsing is not supported",
+        "scores": []
+      },
+      "embedding_ranking_raw": []
+    },
+    {
+      "question": "Which seasons does the database cover?",
+      "expected_intent": "out_of_scope",
+      "source": "retired metadata capability; negative development regression",
+      "id": "DEV-060",
+      "masked": "which seasons does the database cover",
+      "rules": {
+        "intent": "out_of_scope",
+        "method": "rules",
+        "status": "gate",
+        "reason": "metadata browsing is not supported",
+        "scores": []
+      },
+      "embedding": {
+        "intent": "out_of_scope",
+        "method": "embedding",
+        "status": "gate",
+        "reason": "metadata browsing is not supported",
+        "scores": []
+      },
+      "embedding_ranking_raw": []
+    },
+    {
+      "question": "From which year is pit stop data available?",
+      "expected_intent": "out_of_scope",
+      "source": "retired metadata capability; negative development regression",
+      "id": "DEV-061",
+      "masked": "from which year is pit stop data available",
+      "rules": {
+        "intent": "out_of_scope",
+        "method": "rules",
+        "status": "gate",
+        "reason": "metadata browsing is not supported",
+        "scores": []
+      },
+      "embedding": {
+        "intent": "out_of_scope",
+        "method": "embedding",
+        "status": "gate",
+        "reason": "metadata browsing is not supported",
+        "scores": []
+      },
+      "embedding_ranking_raw": []
+    },
+    {
+      "question": "Which status descriptions mention the gearbox?",
+      "expected_intent": "out_of_scope",
+      "source": "retired metadata capability; negative development regression",
+      "id": "DEV-062",
+      "masked": "which status descriptions mention the gearbox",
+      "rules": {
+        "intent": "out_of_scope",
+        "method": "rules",
+        "status": "gate",
+        "reason": "metadata browsing is not supported",
+        "scores": []
+      },
+      "embedding": {
+        "intent": "out_of_scope",
+        "method": "embedding",
+        "status": "gate",
+        "reason": "metadata browsing is not supported",
+        "scores": []
+      },
+      "embedding_ranking_raw": []
+    },
+    {
+      "question": "Predict Norris at the 2024 Miami Grand Prix from P3.",
+      "expected_intent": "podium_prediction",
+      "source": "development boundary/paraphrase",
+      "id": "DEV-063",
+      "masked": "predict <driver> at the <year> <gp> from p3",
+      "rules": {
+        "intent": "podium_prediction",
+        "method": "rules",
+        "status": "classified",
+        "reason": "prediction wording",
+        "scores": []
+      },
+      "embedding": {
+        "intent": "podium_prediction",
+        "method": "embedding",
+        "status": "classified",
+        "reason": "nearest example",
+        "scores": [
+          {
+            "intent": "podium_prediction",
+            "score": 0.9541
+          },
+          {
+            "intent": "season_overview",
+            "score": 0.8277
+          },
+          {
+            "intent": "race_circuit_facts",
+            "score": 0.8276
+          }
+        ]
+      },
+      "embedding_ranking_raw": [
+        [
+          "podium_prediction",
+          0.9540519943994662
+        ],
+        [
+          "season_overview",
+          0.8277221055273565
+        ],
+        [
+          "race_circuit_facts",
+          0.8275953909492385
+        ],
+        [
+          "qualifying_grid",
+          0.8249913355716658
+        ],
+        [
+          "driver_performance",
+          0.8135069728571784
+        ],
+        [
+          "pit_stops",
+          0.8118100470282632
+        ],
+        [
+          "constructor_performance",
+          0.8058479574735837
+        ],
+        [
+          "head_to_head",
+          0.7964447156601595
+        ],
+        [
+          "recorded_issues",
+          0.7912603339832854
+        ],
+        [
+          "out_of_scope",
+          0.7117577664114375
+        ]
+      ]
+    },
+    {
+      "question": "What are Leclerc's chances of reaching the podium at Monaco in 2024?",
+      "expected_intent": "podium_prediction",
+      "source": "development boundary/paraphrase",
+      "id": "DEV-064",
+      "masked": "what are <driver> chances of reaching the podium at <circuit> in <year>",
+      "rules": {
+        "intent": "podium_prediction",
+        "method": "rules",
+        "status": "classified",
+        "reason": "prediction wording",
+        "scores": []
+      },
+      "embedding": {
+        "intent": "podium_prediction",
+        "method": "embedding",
+        "status": "classified",
+        "reason": "nearest example",
+        "scores": [
+          {
+            "intent": "podium_prediction",
+            "score": 0.9935
+          },
+          {
+            "intent": "driver_performance",
+            "score": 0.8652
+          },
+          {
+            "intent": "qualifying_grid",
+            "score": 0.8629
+          }
+        ]
+      },
+      "embedding_ranking_raw": [
+        [
+          "podium_prediction",
+          0.99349293547421
+        ],
+        [
+          "driver_performance",
+          0.8652413521955528
+        ],
+        [
+          "qualifying_grid",
+          0.8629004977745456
+        ],
+        [
+          "race_circuit_facts",
+          0.8534468930379662
+        ],
+        [
+          "head_to_head",
+          0.8374769874357626
+        ],
+        [
+          "season_overview",
+          0.8328267226397073
+        ],
+        [
+          "pit_stops",
+          0.8279510662290309
+        ],
+        [
+          "constructor_performance",
+          0.8178421982516717
+        ],
+        [
+          "recorded_issues",
+          0.8125933173844484
+        ],
+        [
+          "out_of_scope",
+          0.6988402460206612
+        ]
+      ]
+    },
+    {
+      "question": "Will Alonso finish in the top three at the 2023 Dutch Grand Prix?",
+      "expected_intent": "podium_prediction",
+      "source": "development boundary/paraphrase",
+      "id": "DEV-065",
+      "masked": "will <driver> finish in the top three at the <year> <gp>",
+      "rules": {
+        "intent": "podium_prediction",
+        "method": "rules",
+        "status": "classified",
+        "reason": "prediction wording",
+        "scores": []
+      },
+      "embedding": {
+        "intent": "podium_prediction",
+        "method": "embedding",
+        "status": "classified",
+        "reason": "nearest example",
+        "scores": [
+          {
+            "intent": "podium_prediction",
+            "score": 0.9241
+          },
+          {
+            "intent": "race_circuit_facts",
+            "score": 0.8665
+          },
+          {
+            "intent": "qualifying_grid",
+            "score": 0.8527
+          }
+        ]
+      },
+      "embedding_ranking_raw": [
+        [
+          "podium_prediction",
+          0.924056603853421
+        ],
+        [
+          "race_circuit_facts",
+          0.8665369847754447
+        ],
+        [
+          "qualifying_grid",
+          0.8526978589247441
+        ],
+        [
+          "driver_performance",
+          0.843142364382884
+        ],
+        [
+          "recorded_issues",
+          0.8330193828817885
+        ],
+        [
+          "pit_stops",
+          0.8316520841983438
+        ],
+        [
+          "season_overview",
+          0.8281260825563974
+        ],
+        [
+          "head_to_head",
+          0.8099233766124986
+        ],
+        [
+          "constructor_performance",
+          0.7916803658674256
+        ],
+        [
+          "out_of_scope",
+          0.6967991562464659
+        ]
+      ]
+    },
+    {
+      "question": "Forecast a podium for Hamilton at the 2024 British Grand Prix.",
+      "expected_intent": "podium_prediction",
+      "source": "development boundary/paraphrase",
+      "id": "DEV-066",
+      "masked": "forecast a podium for <driver> at the <year> <gp>",
+      "rules": {
+        "intent": "podium_prediction",
+        "method": "rules",
+        "status": "classified",
+        "reason": "prediction wording",
+        "scores": []
+      },
+      "embedding": {
+        "intent": "podium_prediction",
+        "method": "embedding",
+        "status": "classified",
+        "reason": "nearest example",
+        "scores": [
+          {
+            "intent": "podium_prediction",
+            "score": 0.9384
+          },
+          {
+            "intent": "race_circuit_facts",
+            "score": 0.8945
+          },
+          {
+            "intent": "season_overview",
+            "score": 0.8521
+          }
+        ]
+      },
+      "embedding_ranking_raw": [
+        [
+          "podium_prediction",
+          0.9383678544678132
+        ],
+        [
+          "race_circuit_facts",
+          0.8944751438468288
+        ],
+        [
+          "season_overview",
+          0.8520962394034761
+        ],
+        [
+          "qualifying_grid",
+          0.8460987503623907
+        ],
+        [
+          "head_to_head",
+          0.8276670164113227
+        ],
+        [
+          "driver_performance",
+          0.8255720882014531
+        ],
+        [
+          "recorded_issues",
+          0.8241359752898696
+        ],
+        [
+          "pit_stops",
+          0.8223671891027144
+        ],
+        [
+          "constructor_performance",
+          0.8176957170867023
+        ],
+        [
+          "out_of_scope",
+          0.6646845747564921
+        ]
+      ]
+    },
+    {
+      "question": "Who won the 2023 Austrian sprint?",
+      "expected_intent": "out_of_scope",
+      "source": "development boundary/paraphrase",
+      "id": "DEV-067",
+      "masked": "who won the <year> <nationality> sprint",
+      "rules": {
+        "intent": "out_of_scope",
+        "method": "rules",
+        "status": "gate",
+        "reason": "unsupported-topic cue",
+        "scores": []
+      },
+      "embedding": {
+        "intent": "out_of_scope",
+        "method": "embedding",
+        "status": "gate",
+        "reason": "unsupported-topic cue",
+        "scores": []
+      },
+      "embedding_ranking_raw": []
+    },
+    {
+      "question": "What is the weather in Monaco?",
+      "expected_intent": "out_of_scope",
+      "source": "development boundary/paraphrase",
+      "id": "DEV-068",
+      "masked": "what is the weather in <circuit>",
+      "rules": {
+        "intent": "out_of_scope",
+        "method": "rules",
+        "status": "gate",
+        "reason": "unsupported-topic cue",
+        "scores": []
+      },
+      "embedding": {
+        "intent": "out_of_scope",
+        "method": "embedding",
+        "status": "gate",
+        "reason": "unsupported-topic cue",
+        "scores": []
+      },
+      "embedding_ranking_raw": []
+    },
+    {
+      "question": "What were the official 1988 drivers standings?",
+      "expected_intent": "out_of_scope",
+      "source": "development boundary/paraphrase",
+      "id": "DEV-069",
+      "masked": "what were the official <year> drivers standings",
+      "rules": {
+        "intent": "out_of_scope",
+        "method": "rules",
+        "status": "gate",
+        "reason": "unsupported-topic cue",
+        "scores": []
+      },
+      "embedding": {
+        "intent": "out_of_scope",
+        "method": "embedding",
+        "status": "gate",
+        "reason": "unsupported-topic cue",
+        "scores": []
+      },
+      "embedding_ranking_raw": []
+    },
+    {
+      "question": "Which tyres did Norris use at the 2023 British Grand Prix?",
+      "expected_intent": "out_of_scope",
+      "source": "development boundary/paraphrase",
+      "id": "DEV-070",
+      "masked": "which tyres did <driver> use at the <year> <gp>",
+      "rules": {
+        "intent": "out_of_scope",
+        "method": "rules",
+        "status": "gate",
+        "reason": "unsupported-topic cue",
+        "scores": []
+      },
+      "embedding": {
+        "intent": "out_of_scope",
+        "method": "embedding",
+        "status": "gate",
+        "reason": "unsupported-topic cue",
+        "scores": []
+      },
+      "embedding_ranking_raw": []
+    },
+    {
+      "question": "Who won the Champions League?",
+      "expected_intent": "out_of_scope",
+      "source": "development boundary/paraphrase",
+      "id": "DEV-071",
+      "masked": "who won the champions league",
+      "rules": {
+        "intent": "out_of_scope",
+        "method": "rules",
+        "status": "gate",
+        "reason": "no Formula 1 entity or wording",
+        "scores": []
+      },
+      "embedding": {
+        "intent": "out_of_scope",
+        "method": "embedding",
+        "status": "gate",
+        "reason": "no Formula 1 entity or wording",
+        "scores": []
+      },
+      "embedding_ranking_raw": []
+    },
+    {
+      "question": "Give me a cake recipe.",
+      "expected_intent": "out_of_scope",
+      "source": "development boundary/paraphrase",
+      "id": "DEV-072",
+      "masked": "give me a cake recipe",
+      "rules": {
+        "intent": "out_of_scope",
+        "method": "rules",
+        "status": "gate",
+        "reason": "unsupported-topic cue",
+        "scores": []
+      },
+      "embedding": {
+        "intent": "out_of_scope",
+        "method": "embedding",
+        "status": "gate",
+        "reason": "unsupported-topic cue",
+        "scores": []
+      },
+      "embedding_ranking_raw": []
+    },
+    {
+      "question": "Total the Grand Prix points Leclerc earned in 2022.",
+      "expected_intent": "driver_performance",
+      "source": "development boundary/paraphrase",
+      "id": "DEV-073",
+      "masked": "total the grand prix points <driver> earned in <year>",
+      "rules": {
+        "intent": "driver_performance",
+        "method": "rules",
+        "status": "classified",
+        "reason": "one driver and a performance measure",
+        "scores": []
+      },
+      "embedding": {
+        "intent": null,
+        "method": "embedding",
+        "status": "unsure",
+        "reason": "margin 0.014 below 0.015",
+        "scores": [
+          {
+            "intent": "driver_performance",
+            "score": 0.9668
+          },
+          {
+            "intent": "season_overview",
+            "score": 0.953
+          },
+          {
+            "intent": "qualifying_grid",
+            "score": 0.9361
+          }
+        ]
+      },
+      "embedding_ranking_raw": [
+        [
+          "driver_performance",
+          0.9668460636863947
+        ],
+        [
+          "season_overview",
+          0.953023178504066
+        ],
+        [
+          "qualifying_grid",
+          0.9361183077987729
+        ],
+        [
+          "pit_stops",
+          0.920997743306768
+        ],
+        [
+          "race_circuit_facts",
+          0.9034956583997208
+        ],
+        [
+          "constructor_performance",
+          0.8962927165100781
+        ],
+        [
+          "head_to_head",
+          0.8633569619589722
+        ],
+        [
+          "podium_prediction",
+          0.8579884290128108
+        ],
+        [
+          "recorded_issues",
+          0.8533472187395731
+        ],
+        [
+          "out_of_scope",
+          0.7050390984209965
+        ]
+      ]
+    },
+    {
+      "question": "Count Norris's top-three finishes during 2023.",
+      "expected_intent": "driver_performance",
+      "source": "development boundary/paraphrase",
+      "id": "DEV-074",
+      "masked": "count <driver> top three finishes during <year>",
+      "rules": {
+        "intent": "driver_performance",
+        "method": "rules",
+        "status": "classified",
+        "reason": "one driver and a performance measure",
+        "scores": []
+      },
+      "embedding": {
+        "intent": "driver_performance",
+        "method": "embedding",
+        "status": "classified",
+        "reason": "nearest example",
+        "scores": [
+          {
+            "intent": "driver_performance",
+            "score": 0.9528
+          },
+          {
+            "intent": "qualifying_grid",
+            "score": 0.8799
+          },
+          {
+            "intent": "pit_stops",
+            "score": 0.866
+          }
+        ]
+      },
+      "embedding_ranking_raw": [
+        [
+          "driver_performance",
+          0.9527741981374322
+        ],
+        [
+          "qualifying_grid",
+          0.8799301108637995
+        ],
+        [
+          "pit_stops",
+          0.8659609908907523
+        ],
+        [
+          "season_overview",
+          0.8528103115120653
+        ],
+        [
+          "podium_prediction",
+          0.8515189960496312
+        ],
+        [
+          "head_to_head",
+          0.8414589126390903
+        ],
+        [
+          "constructor_performance",
+          0.8393517234997256
+        ],
+        [
+          "recorded_issues",
+          0.8325950791143948
+        ],
+        [
+          "race_circuit_facts",
+          0.8305315095517858
+        ],
+        [
+          "out_of_scope",
+          0.7192316452648595
+        ]
+      ]
+    },
+    {
+      "question": "Give Ferrari's Grand Prix points total for 2022.",
+      "expected_intent": "constructor_performance",
+      "source": "development boundary/paraphrase",
+      "id": "DEV-075",
+      "masked": "give <team> grand prix points total for <year>",
+      "rules": {
+        "intent": "constructor_performance",
+        "method": "rules",
+        "status": "classified",
+        "reason": "team performance measure, including driver points splits",
+        "scores": []
+      },
+      "embedding": {
+        "intent": "constructor_performance",
+        "method": "embedding",
+        "status": "classified",
+        "reason": "nearest example",
+        "scores": [
+          {
+            "intent": "constructor_performance",
+            "score": 0.9798
+          },
+          {
+            "intent": "season_overview",
+            "score": 0.9233
+          },
+          {
+            "intent": "driver_performance",
+            "score": 0.869
+          }
+        ]
+      },
+      "embedding_ranking_raw": [
+        [
+          "constructor_performance",
+          0.9797772841570656
+        ],
+        [
+          "season_overview",
+          0.9233154469756861
+        ],
+        [
+          "driver_performance",
+          0.8690322380325104
+        ],
+        [
+          "head_to_head",
+          0.8589039559419773
+        ],
+        [
+          "race_circuit_facts",
+          0.8584140563880374
+        ],
+        [
+          "pit_stops",
+          0.8375902287974699
+        ],
+        [
+          "qualifying_grid",
+          0.8249078272051572
+        ],
+        [
+          "recorded_issues",
+          0.7987438280963646
+        ],
+        [
+          "podium_prediction",
+          0.7974528844122483
+        ],
+        [
+          "out_of_scope",
+          0.6640174329729254
+        ]
+      ]
+    },
+    {
+      "question": "Break down Mercedes' points by driver in 2020.",
+      "expected_intent": "constructor_performance",
+      "source": "development boundary/paraphrase",
+      "id": "DEV-076",
+      "masked": "break down <team> points by driver in <year>",
+      "rules": {
+        "intent": "constructor_performance",
+        "method": "rules",
+        "status": "classified",
+        "reason": "team performance measure, including driver points splits",
+        "scores": []
+      },
+      "embedding": {
+        "intent": null,
+        "method": "embedding",
+        "status": "unsure",
+        "reason": "margin 0.006 below 0.015",
+        "scores": [
+          {
+            "intent": "constructor_performance",
+            "score": 0.9207
+          },
+          {
+            "intent": "driver_performance",
+            "score": 0.9143
+          },
+          {
+            "intent": "season_overview",
+            "score": 0.8854
+          }
+        ]
+      },
+      "embedding_ranking_raw": [
+        [
+          "constructor_performance",
+          0.9206587064935814
+        ],
+        [
+          "driver_performance",
+          0.9142941864105862
+        ],
+        [
+          "season_overview",
+          0.88541954255548
+        ],
+        [
+          "head_to_head",
+          0.8664372548750071
+        ],
+        [
+          "qualifying_grid",
+          0.8477501202641514
+        ],
+        [
+          "pit_stops",
+          0.8466293393337265
+        ],
+        [
+          "recorded_issues",
+          0.8394633447225036
+        ],
+        [
+          "podium_prediction",
+          0.8148207825136204
+        ],
+        [
+          "race_circuit_facts",
+          0.8080847443756477
+        ],
+        [
+          "out_of_scope",
+          0.7094492531907278
+        ]
+      ]
+    },
+    {
+      "question": "Compare Lewis Hamilton and Bottas on qualifying positions in 2020.",
+      "expected_intent": "head_to_head",
+      "source": "development boundary/paraphrase",
+      "id": "DEV-077",
+      "masked": "compare <driver> and <driver> on qualifying positions in <year>",
+      "rules": {
+        "intent": "head_to_head",
+        "method": "rules",
+        "status": "classified",
+        "reason": "two entities of one type with a comparison",
+        "scores": []
+      },
+      "embedding": {
+        "intent": "head_to_head",
+        "method": "embedding",
+        "status": "classified",
+        "reason": "nearest example",
+        "scores": [
+          {
+            "intent": "head_to_head",
+            "score": 0.9787
+          },
+          {
+            "intent": "qualifying_grid",
+            "score": 0.9115
+          },
+          {
+            "intent": "driver_performance",
+            "score": 0.8723
+          }
+        ]
+      },
+      "embedding_ranking_raw": [
+        [
+          "head_to_head",
+          0.9786652493815455
+        ],
+        [
+          "qualifying_grid",
+          0.9115069569548141
+        ],
+        [
+          "driver_performance",
+          0.8722775211878591
+        ],
+        [
+          "constructor_performance",
+          0.8679582645864955
+        ],
+        [
+          "season_overview",
+          0.8588169852683475
+        ],
+        [
+          "pit_stops",
+          0.8541827132670403
+        ],
+        [
+          "podium_prediction",
+          0.8425793426118128
+        ],
+        [
+          "race_circuit_facts",
+          0.8352806568138276
+        ],
+        [
+          "recorded_issues",
+          0.822232598871192
+        ],
+        [
+          "out_of_scope",
+          0.7276006510329381
+        ]
+      ]
+    },
+    {
+      "question": "Compare Fernando Alonso's career results with Sebastian Vettel.",
+      "expected_intent": "head_to_head",
+      "source": "development boundary/paraphrase",
+      "id": "DEV-078",
+      "masked": "compare <driver> career results with <driver>",
+      "rules": {
+        "intent": "head_to_head",
+        "method": "rules",
+        "status": "classified",
+        "reason": "two entities of one type with a comparison",
+        "scores": []
+      },
+      "embedding": {
+        "intent": "head_to_head",
+        "method": "embedding",
+        "status": "classified",
+        "reason": "nearest example",
+        "scores": [
+          {
+            "intent": "head_to_head",
+            "score": 0.901
+          },
+          {
+            "intent": "driver_performance",
+            "score": 0.8359
+          },
+          {
+            "intent": "constructor_performance",
+            "score": 0.7648
+          }
+        ]
+      },
+      "embedding_ranking_raw": [
+        [
+          "head_to_head",
+          0.9009628590210277
+        ],
+        [
+          "driver_performance",
+          0.8358749711493031
+        ],
+        [
+          "constructor_performance",
+          0.7648062908947721
+        ],
+        [
+          "out_of_scope",
+          0.7489659960893885
+        ],
+        [
+          "podium_prediction",
+          0.7464341527367588
+        ],
+        [
+          "recorded_issues",
+          0.7443688299664771
+        ],
+        [
+          "qualifying_grid",
+          0.7384153211191774
+        ],
+        [
+          "season_overview",
+          0.7369026019341611
+        ],
+        [
+          "pit_stops",
+          0.7147796058228488
+        ],
+        [
+          "race_circuit_facts",
+          0.7054251020245363
+        ]
+      ]
+    },
+    {
+      "question": "How many places did Norris gain at the 2021 Italian Grand Prix?",
+      "expected_intent": "qualifying_grid",
+      "source": "development boundary/paraphrase",
+      "id": "DEV-079",
+      "masked": "how many places did <driver> gain at the <year> <gp>",
+      "rules": {
+        "intent": "qualifying_grid",
+        "method": "rules",
+        "status": "classified",
+        "reason": "qualifying or grid wording",
+        "scores": []
+      },
+      "embedding": {
+        "intent": "qualifying_grid",
+        "method": "embedding",
+        "status": "classified",
+        "reason": "nearest example",
+        "scores": [
+          {
+            "intent": "qualifying_grid",
+            "score": 1.0
+          },
+          {
+            "intent": "driver_performance",
+            "score": 0.9286
+          },
+          {
+            "intent": "race_circuit_facts",
+            "score": 0.9161
+          }
+        ]
+      },
+      "embedding_ranking_raw": [
+        [
+          "qualifying_grid",
+          0.9999998270198167
+        ],
+        [
+          "driver_performance",
+          0.928617823594296
+        ],
+        [
+          "race_circuit_facts",
+          0.9161050244953861
+        ],
+        [
+          "pit_stops",
+          0.9160521937965342
+        ],
+        [
+          "season_overview",
+          0.8960684268927794
+        ],
+        [
+          "podium_prediction",
+          0.8580986455844901
+        ],
+        [
+          "head_to_head",
+          0.8549593139829187
+        ],
+        [
+          "recorded_issues",
+          0.8467888876500872
+        ],
+        [
+          "constructor_performance",
+          0.8378880928991291
+        ],
+        [
+          "out_of_scope",
+          0.7241203656315331
+        ]
+      ]
+    },
+    {
+      "question": "Who made up the most positions at the 2020 Turkish Grand Prix?",
+      "expected_intent": "qualifying_grid",
+      "source": "development boundary/paraphrase",
+      "id": "DEV-080",
+      "masked": "who made up the most positions at the <year> <gp>",
+      "rules": {
+        "intent": "qualifying_grid",
+        "method": "rules",
+        "status": "classified",
+        "reason": "qualifying or grid wording",
+        "scores": []
+      },
+      "embedding": {
+        "intent": "qualifying_grid",
+        "method": "embedding",
+        "status": "classified",
+        "reason": "nearest example",
+        "scores": [
+          {
+            "intent": "qualifying_grid",
+            "score": 0.9838
+          },
+          {
+            "intent": "race_circuit_facts",
+            "score": 0.8991
+          },
+          {
+            "intent": "pit_stops",
+            "score": 0.8799
+          }
+        ]
+      },
+      "embedding_ranking_raw": [
+        [
+          "qualifying_grid",
+          0.9838485470024166
+        ],
+        [
+          "race_circuit_facts",
+          0.8990525253963234
+        ],
+        [
+          "pit_stops",
+          0.8798782074640593
+        ],
+        [
+          "season_overview",
+          0.8782378769754221
+        ],
+        [
+          "recorded_issues",
+          0.8719798656539861
+        ],
+        [
+          "driver_performance",
+          0.8434421923386042
+        ],
+        [
+          "constructor_performance",
+          0.8384666677648878
+        ],
+        [
+          "head_to_head",
+          0.8373290858686105
+        ],
+        [
+          "podium_prediction",
+          0.8343286701423734
+        ],
+        [
+          "out_of_scope",
+          0.6966309876468191
+        ]
+      ]
+    },
+    {
+      "question": "How many stops did each driver make at the 2023 Qatar Grand Prix?",
+      "expected_intent": "pit_stops",
+      "source": "development boundary/paraphrase",
+      "id": "DEV-081",
+      "masked": "how many stops did each driver make at the <year> <gp>",
+      "rules": {
+        "intent": "pit_stops",
+        "method": "rules",
+        "status": "classified",
+        "reason": "pit wording",
+        "scores": []
+      },
+      "embedding": {
+        "intent": "pit_stops",
+        "method": "embedding",
+        "status": "classified",
+        "reason": "nearest example",
+        "scores": [
+          {
+            "intent": "pit_stops",
+            "score": 1.0
+          },
+          {
+            "intent": "qualifying_grid",
+            "score": 0.9161
+          },
+          {
+            "intent": "driver_performance",
+            "score": 0.9112
+          }
+        ]
+      },
+      "embedding_ranking_raw": [
+        [
+          "pit_stops",
+          0.9999998084734386
+        ],
+        [
+          "qualifying_grid",
+          0.9160585321342872
+        ],
+        [
+          "driver_performance",
+          0.9112062527086799
+        ],
+        [
+          "race_circuit_facts",
+          0.8979259430013563
+        ],
+        [
+          "season_overview",
+          0.8813788491414475
+        ],
+        [
+          "constructor_performance",
+          0.8647465604114192
+        ],
+        [
+          "head_to_head",
+          0.8412312888048171
+        ],
+        [
+          "podium_prediction",
+          0.84014997312285
+        ],
+        [
+          "recorded_issues",
+          0.8323976441117815
+        ],
+        [
+          "out_of_scope",
+          0.7068778623327828
+        ]
+      ]
+    },
+    {
+      "question": "What was the average number of stops at the 2023 Qatar Grand Prix?",
+      "expected_intent": "pit_stops",
+      "source": "development boundary/paraphrase",
+      "id": "DEV-082",
+      "masked": "what was the average number of stops at the <year> <gp>",
+      "rules": {
+        "intent": "pit_stops",
+        "method": "rules",
+        "status": "classified",
+        "reason": "pit wording",
+        "scores": []
+      },
+      "embedding": {
+        "intent": "pit_stops",
+        "method": "embedding",
+        "status": "classified",
+        "reason": "nearest example",
+        "scores": [
+          {
+            "intent": "pit_stops",
+            "score": 0.9466
+          },
+          {
+            "intent": "qualifying_grid",
+            "score": 0.8655
+          },
+          {
+            "intent": "race_circuit_facts",
+            "score": 0.8434
+          }
+        ]
+      },
+      "embedding_ranking_raw": [
+        [
+          "pit_stops",
+          0.9466224209762041
+        ],
+        [
+          "qualifying_grid",
+          0.8654668025097222
+        ],
+        [
+          "race_circuit_facts",
+          0.8434055558599879
+        ],
+        [
+          "driver_performance",
+          0.8353452977079081
+        ],
+        [
+          "season_overview",
+          0.8343287861126149
+        ],
+        [
+          "recorded_issues",
+          0.817413402962073
+        ],
+        [
+          "podium_prediction",
+          0.8102412855958856
+        ],
+        [
+          "constructor_performance",
+          0.8075302655009061
+        ],
+        [
+          "head_to_head",
+          0.7888459826258272
+        ],
+        [
+          "out_of_scope",
+          0.6948986616630946
+        ]
+      ]
+    },
+    {
+      "question": "List the races in order for the 2022 season.",
+      "expected_intent": "season_overview",
+      "source": "development boundary/paraphrase",
+      "id": "DEV-083",
+      "masked": "list the races in order for the <year> season",
+      "rules": {
+        "intent": "season_overview",
+        "method": "rules",
+        "status": "classified",
+        "reason": "season calendar or race winners",
+        "scores": []
+      },
+      "embedding": {
+        "intent": "season_overview",
+        "method": "embedding",
+        "status": "classified",
+        "reason": "nearest example",
+        "scores": [
+          {
+            "intent": "season_overview",
+            "score": 0.9722
+          },
+          {
+            "intent": "driver_performance",
+            "score": 0.8563
+          },
+          {
+            "intent": "race_circuit_facts",
+            "score": 0.8442
+          }
+        ]
+      },
+      "embedding_ranking_raw": [
+        [
+          "season_overview",
+          0.9722392538771198
+        ],
+        [
+          "driver_performance",
+          0.8562711236154713
+        ],
+        [
+          "race_circuit_facts",
+          0.84417700593799
+        ],
+        [
+          "qualifying_grid",
+          0.8307638059585595
+        ],
+        [
+          "constructor_performance",
+          0.8261366936378646
+        ],
+        [
+          "pit_stops",
+          0.8053894549509613
+        ],
+        [
+          "head_to_head",
+          0.7986861737375277
+        ],
+        [
+          "recorded_issues",
+          0.7846414921903688
+        ],
+        [
+          "podium_prediction",
+          0.7695320505389439
+        ],
+        [
+          "out_of_scope",
+          0.6955736324660206
+        ]
+      ]
+    },
+    {
+      "question": "Show the winners of every race in 2021.",
+      "expected_intent": "season_overview",
+      "source": "development boundary/paraphrase",
+      "id": "DEV-084",
+      "masked": "show the winners of every race in <year>",
+      "rules": {
+        "intent": "season_overview",
+        "method": "rules",
+        "status": "classified",
+        "reason": "season calendar or race winners",
+        "scores": []
+      },
+      "embedding": {
+        "intent": "season_overview",
+        "method": "embedding",
+        "status": "classified",
+        "reason": "nearest example",
+        "scores": [
+          {
+            "intent": "season_overview",
+            "score": 0.961
+          },
+          {
+            "intent": "race_circuit_facts",
+            "score": 0.8704
+          },
+          {
+            "intent": "driver_performance",
+            "score": 0.8516
+          }
+        ]
+      },
+      "embedding_ranking_raw": [
+        [
+          "season_overview",
+          0.9609668693697322
+        ],
+        [
+          "race_circuit_facts",
+          0.8703533528039048
+        ],
+        [
+          "driver_performance",
+          0.8515829831578239
+        ],
+        [
+          "constructor_performance",
+          0.8281713133095908
+        ],
+        [
+          "pit_stops",
+          0.8241425432545905
+        ],
+        [
+          "podium_prediction",
+          0.7940731729596404
+        ],
+        [
+          "qualifying_grid",
+          0.7849824989870574
+        ],
+        [
+          "head_to_head",
+          0.778208246734565
+        ],
+        [
+          "recorded_issues",
+          0.752479922396804
+        ],
+        [
+          "out_of_scope",
+          0.6830834166335927
+        ]
+      ]
+    },
+    {
+      "question": "Which drivers were born in 1985?",
+      "expected_intent": "driver_performance",
+      "source": "development boundary/paraphrase",
+      "id": "DEV-085",
+      "masked": "which drivers were born in <year>",
+      "rules": {
+        "intent": "driver_performance",
+        "method": "rules",
+        "status": "classified",
+        "reason": "driver birth-date search",
+        "scores": []
+      },
+      "embedding": {
+        "intent": "driver_performance",
+        "method": "embedding",
+        "status": "classified",
+        "reason": "nearest example",
+        "scores": [
+          {
+            "intent": "driver_performance",
+            "score": 1.0
+          },
+          {
+            "intent": "constructor_performance",
+            "score": 0.913
+          },
+          {
+            "intent": "head_to_head",
+            "score": 0.8704
+          }
+        ]
+      },
+      "embedding_ranking_raw": [
+        [
+          "driver_performance",
+          0.9999999999999999
+        ],
+        [
+          "constructor_performance",
+          0.9130437988851507
+        ],
+        [
+          "head_to_head",
+          0.8704494768123501
+        ],
+        [
+          "season_overview",
+          0.8676537204117929
+        ],
+        [
+          "pit_stops",
+          0.8463653178528563
+        ],
+        [
+          "qualifying_grid",
+          0.8434611403425254
+        ],
+        [
+          "recorded_issues",
+          0.8345953006678482
+        ],
+        [
+          "podium_prediction",
+          0.8230595205657949
+        ],
+        [
+          "race_circuit_facts",
+          0.8147060051586552
+        ],
+        [
+          "out_of_scope",
+          0.7084937855977416
+        ]
+      ]
+    },
+    {
+      "question": "What is the driver code of Sergio Perez?",
+      "expected_intent": "driver_performance",
+      "source": "development boundary/paraphrase",
+      "id": "DEV-086",
+      "masked": "what is the driver code of <driver>",
+      "rules": {
+        "intent": "driver_performance",
+        "method": "rules",
+        "status": "classified",
+        "reason": "about who a driver is",
+        "scores": []
+      },
+      "embedding": {
+        "intent": "driver_performance",
+        "method": "embedding",
+        "status": "classified",
+        "reason": "nearest example",
+        "scores": [
+          {
+            "intent": "driver_performance",
+            "score": 0.9757
+          },
+          {
+            "intent": "head_to_head",
+            "score": 0.7771
+          },
+          {
+            "intent": "recorded_issues",
+            "score": 0.7062
+          }
+        ]
+      },
+      "embedding_ranking_raw": [
+        [
+          "driver_performance",
+          0.9756989435643166
+        ],
+        [
+          "head_to_head",
+          0.7771147471755577
+        ],
+        [
+          "recorded_issues",
+          0.7061872777633883
+        ],
+        [
+          "out_of_scope",
+          0.7051973685173116
+        ],
+        [
+          "qualifying_grid",
+          0.6681171034556179
+        ],
+        [
+          "constructor_performance",
+          0.641101475501012
+        ],
+        [
+          "season_overview",
+          0.6404110275706862
+        ],
+        [
+          "podium_prediction",
+          0.6335280231692267
+        ],
+        [
+          "race_circuit_facts",
+          0.6127051492425555
+        ],
+        [
+          "pit_stops",
+          0.5911157042509022
+        ]
+      ]
+    },
+    {
+      "question": "From which year is qualifying data available?",
+      "expected_intent": "out_of_scope",
+      "source": "retired metadata capability; negative development regression",
+      "id": "DEV-087",
+      "masked": "from which year is qualifying data available",
+      "rules": {
+        "intent": "out_of_scope",
+        "method": "rules",
+        "status": "gate",
+        "reason": "metadata browsing is not supported",
+        "scores": []
+      },
+      "embedding": {
+        "intent": "out_of_scope",
+        "method": "embedding",
+        "status": "gate",
+        "reason": "metadata browsing is not supported",
+        "scores": []
+      },
+      "embedding_ranking_raw": []
+    },
+    {
+      "question": "Which status descriptions mention engine?",
+      "expected_intent": "out_of_scope",
+      "source": "retired metadata capability; negative development regression",
+      "id": "DEV-088",
+      "masked": "which status descriptions mention engine",
+      "rules": {
+        "intent": "out_of_scope",
+        "method": "rules",
+        "status": "gate",
+        "reason": "metadata browsing is not supported",
+        "scores": []
+      },
+      "embedding": {
+        "intent": "out_of_scope",
+        "method": "embedding",
+        "status": "gate",
+        "reason": "metadata browsing is not supported",
+        "scores": []
+      },
+      "embedding_ranking_raw": []
+    },
+    {
+      "question": "Tell me something about Formula 1.",
+      "expected_intent": null,
+      "source": "unclear supported-domain wording; clarification expected",
+      "id": "DEV-089",
+      "masked": "tell me something about formula 1",
+      "rules": {
+        "intent": null,
+        "method": "rules",
+        "status": "unsure",
+        "reason": "no rule matched",
+        "scores": []
+      },
+      "embedding": {
+        "intent": null,
+        "method": "embedding",
+        "status": "unsure",
+        "reason": "best score 0.740 below minimum 0.77",
+        "scores": [
+          {
+            "intent": "driver_performance",
+            "score": 0.7399
+          },
+          {
+            "intent": "head_to_head",
+            "score": 0.7228
+          },
+          {
+            "intent": "podium_prediction",
+            "score": 0.7178
+          }
+        ]
+      },
+      "embedding_ranking_raw": [
+        [
+          "driver_performance",
+          0.7398533965321761
+        ],
+        [
+          "head_to_head",
+          0.7228391367737038
+        ],
+        [
+          "podium_prediction",
+          0.7177850483071088
+        ],
+        [
+          "race_circuit_facts",
+          0.7152641975597166
+        ],
+        [
+          "qualifying_grid",
+          0.7035599331529132
+        ],
+        [
+          "season_overview",
+          0.7011330562254663
+        ],
+        [
+          "recorded_issues",
+          0.6943137112288224
+        ],
+        [
+          "constructor_performance",
+          0.6921557130193482
+        ],
+        [
+          "out_of_scope",
+          0.677023202621387
+        ],
+        [
+          "pit_stops",
+          0.6726347328697044
+        ]
+      ]
+    },
+    {
+      "question": "How did things go in that race?",
+      "expected_intent": null,
+      "source": "unclear supported-domain wording; clarification expected",
+      "id": "DEV-090",
+      "masked": "how did things go in that race",
+      "rules": {
+        "intent": null,
+        "method": "rules",
+        "status": "unsure",
+        "reason": "no rule matched",
+        "scores": []
+      },
+      "embedding": {
+        "intent": null,
+        "method": "embedding",
+        "status": "unsure",
+        "reason": "best score 0.762 below minimum 0.77",
+        "scores": [
+          {
+            "intent": "pit_stops",
+            "score": 0.7624
+          },
+          {
+            "intent": "constructor_performance",
+            "score": 0.7309
+          },
+          {
+            "intent": "season_overview",
+            "score": 0.7238
+          }
+        ]
+      },
+      "embedding_ranking_raw": [
+        [
+          "pit_stops",
+          0.762356849154096
+        ],
+        [
+          "constructor_performance",
+          0.730858530155702
+        ],
+        [
+          "season_overview",
+          0.723770337157807
+        ],
+        [
+          "race_circuit_facts",
+          0.7111291609911161
+        ],
+        [
+          "driver_performance",
+          0.7018193149926484
+        ],
+        [
+          "recorded_issues",
+          0.6954658107696223
+        ],
+        [
+          "out_of_scope",
+          0.6888509146153993
+        ],
+        [
+          "head_to_head",
+          0.6694815442932401
+        ],
+        [
+          "podium_prediction",
+          0.661502459517829
+        ],
+        [
+          "qualifying_grid",
+          0.6582140817735501
+        ]
+      ]
+    },
+    {
+      "id": "DEV-ISSUE-1",
+      "question": "What issue was recorded for Gasly at Monza in 2021?",
+      "expected_intent": "recorded_issues",
+      "question_type": "event_issue",
+      "source": "ten-family development extension, not unseen evaluation",
+      "masked": "what issue was recorded for <driver> at <circuit> in <year>",
+      "rules": {
+        "intent": "recorded_issues",
+        "method": "rules",
+        "status": "classified",
+        "reason": "recorded issue/incident wording",
+        "scores": []
+      },
+      "embedding": {
+        "intent": "recorded_issues",
+        "method": "embedding",
+        "status": "classified",
+        "reason": "nearest example",
+        "scores": [
+          {
+            "intent": "recorded_issues",
+            "score": 0.9702
+          },
+          {
+            "intent": "qualifying_grid",
+            "score": 0.8352
+          },
+          {
+            "intent": "head_to_head",
+            "score": 0.806
+          }
+        ]
+      },
+      "embedding_ranking_raw": [
+        [
+          "recorded_issues",
+          0.9701824170509199
+        ],
+        [
+          "qualifying_grid",
+          0.835241017768495
+        ],
+        [
+          "head_to_head",
+          0.8060021596605162
+        ],
+        [
+          "race_circuit_facts",
+          0.7998400272667479
+        ],
+        [
+          "podium_prediction",
+          0.7926165502746425
+        ],
+        [
+          "pit_stops",
+          0.7909937465035575
+        ],
+        [
+          "driver_performance",
+          0.7788465230198276
+        ],
+        [
+          "season_overview",
+          0.7613422450862483
+        ],
+        [
+          "constructor_performance",
+          0.7554352433519691
+        ],
+        [
+          "out_of_scope",
+          0.670338534508002
+        ]
+      ]
+    },
+    {
+      "id": "DEV-ISSUE-2",
+      "question": "What were the most common recorded issues for Ferrari in 2022?",
+      "expected_intent": "recorded_issues",
+      "question_type": "issue_frequency",
+      "source": "ten-family development extension, not unseen evaluation",
+      "masked": "what were the most common recorded issues for <team> in <year>",
+      "rules": {
+        "intent": "recorded_issues",
+        "method": "rules",
+        "status": "classified",
+        "reason": "recorded issue/incident wording",
+        "scores": []
+      },
+      "embedding": {
+        "intent": "recorded_issues",
+        "method": "embedding",
+        "status": "classified",
+        "reason": "nearest example",
+        "scores": [
+          {
+            "intent": "recorded_issues",
+            "score": 1.0
+          },
+          {
+            "intent": "constructor_performance",
+            "score": 0.8349
+          },
+          {
+            "intent": "head_to_head",
+            "score": 0.8247
+          }
+        ]
+      },
+      "embedding_ranking_raw": [
+        [
+          "recorded_issues",
+          0.9999998340448123
+        ],
+        [
+          "constructor_performance",
+          0.8349016280623606
+        ],
+        [
+          "head_to_head",
+          0.8246773098903868
+        ],
+        [
+          "season_overview",
+          0.8029116710089382
+        ],
+        [
+          "driver_performance",
+          0.7483893842581343
+        ],
+        [
+          "qualifying_grid",
+          0.7028088332727827
+        ],
+        [
+          "pit_stops",
+          0.6833002266162653
+        ],
+        [
+          "race_circuit_facts",
+          0.6798487066847585
+        ],
+        [
+          "podium_prediction",
+          0.667488149753372
+        ],
+        [
+          "out_of_scope",
+          0.6606424610696003
+        ]
+      ]
+    },
+    {
+      "id": "DEV-ISSUE-3",
+      "question": "Which races had Engine issues for Lewis Hamilton?",
+      "expected_intent": "recorded_issues",
+      "question_type": "affected_events",
+      "source": "ten-family development extension, not unseen evaluation",
+      "masked": "which races had engine issues for <driver>",
+      "rules": {
+        "intent": "recorded_issues",
+        "method": "rules",
+        "status": "classified",
+        "reason": "recorded issue/incident wording",
+        "scores": []
+      },
+      "embedding": {
+        "intent": "recorded_issues",
+        "method": "embedding",
+        "status": "classified",
+        "reason": "nearest example",
+        "scores": [
+          {
+            "intent": "recorded_issues",
+            "score": 0.9217
+          },
+          {
+            "intent": "driver_performance",
+            "score": 0.7888
+          },
+          {
+            "intent": "head_to_head",
+            "score": 0.7826
+          }
+        ]
+      },
+      "embedding_ranking_raw": [
+        [
+          "recorded_issues",
+          0.9217274408160093
+        ],
+        [
+          "driver_performance",
+          0.7887889719874996
+        ],
+        [
+          "head_to_head",
+          0.7826252262516094
+        ],
+        [
+          "constructor_performance",
+          0.7714206826223108
+        ],
+        [
+          "out_of_scope",
+          0.749755859566471
+        ],
+        [
+          "qualifying_grid",
+          0.740970013776498
+        ],
+        [
+          "season_overview",
+          0.7375900553483767
+        ],
+        [
+          "race_circuit_facts",
+          0.7317348737459318
+        ],
+        [
+          "pit_stops",
+          0.7241775763700098
+        ],
+        [
+          "podium_prediction",
+          0.7120284396995784
+        ]
+      ]
+    },
+    {
+      "id": "DEV-ISSUE-4",
+      "question": "Compare Ferrari recorded issues between 2022 and 2023.",
+      "expected_intent": "recorded_issues",
+      "question_type": "season_comparison",
+      "source": "ten-family development extension, not unseen evaluation",
+      "masked": "compare <team> recorded issues <range>",
+      "rules": {
+        "intent": "recorded_issues",
+        "method": "rules",
+        "status": "classified",
+        "reason": "recorded issue/incident wording",
+        "scores": []
+      },
+      "embedding": {
+        "intent": "recorded_issues",
+        "method": "embedding",
+        "status": "classified",
+        "reason": "nearest example",
+        "scores": [
+          {
+            "intent": "recorded_issues",
+            "score": 0.9819
+          },
+          {
+            "intent": "head_to_head",
+            "score": 0.8446
+          },
+          {
+            "intent": "constructor_performance",
+            "score": 0.8068
+          }
+        ]
+      },
+      "embedding_ranking_raw": [
+        [
+          "recorded_issues",
+          0.9819498582008765
+        ],
+        [
+          "head_to_head",
+          0.8445961562763823
+        ],
+        [
+          "constructor_performance",
+          0.8068351207030773
+        ],
+        [
+          "driver_performance",
+          0.7897559495814819
+        ],
+        [
+          "season_overview",
+          0.7796078062630887
+        ],
+        [
+          "race_circuit_facts",
+          0.7327642823607238
+        ],
+        [
+          "qualifying_grid",
+          0.6668983792227989
+        ],
+        [
+          "out_of_scope",
+          0.6614163572269007
+        ],
+        [
+          "pit_stops",
+          0.6588918666700471
+        ],
+        [
+          "podium_prediction",
+          0.642918338089524
+        ]
+      ]
+    }
+  ]
+}

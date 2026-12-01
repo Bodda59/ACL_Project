@@ -1,0 +1,16 @@
+expected / predicted,driver_stats,constructor_stats,head_to_head,race_result,circuit_info,qualifying_grid,pit_stops,season_overview,driver_info,constructor_info,records_rankings,dataset_stats,podium_prediction,out_of_scope,<clarify>
+driver_stats,5,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+constructor_stats,0,5,0,0,0,0,0,0,0,0,0,0,0,0,0
+head_to_head,0,0,5,0,0,0,0,0,0,0,0,0,0,0,0
+race_result,0,0,0,5,0,0,0,0,0,0,0,0,0,0,0
+circuit_info,0,0,0,0,5,0,0,0,0,0,0,0,0,0,0
+qualifying_grid,0,0,0,0,0,5,0,0,0,0,0,0,0,0,0
+pit_stops,0,0,0,0,0,0,5,0,0,0,0,0,0,0,0
+season_overview,0,0,0,0,0,0,0,4,0,0,0,0,0,0,1
+driver_info,0,0,0,0,0,0,0,0,5,0,0,0,0,0,0
+constructor_info,0,1,0,0,0,0,0,0,0,4,0,0,0,0,0
+records_rankings,0,0,0,0,0,0,0,0,0,0,4,0,0,0,1
+dataset_stats,0,0,0,0,0,0,0,0,0,0,0,5,0,0,0
+podium_prediction,0,0,0,0,0,0,0,0,0,0,0,0,5,0,0
+out_of_scope,0,0,0,0,0,0,0,0,0,0,0,0,0,4,1
+<clarify>,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0

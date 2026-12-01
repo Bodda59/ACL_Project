@@ -1,0 +1,89 @@
+{
+  "purpose": "Fresh Part 1 evaluation snapshot. Freeze wording and labels before the first run; do not tune classifiers on these results.",
+  "provenance": "Authored after implementation by the same assistant with access to the code. New wording, not an independently authored blind benchmark. Expected labels should be reviewed by Youssef/team before submission.",
+  "cases": [
+    {"id":"P1-001","expected_intent":"driver_stats","question_type":"season_points","question":"In 2018, what points total did Daniel Ricciardo accumulate?","expected_template":"T_driver_stats"},
+    {"id":"P1-002","expected_intent":"driver_stats","question_type":"retirement_reasons","question":"Give me the retirement reasons recorded for Carlos Sainz during 2022.","expected_template":"T_driver_status_breakdown"},
+    {"id":"P1-003","expected_intent":"driver_stats","question_type":"race_results_list","question":"Walk me through George Russell's race results for 2023.","expected_template":"T_driver_results_list"},
+    {"id":"P1-004","expected_intent":"driver_stats","question_type":"points_per_season","question":"Break Fernando Alonso's points down by season.","expected_template":"T_driver_points_by_season"},
+    {"id":"P1-005","expected_intent":"driver_stats","question_type":"circuit_average_finish","question":"At Suzuka, what average finishing position does Sebastian Vettel have?","expected_template":"T_driver_stats"},
+
+    {"id":"P1-006","expected_intent":"constructor_stats","question_type":"season_points","question":"For 2018, give the points total earned by Renault.","expected_template":"T_constructor_stats"},
+    {"id":"P1-007","expected_intent":"constructor_stats","question_type":"reliability","question":"What classified-finish rate did Sauber achieve between 2010 and 2013?","expected_template":"T_constructor_stats"},
+    {"id":"P1-008","expected_intent":"constructor_stats","question_type":"retirement_reasons","question":"Show the reasons behind Williams retirements during 2019.","expected_template":"T_constructor_status_breakdown"},
+    {"id":"P1-009","expected_intent":"constructor_stats","question_type":"driver_points_distribution","question":"How did Ferrari's two drivers contribute to its points total in 2022?","expected_template":"T_constructor_points_split"},
+    {"id":"P1-010","expected_intent":"constructor_stats","question_type":"points_per_season","question":"Give McLaren's points totals year by year from 2018 to 2020.","expected_template":"T_constructor_points_by_season"},
+
+    {"id":"P1-011","expected_intent":"head_to_head","question_type":"teammate_finishes","question":"Between Sebastian Vettel and Mark Webber at Red Bull, who finished ahead more frequently?","expected_template":"T_h2h_teammates"},
+    {"id":"P1-012","expected_intent":"head_to_head","question_type":"career_totals","question":"Put Kimi Raikkonen versus Fernando Alonso side by side for career wins and podiums.","expected_template":"T_h2h_drivers_totals"},
+    {"id":"P1-013","expected_intent":"head_to_head","question_type":"starting_grid_comparison","question":"In 2022, which of Charles Leclerc and Carlos Sainz started ahead of the other more often?","expected_template":"T_h2h_drivers_grid"},
+    {"id":"P1-014","expected_intent":"head_to_head","question_type":"constructor_comparison","question":"Compare the points and victories of McLaren versus Ferrari during 2021.","expected_template":"T_h2h_constructors"},
+    {"id":"P1-015","expected_intent":"head_to_head","question_type":"unsupported_qualifying_comparison","question":"Which of Daniel Ricciardo and Max Verstappen had the better qualifying positions in 2017?","expected_template":null,"expected_status":"unsupported","note":"The family is head-to-head, but no qualifying-comparison query is implemented; never substitute starting grid."},
+
+    {"id":"P1-016","expected_intent":"race_result","question_type":"winner","question":"Tell me who won the Brazilian Grand Prix in 2019.","expected_template":"T_race_classification"},
+    {"id":"P1-017","expected_intent":"race_result","question_type":"driver_finish","question":"At the 2020 Sakhir Grand Prix, where did George Russell finish?","expected_template":"T_race_driver_result"},
+    {"id":"P1-018","expected_intent":"race_result","question_type":"retirements","question":"Give the drivers who retired at the 2021 Azerbaijan Grand Prix and their recorded reasons.","expected_template":"T_race_retirements"},
+    {"id":"P1-019","expected_intent":"race_result","question_type":"race_date_round","question":"Give the date and round number of the 2018 Belgian Grand Prix.","expected_template":"T_race_details"},
+    {"id":"P1-020","expected_intent":"race_result","question_type":"fastest_lap","question":"Name the driver with the fastest lap in the 2022 British Grand Prix.","expected_template":"T_race_fastest_lap"},
+
+    {"id":"P1-021","expected_intent":"circuit_info","question_type":"country","question":"Tell me the country where Interlagos is located.","expected_template":"T_circuit_profile"},
+    {"id":"P1-022","expected_intent":"circuit_info","question_type":"altitude","question":"Give the recorded altitude for the Spa circuit.","expected_template":"T_circuit_profile"},
+    {"id":"P1-023","expected_intent":"circuit_info","question_type":"country_search","question":"List the circuits located in Spain.","expected_template":"T_circuit_search"},
+    {"id":"P1-024","expected_intent":"circuit_info","question_type":"race_count","question":"How many races did Silverstone host between 2000 and 2010?","expected_template":"T_circuit_profile"},
+    {"id":"P1-025","expected_intent":"circuit_info","question_type":"historical_winners","question":"Give me the winners at Suzuka for each year since 2018.","expected_template":"T_circuit_winners"},
+
+    {"id":"P1-026","expected_intent":"qualifying_grid","question_type":"race_qualifying_order","question":"Show the qualifying order for the 2022 Dutch Grand Prix.","expected_template":"T_race_qualifying"},
+    {"id":"P1-027","expected_intent":"qualifying_grid","question_type":"driver_qualifying_times","question":"Give Carlos Sainz's Q1, Q2 and Q3 times from the 2023 Singapore Grand Prix.","expected_template":"T_driver_qualifying_race"},
+    {"id":"P1-028","expected_intent":"qualifying_grid","question_type":"season_poles","question":"During 2016, how many pole positions did Nico Rosberg take?","expected_template":"T_driver_poles"},
+    {"id":"P1-029","expected_intent":"qualifying_grid","question_type":"q3_appearances","question":"How often did Esteban Ocon reach Q3 during 2022?","expected_template":"T_driver_q3"},
+    {"id":"P1-030","expected_intent":"qualifying_grid","question_type":"grid_finish_gains","question":"At the 2023 Las Vegas Grand Prix, who gained the most positions from the grid to the finish?","expected_template":"T_race_grid_gains"},
+
+    {"id":"P1-031","expected_intent":"pit_stops","question_type":"fastest_stop","question":"Which pit stop was quickest during the 2022 Bahrain Grand Prix?","expected_template":"T_race_pitstop_extremes"},
+    {"id":"P1-032","expected_intent":"pit_stops","question_type":"average_stop_count","question":"For the 2023 Spanish Grand Prix, give the mean number of pit stops per driver.","expected_template":"T_race_pitstop_average"},
+    {"id":"P1-033","expected_intent":"pit_stops","question_type":"driver_stop_laps","question":"On which laps did Sergio Perez pit during the 2021 French Grand Prix?","expected_template":"T_driver_pitstops_race"},
+    {"id":"P1-034","expected_intent":"pit_stops","question_type":"driver_season_stops","question":"Across 2022, how many pit stops did Valtteri Bottas make?","expected_template":"T_driver_pitstops_season"},
+    {"id":"P1-035","expected_intent":"pit_stops","question_type":"team_stop_durations","question":"Show the durations of Ferrari's pit stops at the 2023 Austrian Grand Prix.","expected_template":"T_team_pitstops_race"},
+
+    {"id":"P1-036","expected_intent":"season_overview","question_type":"calendar","question":"Give me the race schedule for the 2017 season.","expected_template":"T_season_calendar"},
+    {"id":"P1-037","expected_intent":"season_overview","question_type":"round_lookup","question":"Which race was round 8 in 2018?","expected_template":"T_season_calendar"},
+    {"id":"P1-038","expected_intent":"season_overview","question_type":"season_points_leader","question":"Name the driver who led the Grand Prix points totals for 2009.","expected_template":"T_season_driver_points"},
+    {"id":"P1-039","expected_intent":"season_overview","question_type":"participants","question":"List the constructors that participated in the 2015 season.","expected_template":"T_season_participants"},
+    {"id":"P1-040","expected_intent":"season_overview","question_type":"team_changes","question":"Show the drivers whose primary team changed between 2018 and 2019.","expected_template":"T_team_changes"},
+
+    {"id":"P1-041","expected_intent":"driver_info","question_type":"nationality","question":"Tell me which nationality Daniel Ricciardo has.","expected_template":"T_driver_profile"},
+    {"id":"P1-042","expected_intent":"driver_info","question_type":"birth_date","question":"Give the date of birth of Lando Norris.","expected_template":"T_driver_profile"},
+    {"id":"P1-043","expected_intent":"driver_info","question_type":"driver_code","question":"Which three-letter code identifies Charles Leclerc?","expected_template":"T_driver_profile"},
+    {"id":"P1-044","expected_intent":"driver_info","question_type":"team_history","question":"List the teams Sergio Perez has driven for.","expected_template":"T_driver_teams"},
+    {"id":"P1-045","expected_intent":"driver_info","question_type":"career_span","question":"Give Kimi Raikkonen's debut race and last race.","expected_template":"T_driver_career_span"},
+
+    {"id":"P1-046","expected_intent":"constructor_info","question_type":"nationality","question":"Tell me the nationality recorded for Sauber.","expected_template":"T_constructor_profile"},
+    {"id":"P1-047","expected_intent":"constructor_info","question_type":"nationality_search","question":"List constructors with British nationality.","expected_template":"T_constructor_search"},
+    {"id":"P1-048","expected_intent":"constructor_info","question_type":"season_driver_roster","question":"Name the drivers who raced for Renault during 2019.","expected_template":"T_constructor_drivers"},
+    {"id":"P1-049","expected_intent":"constructor_info","question_type":"shared_driver_roster","question":"List drivers who raced for both Williams and McLaren.","expected_template":"T_drivers_for_both"},
+    {"id":"P1-050","expected_intent":"constructor_info","question_type":"first_entry","question":"In which season did Red Bull first enter a race?","expected_template":"T_constructor_profile"},
+
+    {"id":"P1-051","expected_intent":"records_rankings","question_type":"driver_wins_ranking","question":"Rank the top five drivers by their total F1 wins.","expected_template":"T_rank_drivers"},
+    {"id":"P1-052","expected_intent":"records_rankings","question_type":"constructor_podium_ranking","question":"Which constructors have the most podium finishes in history?","expected_template":"T_rank_constructors"},
+    {"id":"P1-053","expected_intent":"records_rankings","question_type":"driver_starts_ranking","question":"Give the all-time driver leaderboard for race starts.","expected_template":"T_rank_drivers"},
+    {"id":"P1-054","expected_intent":"records_rankings","question_type":"driver_fastest_laps_ranking","question":"Which drivers hold the most fastest laps in F1 history?","expected_template":"T_rank_drivers"},
+    {"id":"P1-055","expected_intent":"records_rankings","question_type":"driver_poles_ranking","question":"List the drivers with the most pole positions ever.","expected_template":"T_rank_drivers"},
+
+    {"id":"P1-056","expected_intent":"dataset_stats","question_type":"driver_record_count","question":"Give the total number of driver records stored in the database.","expected_template":"T_counts"},
+    {"id":"P1-057","expected_intent":"dataset_stats","question_type":"qualifying_record_count","question":"How many qualifying records does this dataset contain?","expected_template":"T_counts"},
+    {"id":"P1-058","expected_intent":"dataset_stats","question_type":"table_coverage","question":"What is the earliest year with qualifying data in this database?","expected_template":"T_coverage_by_table"},
+    {"id":"P1-059","expected_intent":"dataset_stats","question_type":"status_search","question":"Show status descriptions containing the word accident.","expected_template":"T_status_list"},
+    {"id":"P1-060","expected_intent":"dataset_stats","question_type":"season_coverage","question":"List the years represented in the knowledge graph.","expected_template":"T_seasons_covered"},
+
+    {"id":"P1-061","expected_intent":"podium_prediction","question_type":"driver_race_grid","question":"Predict a podium for Carlos Sainz at the 2024 Australian Grand Prix starting from P2.","expected_template":null,"expected_status":"prediction"},
+    {"id":"P1-062","expected_intent":"podium_prediction","question_type":"probability_request","question":"What probability would you give Lando Norris of a podium at the 2024 British Grand Prix?","expected_template":null,"expected_status":"prediction"},
+    {"id":"P1-063","expected_intent":"podium_prediction","question_type":"likely_top_three","question":"Is Charles Leclerc likely to finish in the top three at Monaco in 2024?","expected_template":null,"expected_status":"prediction"},
+    {"id":"P1-064","expected_intent":"podium_prediction","question_type":"forecast_with_partial_inputs","question":"Forecast a podium finish for George Russell starting from P4.","expected_template":null,"expected_status":"prediction","note":"Missing race is left for the teammate's prediction view; no prediction model is run here."},
+    {"id":"P1-065","expected_intent":"podium_prediction","question_type":"will_podium","question":"Will Fernando Alonso get a podium at the 2023 Canadian Grand Prix?","expected_template":null,"expected_status":"prediction"},
+
+    {"id":"P1-066","expected_intent":"out_of_scope","question_type":"engine_supplier","question":"Who supplies the engine used by McLaren?","expected_template":null,"expected_status":"out_of_scope"},
+    {"id":"P1-067","expected_intent":"out_of_scope","question_type":"lap_specific_time","question":"Give Charles Leclerc's lap time on lap 17 of the 2022 Austrian Grand Prix.","expected_template":null,"expected_status":"out_of_scope"},
+    {"id":"P1-068","expected_intent":"out_of_scope","question_type":"weather","question":"Was there rain during the 2023 Dutch Grand Prix?","expected_template":null,"expected_status":"out_of_scope"},
+    {"id":"P1-069","expected_intent":"out_of_scope","question_type":"salary","question":"What salary does Max Verstappen receive?","expected_template":null,"expected_status":"out_of_scope"},
+    {"id":"P1-070","expected_intent":"out_of_scope","question_type":"unrelated_domain","question":"Explain how to bake sourdough bread.","expected_template":null,"expected_status":"out_of_scope"}
+  ]
+}

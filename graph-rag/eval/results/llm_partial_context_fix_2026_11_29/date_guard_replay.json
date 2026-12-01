@@ -1,0 +1,20 @@
+{
+  "method": "Offline replay of saved raw provider outputs through current Pipeline._answer; no additional API calls. Acceptance is not a semantic-faithfulness judgment.",
+  "runs": [
+    {
+      "run": "llm_baseline_2026_11_29",
+      "responses_replayed": 324,
+      "rejected": []
+    },
+    {
+      "run": "llm_partial_context_fix_2026_11_29",
+      "responses_replayed": 18,
+      "rejected": [
+        {
+          "job_id": "QA-022/1|few_shot|groq:openai/gpt-oss-20b",
+          "fallback_text": "From the knowledge graph:\n- Season: 2017; Round: 1; Race: Australian Grand Prix; Date: 2017-03-26; Circuit: Albert Park Grand Prix Circuit; Races In Season: 20\n- Season: 2017; Round: 2; Race: Chinese Grand Prix; Date: 2017-04-09; Circuit: Shanghai International Circuit; Races In Season: 20\n- Season: 2017; Round: 3; Race: Bahrain Grand Prix; Date: 2017-04-16; Circuit: Bahrain International Circuit; Races In Season: 20\n- Season: 2017; Round: 4; Race: Russian Grand Prix; Date: 2017-04-30; Circuit: Sochi Autodrom; Races In Season: 20\n- Season: 2017; Round: 5; Race: Spanish Grand Prix; Date: 2017-05-14; Circuit: Circuit de Barcelona-Catalunya; Races In Season: 20\n- Season: 2017; Round: 6; Race: Monaco Grand Prix; Date: 2017-05-28; Circuit: Circuit de Monaco; Races In Season: 20\n- Season: 2017; Round: 7; Race: Canadian Grand Prix; Date: 2017-06-11; Circuit: Circuit Gilles Villeneuve; Races In Season: 20\n- Season: 2017; Round: 8; Race: Azerbaijan Grand Prix; Date: 2017-06-25; Circuit: Baku City Circuit; Races In Season: 20\n- Season: 2017; Round: 9; Race: Austrian Grand Prix; Date: 2017-07-09; Circuit: Red Bull Ring; Races In Season: 20\n- Season: 2017; Round: 10; Race: British Grand Prix; Date: 2017-07-16; Circuit: Silverstone Circuit; Races In Season: 20\n- Season: 2017; Round: 11; Race: Hungarian Grand Prix; Date: 2017-07-30; Circuit: Hungaroring; Races In Season: 20\n- Season: 2017; Round: 12; Race: Belgian Grand Prix; Date: 2017-08-27; Circuit: Circuit de Spa-Francorchamps; Races In Season: 20\n- Season: 2017; Round: 13; Race: Italian Grand Prix; Date: 2017-09-03; Circuit: Autodromo Nazionale di Monza; Races In Season: 20\n- Season: 2017; Round: 14; Race: Singapore Grand Prix; Date: 2017-09-17; Circuit: Marina Bay Street Circuit; Races In Season: 20\n- Season: 2017; Round: 15; Race: Malaysian Grand Prix; Date: 2017-10-01; Circuit: Sepang International Circuit; Races In Season: 20\n- Season: 2017; Round: 16; Race: Japanese Grand Prix; Date: 2017-10-08; Circuit: Suzuka Circuit; Races In Season: 20\n- Season: 2017; Round: 17; Race: United States Grand Prix; Date: 2017-10-22; Circuit: Circuit of the Americas; Races In Season: 20\n- Season: 2017; Round: 18; Race: Mexican Grand Prix; Date: 2017-10-29; Circuit: Autódromo Hermanos Rodríguez; Races In Season: 20\n- Season: 2017; Round: 19; Race: Brazilian Grand Prix; Date: 2017-11-12; Circuit: Autódromo José Carlos Pace; Races In Season: 20\n- Season: 2017; Round: 20; Race: Abu Dhabi Grand Prix; Date: 2017-11-26; Circuit: Yas Marina Circuit; Races In Season: 20\nScope: Grands Prix recorded for the season."
+        }
+      ]
+    }
+  ]
+}

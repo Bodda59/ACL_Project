@@ -1,0 +1,71 @@
+id,question,expected_intent,expected_template,rules_intent,embedding_intent,rules_stage,embedding_stage
+P1-001,"In 2018, what points total did Daniel Ricciardo accumulate?",driver_stats,T_driver_stats,driver_stats,driver_stats,pass,pass
+P1-002,Give me the retirement reasons recorded for Carlos Sainz during 2022.,driver_stats,T_driver_status_breakdown,driver_stats,driver_stats,pass,pass
+P1-003,Walk me through George Russell's race results for 2023.,driver_stats,T_driver_results_list,driver_stats,driver_stats,pass,pass
+P1-004,Break Fernando Alonso's points down by season.,driver_stats,T_driver_points_by_season,driver_stats,,pass,intent
+P1-005,"At Suzuka, what average finishing position does Sebastian Vettel have?",driver_stats,T_driver_stats,driver_stats,driver_stats,pass,pass
+P1-006,"For 2018, give the points total earned by Renault.",constructor_stats,T_constructor_stats,constructor_stats,,pass,intent
+P1-007,What classified-finish rate did Sauber achieve between 2010 and 2013?,constructor_stats,T_constructor_stats,constructor_stats,,pass,intent
+P1-008,Show the reasons behind Williams retirements during 2019.,constructor_stats,T_constructor_status_breakdown,constructor_stats,constructor_stats,pass,pass
+P1-009,How did Ferrari's two drivers contribute to its points total in 2022?,constructor_stats,T_constructor_points_split,constructor_stats,constructor_stats,routing,routing
+P1-010,Give McLaren's points totals year by year from 2018 to 2020.,constructor_stats,T_constructor_points_by_season,constructor_stats,head_to_head,pass,intent
+P1-011,"Between Sebastian Vettel and Mark Webber at Red Bull, who finished ahead more frequently?",head_to_head,T_h2h_teammates,head_to_head,head_to_head,pass,pass
+P1-012,Put Kimi Raikkonen versus Fernando Alonso side by side for career wins and podiums.,head_to_head,T_h2h_drivers_totals,head_to_head,head_to_head,pass,pass
+P1-013,"In 2022, which of Charles Leclerc and Carlos Sainz started ahead of the other more often?",head_to_head,T_h2h_drivers_grid,head_to_head,,pass,intent
+P1-014,Compare the points and victories of McLaren versus Ferrari during 2021.,head_to_head,T_h2h_constructors,head_to_head,head_to_head,pass,pass
+P1-015,Which of Daniel Ricciardo and Max Verstappen had the better qualifying positions in 2017?,head_to_head,,head_to_head,head_to_head,pass,pass
+P1-016,Tell me who won the Brazilian Grand Prix in 2019.,race_result,T_race_classification,race_result,race_result,pass,pass
+P1-017,"At the 2020 Sakhir Grand Prix, where did George Russell finish?",race_result,T_race_driver_result,race_result,race_result,pass,pass
+P1-018,Give the drivers who retired at the 2021 Azerbaijan Grand Prix and their recorded reasons.,race_result,T_race_retirements,race_result,race_result,entity/clarification,entity/clarification
+P1-019,Give the date and round number of the 2018 Belgian Grand Prix.,race_result,T_race_details,race_result,race_result,routing,routing
+P1-020,Name the driver with the fastest lap in the 2022 British Grand Prix.,race_result,T_race_fastest_lap,race_result,race_result,pass,pass
+P1-021,Tell me the country where Interlagos is located.,circuit_info,T_circuit_profile,circuit_info,circuit_info,pass,pass
+P1-022,Give the recorded altitude for the Spa circuit.,circuit_info,T_circuit_profile,circuit_info,circuit_info,pass,pass
+P1-023,List the circuits located in Spain.,circuit_info,T_circuit_search,circuit_info,circuit_info,pass,pass
+P1-024,How many races did Silverstone host between 2000 and 2010?,circuit_info,T_circuit_profile,circuit_info,circuit_info,pass,pass
+P1-025,Give me the winners at Suzuka for each year since 2018.,circuit_info,T_circuit_winners,circuit_info,circuit_info,pass,pass
+P1-026,Show the qualifying order for the 2022 Dutch Grand Prix.,qualifying_grid,T_race_qualifying,qualifying_grid,qualifying_grid,pass,pass
+P1-027,"Give Carlos Sainz's Q1, Q2 and Q3 times from the 2023 Singapore Grand Prix.",qualifying_grid,T_driver_qualifying_race,qualifying_grid,qualifying_grid,routing,routing
+P1-028,"During 2016, how many pole positions did Nico Rosberg take?",qualifying_grid,T_driver_poles,qualifying_grid,,pass,intent
+P1-029,How often did Esteban Ocon reach Q3 during 2022?,qualifying_grid,T_driver_q3,qualifying_grid,qualifying_grid,pass,pass
+P1-030,"At the 2023 Las Vegas Grand Prix, who gained the most positions from the grid to the finish?",qualifying_grid,T_race_grid_gains,qualifying_grid,qualifying_grid,pass,pass
+P1-031,Which pit stop was quickest during the 2022 Bahrain Grand Prix?,pit_stops,T_race_pitstop_extremes,pit_stops,pit_stops,pass,pass
+P1-032,"For the 2023 Spanish Grand Prix, give the mean number of pit stops per driver.",pit_stops,T_race_pitstop_average,pit_stops,pit_stops,pass,pass
+P1-033,On which laps did Sergio Perez pit during the 2021 French Grand Prix?,pit_stops,T_driver_pitstops_race,pit_stops,pit_stops,pass,pass
+P1-034,"Across 2022, how many pit stops did Valtteri Bottas make?",pit_stops,T_driver_pitstops_season,pit_stops,pit_stops,pass,pass
+P1-035,Show the durations of Ferrari's pit stops at the 2023 Austrian Grand Prix.,pit_stops,T_team_pitstops_race,pit_stops,pit_stops,pass,pass
+P1-036,Give me the race schedule for the 2017 season.,season_overview,T_season_calendar,season_overview,season_overview,pass,pass
+P1-037,Which race was round 8 in 2018?,season_overview,T_season_calendar,season_overview,,pass,intent
+P1-038,Name the driver who led the Grand Prix points totals for 2009.,season_overview,T_season_driver_points,season_overview,driver_stats,pass,intent
+P1-039,List the constructors that participated in the 2015 season.,season_overview,T_season_participants,season_overview,season_overview,pass,pass
+P1-040,Show the drivers whose primary team changed between 2018 and 2019.,season_overview,T_team_changes,,season_overview,intent,routing
+P1-041,Tell me which nationality Daniel Ricciardo has.,driver_info,T_driver_profile,driver_info,driver_info,pass,pass
+P1-042,Give the date of birth of Lando Norris.,driver_info,T_driver_profile,driver_info,driver_info,pass,pass
+P1-043,Which three-letter code identifies Charles Leclerc?,driver_info,T_driver_profile,driver_info,driver_info,pass,pass
+P1-044,List the teams Sergio Perez has driven for.,driver_info,T_driver_teams,driver_info,driver_info,pass,pass
+P1-045,Give Kimi Raikkonen's debut race and last race.,driver_info,T_driver_career_span,driver_info,podium_prediction,pass,intent
+P1-046,Tell me the nationality recorded for Sauber.,constructor_info,T_constructor_profile,constructor_info,constructor_info,pass,pass
+P1-047,List constructors with British nationality.,constructor_info,T_constructor_search,constructor_info,constructor_info,pass,pass
+P1-048,Name the drivers who raced for Renault during 2019.,constructor_info,T_constructor_drivers,constructor_info,,pass,intent
+P1-049,List drivers who raced for both Williams and McLaren.,constructor_info,T_drivers_for_both,constructor_info,constructor_info,pass,pass
+P1-050,In which season did Red Bull first enter a race?,constructor_info,T_constructor_profile,constructor_stats,constructor_info,intent,pass
+P1-051,Rank the top five drivers by their total F1 wins.,records_rankings,T_rank_drivers,,records_rankings,intent,entity/clarification
+P1-052,Which constructors have the most podium finishes in history?,records_rankings,T_rank_constructors,records_rankings,records_rankings,pass,pass
+P1-053,Give the all-time driver leaderboard for race starts.,records_rankings,T_rank_drivers,records_rankings,,pass,intent
+P1-054,Which drivers hold the most fastest laps in F1 history?,records_rankings,T_rank_drivers,records_rankings,records_rankings,pass,pass
+P1-055,List the drivers with the most pole positions ever.,records_rankings,T_rank_drivers,records_rankings,records_rankings,pass,pass
+P1-056,Give the total number of driver records stored in the database.,dataset_stats,T_counts,dataset_stats,,pass,intent
+P1-057,How many qualifying records does this dataset contain?,dataset_stats,T_counts,dataset_stats,dataset_stats,pass,pass
+P1-058,What is the earliest year with qualifying data in this database?,dataset_stats,T_coverage_by_table,dataset_stats,dataset_stats,routing,routing
+P1-059,Show status descriptions containing the word accident.,dataset_stats,T_status_list,dataset_stats,dataset_stats,retrieval,retrieval
+P1-060,List the years represented in the knowledge graph.,dataset_stats,T_seasons_covered,dataset_stats,,pass,intent
+P1-061,Predict a podium for Carlos Sainz at the 2024 Australian Grand Prix starting from P2.,podium_prediction,,podium_prediction,podium_prediction,pass,pass
+P1-062,What probability would you give Lando Norris of a podium at the 2024 British Grand Prix?,podium_prediction,,podium_prediction,podium_prediction,pass,pass
+P1-063,Is Charles Leclerc likely to finish in the top three at Monaco in 2024?,podium_prediction,,podium_prediction,podium_prediction,pass,pass
+P1-064,Forecast a podium finish for George Russell starting from P4.,podium_prediction,,podium_prediction,podium_prediction,pass,pass
+P1-065,Will Fernando Alonso get a podium at the 2023 Canadian Grand Prix?,podium_prediction,,podium_prediction,podium_prediction,pass,pass
+P1-066,Who supplies the engine used by McLaren?,out_of_scope,,,,intent,intent
+P1-067,Give Charles Leclerc's lap time on lap 17 of the 2022 Austrian Grand Prix.,out_of_scope,,out_of_scope,out_of_scope,pass,pass
+P1-068,Was there rain during the 2023 Dutch Grand Prix?,out_of_scope,,out_of_scope,out_of_scope,pass,pass
+P1-069,What salary does Max Verstappen receive?,out_of_scope,,out_of_scope,out_of_scope,pass,pass
+P1-070,Explain how to bake sourdough bread.,out_of_scope,,out_of_scope,out_of_scope,pass,pass
