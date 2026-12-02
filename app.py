@@ -5,20 +5,18 @@ Two views:
   * Chat        - grounded Q&A, two-model comparison, retrieval trace, entity cache
   * Prediction  - pre-race features -> podium probability, SHAP/LIME plot, LLM explanation
 
-The backend is NOT connected yet. Everything the UI needs from the backend goes
-through two functions in the "INTEGRATION POINTS" section:
-
-    pipeline_handle(message, cache, model_ids) -> dict   (chat turn)
-    pipeline_predict(values, driver, grand_prix, model_id) -> dict   (podium model)
-
-Until you implement them, turn on "Use demo data" in the sidebar to preview the UI.
-Their return formats are documented in the docstrings.
 """
 from __future__ import annotations
 
 import html
 import re
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
+
+from acl_ms3 import podium
+from acl_ms3.llm.providers import available_models
+from acl_ms3.understanding.session import Session
+from acl_ms3.retrieval.neo4j_client import GraphClient
+from neo4j.exceptions import DriverError, Neo4jError
 
 import altair as alt
 import pandas as pd
@@ -123,7 +121,7 @@ button[data-baseweb="tab"][aria-selected="true"] {{ color:{TEXT}; }}
 # Configuration (edit these)
 # ---------------------------------------------------------------------------
 # Models the user can pick from. Put the ids of the models you compared.
-MODEL_OPTIONS = ["llama-3.3-70b-versatile", "qwen/qwen3-32b", "gemma2-9b-it"]
+MODEL_OPTIONS = available_models() or ["groq:openai/gpt-oss-120b", "gemini:gemini-3.5-flash-lite"]
 
 INTENT_LABELS = {
     "driver_performance": "Driver performance",
@@ -154,12 +152,12 @@ EXAMPLE_QUESTIONS = [
 class Feature:
     key: str
     label: str
-    low: int
-    high: int
+    low: float
+    high: float
     help: str
     default: int          # shown (in gray) when a chat message did not supply it
     unit: str = ""
-    kind: str = "int"     # "int" -> number box, "flag" -> Yes/No
+    kind: str = "int"     # int/float number box or binary flag
 
 
 # Valid ranges: adjust/justify them from your Milestone 1 data.
@@ -173,14 +171,14 @@ FEATURES: dict[str, list[Feature]] = {
         Feature("constructor_standing_before", "Constructor standing before race", 1, 100, "Team championship rank before this race.", 5, "rank"),
         Feature("driver_unranked", "Driver unranked", 0, 1, "Yes when the driver had no recorded standing yet.", 0, kind="flag"),
         Feature("constructor_unranked", "Constructor unranked", 0, 1, "Yes when the constructor had no recorded standing yet.", 0, kind="flag"),
-        Feature("driver_gp_points_before", "Driver points before race", 0, 500, "Cumulative championship points before the race.", 0, "points"),
+        Feature("driver_gp_points_before", "Driver points before race", 0, 500, "Points earned in earlier Grands Prix this season, excluding sprints.", 0, "points", "float"),
     ],
     "Recent form": [
-        Feature("driver_podium_last5", "Driver podiums, last 5 races", 0, 5, "Podiums in the driver's previous five recorded races.", 0, "podiums"),
-        Feature("constructor_podium_last5", "Constructor podiums, last 5 races", 0, 15, "Team podiums in its previous five recorded races.", 0, "podiums"),
+        Feature("driver_podium_last5", "Driver podium rate, last 5 races", 0, 1, "Share of earlier appearances ending on the podium. Enter 0.4 for two in five.", 0, "fraction", "float"),
+        Feature("constructor_podium_last5", "Constructor podium rate, last 5 races", 0, 1, "Average of the team’s podium shares across its previous five recorded races.", 0, "fraction", "float"),
     ],
     "Experience and age": [
-        Feature("driver_age", "Driver age", 15, 100, "Age in years on race day.", 27, "years"),
+        Feature("driver_age", "Driver age", 15, 100, "Age in years on race day.", 27, "years", "float"),
         Feature("driver_prior_appearances", "Prior driver appearances", 0, 1000, "Recorded race appearances before this race.", 50, "races"),
         Feature("constructor_prior_recorded_races", "Prior constructor races", 0, 10000, "Recorded constructor races before this race.", 300, "races"),
     ],
@@ -199,48 +197,60 @@ PERSISTENT_PREFIXES = ("feat_", "pred_", "model_", "opt_", "view")
 # ---------------------------------------------------------------------------
 # INTEGRATION POINTS - connect your backend here
 # ---------------------------------------------------------------------------
-def pipeline_handle(message: str, cache: dict, model_ids: list[str]) -> dict:
-    """Run one chat turn through intent -> entities -> Cypher -> LLM.
-
-    Return one of these dicts (all keys optional unless marked):
-
-    Answer (in-domain)
-      {"type": "answer",                                   # required
-       "intent": "driver_performance",
-       "entities": {"driver": "Lando Norris", "season": "2024"},
-       "cache": {...full updated cache...},                # omit to leave the cache unchanged
-       "changed": ["season"], "reused": ["driver"],        # slots replaced / carried over
-       "template": "driver_season_summary",
-       "cypher": "MATCH ...", "params": {"driver": "Norris", "season": 2024},
-       "rows": [{"driver": "...", "wins": 4}],             # [] -> "no data" message
-       "scalar": None,                                     # a single value when not graphical
-       "graph": {"nodes": [{"id": "d1", "label": "Driver", "name": "Lando Norris"}],
-                 "edges": [{"source": "r1", "type": "BY_DRIVER", "target": "d1"}]},  # or None
-       "fallback_text": "Direct reading of the rows",
-       "answers": {"model-id": {"text": "...", "error": False, "latency": 0.8,
-                                 "tokens_in": 310, "tokens_out": 42}}}
-    Clarifying question:  {"type": "clarify", "text": "Which Schumacher?"}
-    Out of scope:         {"type": "refusal", "text": "I don't have the knowledge to answer that."}
-    Prediction request:   {"type": "predict", "text": "...",
-                           "prefill": {"driver": "Lando Norris", "grand_prix": "Miami Grand Prix",
-                                       "features": {"year": 2024, "grid": 3}}}
-    """
-    raise NotImplementedError
+@st.cache_resource
+def live_graph():
+    return GraphClient()
 
 
-def pipeline_predict(values: dict, driver: str, grand_prix: str, model_id: str) -> dict:
-    """Score one feature row with the saved Milestone 1 model and explain it.
+@st.cache_resource
+def live_pipeline():
+    from acl_ms3.pipeline import Pipeline
+    return Pipeline(graph=live_graph())
 
-    Return:
-      {"probability": 0.62, "threshold": 0.45, "predicted_podium": True,
-       "actual_finish": "P2" or None,
-       "contributions": [("Adjusted grid slot", 0.12), ...],   # strongest local SHAP/LIME values
-       "plot": <matplotlib figure or None>,                     # optional, replaces the built-in bar chart
-       "explanation": "plain-language text", "explanation_model": model_id,
-       "explanation_error": False,
-       "graph_facts": ["Hamilton won 3 times at Silverstone before 2020", ...]}
-    """
-    raise NotImplementedError
+
+@st.cache_resource
+def saved_model(directory):
+    return podium.PodiumModel(directory)
+
+
+def pipeline_handle(message, cache, model_ids):
+    pipeline = live_pipeline()
+    session = st.session_state.setdefault("chat_session", Session())
+    turn = pipeline.handle(message, session, models=model_ids)
+    if turn.status == "prediction":
+        slots = turn.entities
+        race = pipeline.gaz.races.get(turn.prediction["race_id"], {})
+        fields = {}
+        if "year" in slots:
+            fields["year"] = slots["year"]["value"]
+        if turn.prediction["grid"] is not None:
+            fields["grid"] = turn.prediction["grid"]
+        return {"type": "predict", "text": "Review the pre-race features and press Predict.",
+                "prefill": {"driver": slots.get("driver_id", {}).get("label", ""),
+                            "grand_prix": race.get("name", slots.get("gp_name", {}).get("label", "")),
+                            "features": fields}}
+    if turn.status not in ("answer", "no_data"):
+        kind = {"out_of_scope": "refusal", "unsupported": "refusal"}.get(turn.status, turn.status)
+        return {"type": kind, "text": turn.reply}
+    keys = {"driver_id": "driver", "constructor_id": "constructor", "circuit_id": "circuit",
+            "year": "season", "gp_name": "race"}
+    return {"type": "answer", "intent": turn.intent, "rows": turn.rows, "graph": turn.graph,
+            "template": turn.template_id, "cypher": turn.cypher, "params": turn.params,
+            "entities": {k: e["label"] for k, e in turn.entities.items()},
+            "cache": {keys[k]: e["label"] for k, e in turn.cache["slots"].items() if k in keys},
+            "changed": [keys[k] for k, e in turn.entities.items() if k in keys and e["source"] != "cache"],
+            "reused": [keys[k] for k, e in turn.entities.items() if k in keys and e["source"] == "cache"],
+            "answers": {a["model"]: dict(a, latency=a["latency_s"], tokens_in=a["input_tokens"],
+                                         tokens_out=a["output_tokens"]) for a in turn.answers}}
+
+
+def pipeline_predict(values, driver, grand_prix, model_id):
+    model = saved_model(podium.artifact_path())
+    try:
+        graph = live_graph()
+    except RuntimeError:
+        graph = None
+    return podium.explain_prediction(model, values, driver, grand_prix, model_id, graph)
 
 
 # ---------------------------------------------------------------------------
@@ -360,8 +370,8 @@ def demo_predict(values: dict, driver: str, grand_prix: str, model_id: str) -> d
         "Adjusted grid slot": (10 - v["grid"]) * 0.012,
         "Driver standing before race": (8 - v["driver_standing_before"]) * 0.008,
         "Constructor standing before race": (6 - v["constructor_standing_before"]) * 0.008,
-        "Driver podiums, last 5 races": (v["driver_podium_last5"] - 1) * 0.03,
-        "Constructor podiums, last 5 races": (v["constructor_podium_last5"] - 3) * 0.01,
+        "Driver podium rate, last 5 races": (v["driver_podium_last5"] - 0.2) * 0.03,
+        "Constructor podium rate, last 5 races": (v["constructor_podium_last5"] - 0.2) * 0.01,
         "Prior driver appearances": min(v["driver_prior_appearances"], 200) / 200 * 0.03 - 0.01,
     }
     prob = max(0.02, min(0.97, 0.25 + sum(contrib.values())))
@@ -439,15 +449,16 @@ def render_sidebar() -> None:
         st.markdown('<div class="side-label">Connections</div>', unsafe_allow_html=True)
         demo = ss.opt_demo
         for name in ("Knowledge graph", "Podium model", "Language models"):
-            cls, label = ("on", "Demo data") if demo else ("", "Not connected")
+            cls, label = ("on", "Demo data") if demo else ("", "Live mode")
             st.markdown(f'<div class="status-row"><div class="dot {cls}"></div>{name}<span class="state">{label}</span></div>',
                         unsafe_allow_html=True)
 
         st.markdown('<div class="side-label">Preview</div>', unsafe_allow_html=True)
-        st.toggle("Use demo data", key="opt_demo", help="Shows the interface with made-up answers. Turn off once the backend is connected.")
+        st.toggle("Use demo data", key="opt_demo", on_change=reset_prediction, help="Shows the interface with made-up answers. Turn off once the backend is connected.")
         if ss.opt_demo:
             st.toggle("Simulate an API failure in Model B", key="opt_fail")
         if st.button("Clear conversation", **STRETCH):
+            ss.pop("chat_session", None)
             ss.messages, ss.cache = [], {}
             ss.last_intent, ss.last_changed, ss.last_reused = "", [], []
             st.rerun()
@@ -489,7 +500,7 @@ def graph_to_dot(graph: dict) -> str:
              f'edge [color="{MUTED}", fontcolor="{MUTED}", fontname="Helvetica", fontsize=9];']
     for n in graph["nodes"]:
         color = NODE_COLORS.get(n["label"], MUTED)
-        name = str(n.get("name", "")).replace('"', "'")
+        name = str(n.get("name", n.get("caption", ""))).replace('"', "'")
         lines.append(f'"{n["id"]}" [label="{n["label"]}\\n{name}", fillcolor="{color}"];')
     for e in graph["edges"]:
         lines.append(f'"{e["source"]}" -> "{e["target"]}" [label="{e["type"]}"];')
@@ -586,6 +597,7 @@ def render_assistant(idx: int, m: dict) -> None:
     elif kind == "predict":
         st.markdown(m["text"])
         if st.button("Open prediction view", key=f"open_pred_{idx}"):
+            st.session_state.prefill = m.get("prefill") or {}
             st.session_state.pending_view = "Podium prediction"
             st.rerun()
     else:
@@ -634,8 +646,8 @@ def render_chat() -> None:
         try:
             with st.spinner("Searching the knowledge graph…"):
                 resp = run_chat(prompt)
-        except NotImplementedError:
-            resp = {"type": "error", "text": "The retrieval pipeline isn't connected yet. Turn on “Use demo data” in the sidebar to preview the interface."}
+        except (FileNotFoundError, RuntimeError, DriverError, Neo4jError):
+            resp = {"type": "error", "text": "Live chat needs the team’s Neo4j connection and gazetteer files."}
         ss.messages.append({"role": "assistant", **resp})
         apply_response(resp)
         st.rerun()
@@ -644,8 +656,10 @@ def render_chat() -> None:
 # ---------------------------------------------------------------------------
 # Prediction view
 # ---------------------------------------------------------------------------
-def mark_edited(key: str) -> None:
-    st.session_state.defaulted.discard(key)
+def mark_edited(key: str = "") -> None:
+    ss = st.session_state
+    ss.defaulted.discard(key)
+    ss.pred_result, ss.pred_errors = None, []
 
 
 def reset_prediction() -> None:
@@ -663,8 +677,13 @@ def apply_prefill() -> None:
         return
     supplied = pf.get("features") or {}
     ss.pred_driver, ss.pred_gp = pf.get("driver", ""), pf.get("grand_prix", "")
+    record = None
+    if not ss.opt_demo and "year" in supplied:
+        record = saved_model(podium.artifact_path()).find_record(ss.pred_driver, ss.pred_gp, supplied["year"])
     for f in ALL_FEATURES:
-        ss[f"feat_{f.key}"] = supplied.get(f.key, f.default)
+        default = record[f.key] if record is not None and pd.notna(record[f.key]) else f.default
+        value = supplied.get(f.key, default)
+        ss[f"feat_{f.key}"] = (float if f.kind == "float" else int)(value)
     ss.defaulted = {f.key for f in ALL_FEATURES if f.key not in supplied}
     ss.pred_source, ss.pred_result, ss.pred_errors = "chat", None, []
 
@@ -672,29 +691,21 @@ def apply_prefill() -> None:
 def render_feature_input(f: Feature) -> None:
     key = f"feat_{f.key}"
     unit = f" ({f.unit})" if f.unit else ""
-    help_text = f"{f.help} Valid range: {f.low} to {f.high}." if f.kind == "int" else f.help
+    help_text = f"{f.help} Valid range: {f.low:g} to {f.high:g}." if f.kind != "flag" else f.help
     if f.kind == "flag":
         kw = {} if key in st.session_state else {"index": None}
         st.selectbox(f.label, [0, 1], format_func=lambda v: "Yes" if v else "No", key=key, help=help_text,
                      placeholder="Choose Yes or No", on_change=mark_edited, args=(f.key,), **kw)
     else:
         kw = {} if key in st.session_state else {"value": None}
-        st.number_input(f"{f.label}{unit}", step=1, format="%d", key=key, help=help_text,
+        st.number_input(f"{f.label}{unit}", step=0.01 if f.kind == "float" else 1, format="%.6f" if f.kind == "float" else "%d", key=key, help=help_text,
                         placeholder=f"{f.low} to {f.high}", on_change=mark_edited, args=(f.key,), **kw)
 
 
 def validate(values: dict, driver: str) -> list[str]:
-    errors = []
-    for f in ALL_FEATURES:
-        v = values.get(f.key)
-        if v is None or (isinstance(v, float) and pd.isna(v)):
-            errors.append(f"**{f.label}** is missing. Enter a value between {f.low} and {f.high}." if f.kind == "int"
-                          else f"**{f.label}** is missing. Choose Yes or No.")
-        elif not float(v).is_integer():
-            errors.append(f"**{f.label}** must be a whole number.")
-        elif not f.low <= v <= f.high:
-            errors.append(f"**{f.label}** is {int(v)}, outside the valid range {f.low} to {f.high}.")
-    return errors
+    return podium.input_errors(values, {f.key: (f.low, f.high) for f in ALL_FEATURES},
+                               labels={f.key: f.label for f in ALL_FEATURES},
+                               flags={f.key for f in ALL_FEATURES if f.kind == "flag"})
 
 
 def render_result_card(res: dict) -> None:
@@ -742,18 +753,28 @@ def render_explanation_row(res: dict) -> None:
             st.markdown("**In plain language**")
             if res.get("explanation_error"):
                 st.markdown('<div class="answer-meta err">API connection error</div>', unsafe_allow_html=True)
-            else:
-                st.markdown(res["explanation"])
+            st.markdown(res["explanation"])
             st.markdown(f'<span class="model-id">{esc(res.get("explanation_model", ""))}</span>', unsafe_allow_html=True)
             st.caption("A high contribution means the model relies on that feature, not that it causes a podium.")
+            if res.get("graph_context_available") is False:
+                st.caption("No earlier graph results were available for this driver and race.")
             if res.get("graph_facts"):
                 with st.expander("Knowledge-graph facts used"):
                     for fact in res["graph_facts"]:
-                        st.markdown(f"- {fact}")
+                        st.write(fact)
 
 
 def render_prediction() -> None:
     ss = st.session_state
+    if not ss.opt_demo:
+        try:
+            bounds = podium.read_metadata(podium.artifact_path())["bounds"]
+        except (FileNotFoundError, ValueError) as error:
+            st.error(f"Could not load the podium model metadata. {error}")
+            return
+        for group, fields in FEATURES.items():
+            FEATURES[group] = [replace(f, low=bounds[f.key][0], high=bounds[f.key][1]) for f in fields]
+        ALL_FEATURES[:] = [f for fields in FEATURES.values() for f in fields]
     apply_prefill()
     page_title("Podium prediction", "Enter what is known before the race. The saved Milestone 1 model estimates whether the driver finishes on the podium.")
 
@@ -770,8 +791,8 @@ def render_prediction() -> None:
         with st.container(border=True):
             st.markdown("**Race**")
             c1, c2 = st.columns(2)
-            c1.text_input("Driver", key="pred_driver", placeholder="Optional label")
-            c2.text_input("Grand Prix", key="pred_gp", placeholder="Optional label")
+            c1.text_input("Driver", key="pred_driver", placeholder="Optional label", on_change=mark_edited)
+            c2.text_input("Grand Prix", key="pred_gp", placeholder="Optional label", on_change=mark_edited)
         for group, fields in FEATURES.items():
             with st.container(border=True):
                 st.markdown(f"**{group}**")
@@ -791,10 +812,10 @@ def render_prediction() -> None:
             if not errors:
                 try:
                     with st.spinner("Scoring and explaining…"):
-                        ss.pred_result = run_predict({k: int(v) for k, v in values.items()},
+                        ss.pred_result = run_predict(values,
                                                      ss.get("pred_driver", ""), ss.get("pred_gp", ""))
-                except NotImplementedError:
-                    ss.pred_errors = ["The saved Milestone 1 model isn't connected yet. Turn on “Use demo data” in the sidebar to preview."]
+                except (ValueError, FileNotFoundError) as error:
+                    ss.pred_errors = [str(error)]
 
     with result_col:
         if ss.pred_errors:

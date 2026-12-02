@@ -286,7 +286,38 @@ The returned dictionary contains the selected model name, podium probability, sa
 
 The notebook demonstrates both a complete record and a copy with missing inputs. Omitted fields, `None`, and `NaN` are treated as missing. Unknown feature names, nonnumeric input, infinite values, and entirely missing records are rejected.
 
-The function expects prepared historical features; it does not fetch race data or construct a driver's history from an ID. Supply the engineered grid representation described above, not an unadjusted recorded zero. No fitted model export or standalone serving API is provided by this repository.
+The function expects prepared historical features; it does not fetch race data or construct a driver's history from an ID. Supply the engineered grid representation described above, not an unadjusted recorded zero. Section 4 of Milestone 3 adds an exporter for these fitted objects.
+
+## Milestone 3 Part 4 · Podium prediction explainer
+
+**Running a shared checkout.** Commit the exported `podium.zip` beside `app.py` at the repository root. The app and replay script automatically load the bundle from that archive. From the repository root, run:
+
+```powershell
+uv sync --locked --all-packages --python 3.12
+uv run streamlit run app.py
+```
+
+Open **Podium prediction** and turn off **Use demo data**. Manual predictions and SHAP run locally. For an LLM-written explanation, configure the selected provider's key in your local `graph-rag/.env`. Live chat also requires the team's populated MS2 Neo4j database and the chat lookups in `graph-rag/data/` (`aliases.json`, `gazetteer.json`, and `issue_statuses.json`).
+
+From a completed MS1 notebook kernel, with the working directory set to the repository root, run this in a new cell after Section 12. It exports the selected fitted model, feature order, imputer, scaler, decision threshold, training background, global SHAP findings and historical reference rows together.
+
+```python
+%run -i graph-rag/scripts/export_podium.py
+```
+
+The default destination is `graph-rag/data/podium/`. An existing export is protected from overwrite. To use a different directory, set `PODIUM_MODEL_DIR` for both export and serving. An explicit `PODIUM_MODEL_DIR` takes precedence over the root ZIP. When neither is present, the loader looks for the extracted folder at the default destination. Use the notebook's library versions to load its serialized objects.
+
+From the repository root, run `uv run streamlit run app.py`, turn off **Use demo data**, then open **Podium prediction**. Live chat also needs the team's existing Neo4j settings and Part 1 lookup files in `graph-rag/data/`. For a chat example, ask “Predict Norris at the 2024 Miami Grand Prix from P3.” Review the gray defaults before pressing **Predict**. For a known entry, defaults use the original notebook's engineered row where available. Manual entry accepts all 14 E3 fields. Use the driver's full name, Grand Prix name and season to associate historical context. An edited row is a hypothetical prediction for the labelled event.
+
+The live form uses the observed minimum and maximum of each engineered input from the exported MS1 population. Driver form is the fraction of podiums in up to five earlier appearances. Constructor form averages the within-team podium fraction across up to five earlier races. Both use zero for a first appearance. Age uses elapsed days divided by 365.2425. Points include only earlier Grands Prix that season. See **Feature engineering and leakage control** above for the grid and standings rules.
+
+Local SHAP uses the same probability wrapper and 100-row training background as MS1, including its interventional tree path and reconstruction check for a forest. The LLM receives local upward/downward contributions, global mean absolute SHAP and strictly earlier circuit/recent results from the team's existing Cypher templates. The actual classification is displayed separately. If the language model is unavailable, the UI shows the numeric explanation directly.
+
+To replay five held-out driver/race cases (two predicted podiums and three predicted non-podiums), run the following from the shared checkout. The script checks each probability against the original notebook's test prediction and emits one JSON record per case. Omit `--offline` to include live graph retrieval and the configured language model.
+
+```powershell
+uv run python graph-rag/scripts/evaluate_podium.py --offline
+```
 
 ## Explainability
 
