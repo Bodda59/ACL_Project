@@ -297,7 +297,7 @@ uv sync --locked --all-packages --python 3.12
 uv run streamlit run app.py
 ```
 
-Open **Podium prediction** and turn off **Use demo data**. Manual predictions and SHAP run locally. For an LLM-written explanation, configure the selected provider's key in your local `graph-rag/.env`. Live chat also requires the team's populated MS2 Neo4j database and the chat lookups in `graph-rag/data/` (`aliases.json`, `gazetteer.json`, and `issue_statuses.json`).
+Open **Podium prediction**. Manual predictions and SHAP run locally. For an LLM-written explanation, configure the selected provider's key in your local `graph-rag/.env`. Live chat also requires the team's populated MS2 Neo4j database and the chat lookups in `graph-rag/data/` (`aliases.json`, `gazetteer.json`, and `issue_statuses.json`).
 
 From a completed MS1 notebook kernel, with the working directory set to the repository root, run this in a new cell after Section 12. It exports the selected fitted model, feature order, imputer, scaler, decision threshold, training background, global SHAP findings and historical reference rows together.
 
@@ -307,7 +307,7 @@ From a completed MS1 notebook kernel, with the working directory set to the repo
 
 The default destination is `graph-rag/data/podium/`. An existing export is protected from overwrite. To use a different directory, set `PODIUM_MODEL_DIR` for both export and serving. An explicit `PODIUM_MODEL_DIR` takes precedence over the root ZIP. When neither is present, the loader looks for the extracted folder at the default destination. Use the notebook's library versions to load its serialized objects.
 
-From the repository root, run `uv run streamlit run app.py`, turn off **Use demo data**, then open **Podium prediction**. Live chat also needs the team's existing Neo4j settings and Part 1 lookup files in `graph-rag/data/`. For a chat example, ask “Predict Norris at the 2024 Miami Grand Prix from P3.” Review the gray defaults before pressing **Predict**. For a known entry, defaults use the original notebook's engineered row where available. Manual entry accepts all 14 E3 fields. Use the driver's full name, Grand Prix name and season to associate historical context. An edited row is a hypothetical prediction for the labelled event.
+From the repository root, run `uv run streamlit run app.py`, then open **Podium prediction**. Live chat also needs the team's existing Neo4j settings and Part 1 lookup files in `graph-rag/data/`. For a chat example, ask “Predict Norris at the 2024 Miami Grand Prix from P3.” Review the gray defaults before pressing **Predict**. For a known entry, defaults use the original notebook's engineered row where available. Other missing features use the saved training-data medians. Manual entry accepts all 14 E3 fields. Use the driver's full name, Grand Prix name and season to associate historical context. An edited row is a hypothetical prediction for the labelled event.
 
 The live form uses the observed minimum and maximum of each engineered input from the exported MS1 population. Driver form is the fraction of podiums in up to five earlier appearances. Constructor form averages the within-team podium fraction across up to five earlier races. Both use zero for a first appearance. Age uses elapsed days divided by 365.2425. Points include only earlier Grands Prix that season. See **Feature engineering and leakage control** above for the grid and standings rules.
 
