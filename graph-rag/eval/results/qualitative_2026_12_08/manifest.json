@@ -1,0 +1,17 @@
+{
+  "started": "2026-12-08T14:53:27.454711+00:00",
+  "models": [
+    "groq:openai/gpt-oss-120b",
+    "gemini:gemini-3.5-flash-lite",
+    "openrouter:nvidia/nemotron-3.5-lightning:free"
+  ],
+  "style": "zero_shot",
+  "max_completion_tokens": 8192,
+  "questions": 40,
+  "supplementary": 1,
+  "commit": "0d7fce7",
+  "grounded": "Fresh read-only reference-template rows with previously frozen benchmark entities and the current zero-shot grounded prompt. Raw provider answers are recorded before any UI response guard.",
+  "out_of_scope": "Actual pipeline decisions with a fresh empty session for each question. Zero provider requests.",
+  "podium": "The saved MS1 model is scored once per row. Each provider gets exactly the same features, probability, local SHAP and pre-race graph facts plus the recorded user question. Index 41 is supplementary.",
+  "rating_status": "Unscored. Two independent human reviewers required."
+}

@@ -1,0 +1,14 @@
+{
+  "tests": 550,
+  "failures": 4,
+  "skipped": 53,
+  "errors": 13,
+  "passed": 480,
+  "failed_cases": [
+    "test_rule_wording_sweep_has_no_known_family_mismatches",
+    "test_retired_metadata_is_refused_by_both_classifiers_before_similarity[Give the total number of driver records stored in the database.]",
+    "test_question[Which driver gained the most places from the grid at Monza in 2021?]",
+    "test_question[How many stops did each driver make at the 2021 Hungarian Grand Prix?]"
+  ],
+  "environment": "Windows, UTF-8, current local JSON files and live Neo4j, external model HTTP blocked. All 13 setup errors import the POSIX fcntl module."
+}

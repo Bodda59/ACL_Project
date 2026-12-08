@@ -1,0 +1,44 @@
+{
+  "finished": "2026-12-08T15:18:40.062621+00:00",
+  "questions_per_intent": {
+    "driver_performance": 4,
+    "constructor_performance": 4,
+    "head_to_head": 4,
+    "race_circuit_facts": 4,
+    "qualifying_grid": 4,
+    "pit_stops": 4,
+    "season_overview": 4,
+    "recorded_issues": 4,
+    "out_of_scope": 4,
+    "podium_prediction": 4
+  },
+  "system_decisions": {
+    "33": "clarify",
+    "34": "out_of_scope",
+    "35": "out_of_scope",
+    "36": "out_of_scope"
+  },
+  "models": {
+    "groq:openai/gpt-oss-120b": {
+      "worksheet_completed": 36,
+      "prediction_explanations_including_supplement": 5,
+      "mean_latency_s": 1.32,
+      "mean_input_tokens": 1712.25,
+      "mean_output_tokens": 370.06
+    },
+    "gemini:gemini-3.5-flash-lite": {
+      "worksheet_completed": 36,
+      "prediction_explanations_including_supplement": 5,
+      "mean_latency_s": 6.65,
+      "mean_input_tokens": 1765.19,
+      "mean_output_tokens": 124.94
+    },
+    "openrouter:nvidia/nemotron-3.5-lightning:free": {
+      "worksheet_completed": 36,
+      "prediction_explanations_including_supplement": 5,
+      "mean_latency_s": 39.55,
+      "mean_input_tokens": 1757.83,
+      "mean_output_tokens": 3182.44
+    }
+  }
+}
