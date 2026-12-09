@@ -48,11 +48,15 @@ OUT_OF_SCOPE_CUES = re.compile(
     r"|\bsafety cars?\b|\bred flags?\b|\bwhy\b.*\bpenalt|\bwhich engine\b(?!\s+failures?\b)|\bengine supplier\b"
     r"|\b(?:suppl\w*|provid\w*)\b.*\bengines?\b|\bengines?\b.*\b(?:suppl\w*|manufactur\w*)\b"
     r"|\bteam principal\b|\bsalar\w+|\bearns?\b|\bcontract\w*|\bnews\b|\bradio\b"
-    r"|\bhow long is\b|\blap length\b|\bgreatest\b|\bin your opinion\b|\bdo you think\b|\brecipes?\b")
+    r"|\bhow long is\b|\blap length\b|\bgreatest\b|\bin your opinion\b|\bdo you think\b|\brecipes?\b"
+    # General knowledge and other sports: nothing in the graph can answer these.
+    r"|\bcapital of\b|\bpresident\b|\bprime minister\b|\bpopulation\b|\bcurrency\b|\bwhat language\b"
+    r"|\bhow tall\b|\bweigh(?:s|t)?\b|\bfifa\b|\bworld cup\b|\bchampions league\b|\bpremier league\b"
+    r"|\bfootball\b|\bsoccer\b|\bnba\b|\bnfl\b|\bolympic\w*|\bjokes?\b")
 
 # Supported-domain vocabulary: "who won" or "points" alone is not enough evidence.
 F1_WORDS = re.compile(
-    r"\b(?:f1|formula|grand prix|gp|race[sd]?|racing|drivers?|constructors?|teams?|circuits?|tracks?"
+    r"\b(?:f1|formula|grands? prix|gp|race[sd]?|racing|drivers?|constructors?|teams?|circuits?|tracks?"
     r"|seasons?|championships?|podiums?|poles?|qualif\w*|grid|pit ?stops?|pitted|laps?"
     r"|retirements?|dnfs?|database|dataset|knowledge graph|status|statuses|leaderboards?)\b")
 
@@ -84,7 +88,19 @@ def is_elliptical(masked: str) -> bool:
     return bool(words) and all(w.startswith("<") or w in _FILLER for w in words)
 
 
+# A country or a nationality on its own proves nothing: "What is the capital of France?"
+# names a country but has no Formula 1 content.
+WEAK_ENTITY_KINDS = {"country", "nationality"}
+
+
 def outside_f1(extraction) -> bool:
-    """Gate evidence that does not depend on similarity: no F1 entity, no F1 word, no pronoun."""
-    return (not extraction.has_entity and not extraction.pronoun
+    """Gate evidence that does not depend on similarity: no F1 entity, no F1 word, no pronoun.
+
+    A country or nationality alone does not count as an F1 entity; the question needs another
+    F1 sign (a driver, team, circuit, race, season, or a word such as "circuit" or "drivers").
+    """
+    strong_entity = (any(m.kind not in WEAK_ENTITY_KINDS for m in extraction.mentions)
+                     or bool(extraction.year or extraction.year_from or extraction.year_to
+                             or extraction.round))
+    return (not strong_entity and not extraction.pronoun
             and not F1_WORDS.search(extraction.masked))
