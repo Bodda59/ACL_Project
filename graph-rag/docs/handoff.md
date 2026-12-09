@@ -18,6 +18,7 @@ finished.** MS1, MS2 and graph schema/data were not changed by these reviews.
 - [Integration API](#integration-api)
 - [Files and commands](#files-and-commands)
 - [Evidence and archives](#evidence-and-archives)
+- [Review changes, 9 December 2026](#review-changes-9-december-2026)
 - [Remaining work: Parts 4–6](#remaining-work-parts-46)
 
 ## Current status
@@ -367,6 +368,8 @@ Paths below are under eval/results/ unless explicitly beginning docs/.
 | Pre-fix prompt/evidence index and first-fix verification | checkpoint_2026_12_01_96e6d9c/, part3_review_fixes_2026_12_01/ |
 | Seventeen intermediate/superseded runs, 145 files | archive/superseded_development_runs_2026_12_01.zip |
 | Original Part 1/2/3 notes/tests and consolidation sources | docs/archive/part1_notes_before_review_2026_12_01.zip, part2_notes_before_review_2026_12_01.zip, part3_notes_before_review_2026_12_01.zip, handoff_sources_2026_12_01.zip |
+| Retrieval review before / after the out-of-scope fix (26 probes, 12 controls, 8 assignment examples, 52-query audit) | retrieval_review_2026_12_09_before/, retrieval_review_2026_12_09_after/ |
+| Backend QA before / after the fix, and classifier regression after it | qa_2026_12_09_before_fix/, qa_2026_12_09_after_fix/, classifier_2026_12_09_after_fix/ |
 
 Archives retain original paths/bytes and hash manifests. All 194 checkpoint-protected
 files still match at active or archived locations. Main baselines, source ratings and
@@ -382,6 +385,109 @@ hints, not semantic correctness/faithfulness scores. Current AI ratings are
 provisional. The adjudicated CSV formerly attached from Downloads was unavailable
 before cleanup; recover the original if needed, rather than inventing its decisions.
 The two source rater sheets remain preserved.
+
+## Review changes, 9 December 2026
+
+A review of the Section 2 retrieval layer on the Windows checkout with a local Neo4j copy of
+the Milestone 2 graph. The graph and its schema were not changed; every query is read-only.
+
+**What was checked.** All 52 queries (49 chat, 3 pre-race) were audited against the live
+schema: every relationship direction matches, none can write, every one ends in LIMIT, every
+returned column is named and every parameter is declared. User text is never formatted into
+Cypher; queries run only through `GraphClient.run` with parameters. The assignment's own
+example questions were run through the pipeline (no language model) and compared with numbers
+computed separately from the Milestone 2 CSV files: 8 of 8 match, including Leclerc 2022
+(11 podiums), Williams 2014-2021 (266 of 320 classified), Norris v Ricciardo at McLaren
+(32 to 12 in 44 shared races), Monza 2021 (Bottas +16 places) and Hamilton at Silverstone
+before 2020 (13 starts, 6 wins, after asking Lewis or Duncan).
+
+**Problem found: non-F1 questions that name a country were answered.** "What is the capital
+of France?" returned a list of French circuits (also Italy, Spain, "president of Brazil",
+population, currency). Cause: the out-of-scope gate (`outside_f1` in
+`understanding/intents.py`, shared by both classifiers) treated any named country as an F1
+entity, so the question never counted as unrelated to F1. Five more questions ("How tall is
+Max Verstappen?", Champions League, World Cup, language of Brazil) asked for clarification
+instead of being refused.
+
+**Fix (`understanding/intents.py` only).**
+- A country or nationality alone no longer counts as F1 evidence (`WEAK_ENTITY_KINDS`). The
+  question needs another sign: a driver, team, circuit, race, season, or an F1 word.
+- `OUT_OF_SCOPE_CUES` gained general-knowledge and other-sport cues (capital of, president,
+  prime minister, population, currency, what language, how tall, weight, FIFA, World Cup,
+  Champions League, Premier League, football, soccer, NBA, NFL, Olympics, jokes).
+- `F1_WORDS` now accepts the plural "grands prix". A control question ("How many Grands Prix
+  were held in Japan?") caught this regression before it was kept.
+
+| Check | Before | After |
+|---|---|---|
+| Out-of-scope probes refused (26) | 14 | 26 |
+| In-scope controls unchanged (12) | 12 | 12 |
+| Assignment examples matching CSV numbers (8) | 8 | 8 |
+| Backend QA (48 cases, 52 turns) | 48 / 48 | 48 / 48 |
+| Test suite (MS2_DATA_DIR set, nothing skipped) | 550 passed | 608 passed |
+| 74-question classifier set (seen questions) | stored 8 Dec run: rules 72, embeddings 68 | rules 74, embeddings 69 |
+
+The classifier "before" is the 8 December stored run, not a run made just before this fix,
+so its improvement cannot be credited to this change alone; nothing got worse. The probe
+questions were written after the failures were seen, so they are a regression set, not an
+unseen benchmark. As a separate check, 19 general-knowledge questions not used while fixing
+were run: 18 refused; "Which country is Monaco in?" returned the Monaco circuit profile,
+which is reasonable.
+
+**Windows fixes (no behaviour change on Linux or macOS).**
+- `scripts/evaluate_llm.py` imported `fcntl`, which Windows lacks, so it and its test module
+  failed to import (13 setup errors in the 8 December run). The lock now uses `fcntl` where it
+  exists and `msvcrt` otherwise (`lock_exclusive`); the concurrency test uses the same helper.
+- `understanding/issues.py` and `understanding/embeddings.py` read JSON with the system
+  default encoding; they now read UTF-8. One log test read a UTF-8 file with the default
+  encoding and failed; it now says UTF-8.
+- Other scripts write and read files with the default encoding. Run them with
+  `PYTHONUTF8=1` (PowerShell: `$env:PYTHONUTF8 = "1"`).
+- The 53 skipped tests compare queries with the Milestone 2 CSV files. Set `MS2_DATA_DIR` to
+  the folder holding the CSVs (the default is `../ACL-MS2/data`) to run them.
+
+The 8 December report records 43 of 48 QA cases passing and 4 test failures. On 9 December
+all 48 cases and all tests passed with a freshly built local database. The cause of the
+difference was not investigated.
+
+**Recorded limitations, not fixed.**
+- A nationality plus "won" ("Which Brazilian drivers won a race?") returns the plain driver
+  list; the "won" part is ignored.
+- Only 13 of 52 queries return graph data for the subgraph drawing. 25 list-style queries have
+  none (a driver's race-by-race results, recorded issues, season winners, a driver's teams,
+  a team's drivers, drivers for both teams, pit stops in a race, and others). Totals,
+  averages and rankings are shown as values.
+- The explanation uses 2 of the 3 pre-race queries. `T_pre_constructor_reliability` is unused
+  because the saved reference records hold no constructor id.
+- `T_issue_comparison` declares one unused parameter (`issue_families`); harmless.
+- "Who won the 2025 Australian Grand Prix?" gives the no-data reply, not a refusal. Both are
+  accepted in the probe set.
+- Open for the "at least 6 new intents" rule: only race and circuit facts, qualifying, pit
+  stops and recorded issues are clearly new compared with the five Milestone 2 queries.
+  Confirm with the TA whether out-of-scope and prediction count.
+
+**Values written into the code or probe file** (not changed yet): `FIRST_YEAR`/`LAST_YEAR`
+(1950, 2024) in `entities.py`; `s.year >= 2006` in `T_driver_q3`; coverage years in template
+scope notes (pit stops 2011, fastest laps 2004, Q3 2006, points rules 1979 and 1991; the first
+four were checked against the graph on 9 December and are correct); expected numbers in
+`eval/retrieval_probes.json`; a default model list in `app.py` used when `LLM_MODELS` is empty.
+A scan of `src/` found no driver, team, circuit or race name and no entity id in the code
+(one example name, "Norris", appears in a comment).
+
+**Repository problem to fix before submission.** The root `.gitignore` contains `data`, which
+also hides `graph-rag/data/` (aliases, gazetteer, issue statuses, intent examples, embedding
+settings). A fresh clone then has no lookup files and chat fails. Change the rule to `/data`
+and commit the six JSON files.
+
+**Rerun the review** (new folder each time; existing results are never overwritten):
+
+```powershell
+$env:PYTHONUTF8 = "1"
+uv run python graph-rag/scripts/review_retrieval.py --output graph-rag/eval/results/retrieval_review_<date> --label "<note>"
+```
+
+Questions are in `eval/retrieval_probes.json`. Do not edit the saved `_before` and `_after`
+folders.
 
 ## Remaining work: Parts 4–6
 
