@@ -49,6 +49,12 @@ Without a configured/working model key, the app returns API connection error plu
 a direct reading of graph facts. This assignment-required fallback does not call
 another model. [Part 3 behavior](docs/handoff.md#part-3-grounded-answers).
 
+## Human review sheet
+
+Open [Milestone_3_Review_Sheet.html](docs/Milestone_3_Review_Sheet.html) in a browser.
+Select ratings and enter notes for each response; the sheet autosaves in that
+browser. Download the completed review as JSON or CSV, or print/save it as PDF.
+
 ## Local Neo4j setup
 
 Use Neo4j Desktop's neo4j database, not system. Set these in ignored .env:
