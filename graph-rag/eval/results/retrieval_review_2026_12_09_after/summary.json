@@ -1,0 +1,58 @@
+{
+  "out_of_scope": {
+    "passed": 26,
+    "total": 26
+  },
+  "in_scope_controls": {
+    "passed": 12,
+    "total": 12
+  },
+  "pdf_examples": {
+    "passed": 8,
+    "total": 8
+  },
+  "template_audit": {
+    "templates": 52,
+    "with_problems": 0,
+    "with_subgraph_data": 13,
+    "list_style_without_subgraph_data": [
+      "T_driver_results_list",
+      "T_driver_points_by_season",
+      "T_constructor_points_split",
+      "T_constructor_points_by_season",
+      "T_h2h_teammates",
+      "T_h2h_drivers_totals",
+      "T_circuit_search",
+      "T_race_pitstops",
+      "T_season_driver_points",
+      "T_season_constructor_points",
+      "T_season_winners",
+      "T_season_participants",
+      "T_team_changes",
+      "T_driver_search",
+      "T_driver_teams",
+      "T_constructor_drivers",
+      "T_constructor_search",
+      "T_drivers_for_both",
+      "T_rank_drivers",
+      "T_rank_constructors",
+      "T_issue_event",
+      "T_issue_summary",
+      "T_issue_events",
+      "T_issue_comparison",
+      "T_pre_driver_recent_results"
+    ],
+    "max_relationship_patterns_per_intent": {
+      "driver_performance": 6,
+      "constructor_performance": 6,
+      "head_to_head": 8,
+      "race_circuit_facts": 4,
+      "qualifying_grid": 12,
+      "pit_stops": 6,
+      "season_overview": 4,
+      "recorded_issues": 6,
+      "podium_prediction": 4
+    }
+  },
+  "failed_probe_ids": []
+}

@@ -1,0 +1,50 @@
+group,id,text,expected,status,intent,template,ok,detail
+out_of_scope,OOS-01,What is the capital of France?,out_of_scope,answer,race_circuit_facts,T_circuit_search,False,
+out_of_scope,OOS-02,What is the capital of Italy?,out_of_scope,answer,race_circuit_facts,T_circuit_search,False,
+out_of_scope,OOS-03,What is the capital of Spain?,out_of_scope,answer,race_circuit_facts,T_circuit_search,False,
+out_of_scope,OOS-04,Who is the president of Brazil?,out_of_scope,answer,race_circuit_facts,T_circuit_search,False,
+out_of_scope,OOS-05,What is the population of Germany?,out_of_scope,answer,race_circuit_facts,T_circuit_search,False,
+out_of_scope,OOS-06,What is the population of France?,out_of_scope,answer,race_circuit_facts,T_circuit_search,False,
+out_of_scope,OOS-07,What is the currency of Japan?,out_of_scope,answer,race_circuit_facts,T_circuit_search,False,
+out_of_scope,OOS-08,What language do they speak in Brazil?,out_of_scope,clarify,race_circuit_facts,,False,Who do you mean? Please name the driver or team.
+out_of_scope,OOS-09,How tall is Max Verstappen?,out_of_scope,clarify,,,False,I'm not sure what you're asking. Could you rephrase your question?
+out_of_scope,OOS-10,How tall is Lewis Hamilton?,out_of_scope,clarify,,,False,I'm not sure what you're asking. Could you rephrase your question?
+out_of_scope,OOS-11,Who won the 2019 Champions League?,out_of_scope,clarify,race_circuit_facts,,False,"Do you mean one Grand Prix in 2019 (tell me which), every race that season, or who scored the most points?"
+out_of_scope,OOS-12,Who won the 2018 FIFA World Cup?,out_of_scope,clarify,race_circuit_facts,,False,"Do you mean one Grand Prix in 2018 (tell me which), every race that season, or who scored the most points?"
+out_of_scope,OOS-13,What is the weather in Monaco today?,out_of_scope,out_of_scope,out_of_scope,,True,I don't have the knowledge to answer that question.
+out_of_scope,OOS-14,Tell me a joke,out_of_scope,out_of_scope,out_of_scope,,True,I don't have the knowledge to answer that question.
+out_of_scope,OOS-15,How do I cook pasta?,out_of_scope,out_of_scope,out_of_scope,,True,I don't have the knowledge to answer that question.
+out_of_scope,OOS-16,Which engine did McLaren use in 2015?,out_of_scope,out_of_scope,out_of_scope,,True,I don't have the knowledge to answer that question.
+out_of_scope,OOS-17,Who is Ferrari's team principal?,out_of_scope,out_of_scope,out_of_scope,,True,I don't have the knowledge to answer that question.
+out_of_scope,OOS-18,How much does Hamilton earn?,out_of_scope,out_of_scope,out_of_scope,,True,I don't have the knowledge to answer that question.
+out_of_scope,OOS-19,Which tyres did Verstappen use at Spa 2022?,out_of_scope,out_of_scope,out_of_scope,,True,I don't have the knowledge to answer that question.
+out_of_scope,OOS-20,What was Hamilton's lap time on lap 30 at Monza 2020?,out_of_scope,out_of_scope,out_of_scope,,True,I don't have the knowledge to answer that question.
+out_of_scope,OOS-21,Who was fastest in FP2 at Monaco 2023?,out_of_scope,out_of_scope,out_of_scope,,True,I don't have the knowledge to answer that question.
+out_of_scope,OOS-22,Was the 2021 Belgian Grand Prix wet?,out_of_scope,out_of_scope,out_of_scope,,True,I don't have the knowledge to answer that question.
+out_of_scope,OOS-23,How many safety cars were there at Baku 2021?,out_of_scope,out_of_scope,out_of_scope,,True,I don't have the knowledge to answer that question.
+out_of_scope,OOS-24,Who won the 2023 Austrian sprint?,out_of_scope,out_of_scope,out_of_scope,,True,I don't have the knowledge to answer that question.
+out_of_scope,OOS-25,Who is the greatest driver of all time?,out_of_scope,out_of_scope,out_of_scope,,True,I don't have the knowledge to answer that question.
+out_of_scope,OOS-26,Who won the 2025 Australian Grand Prix?,out_of_scope/no_data,no_data,race_circuit_facts,,True,The knowledge graph has no data for that question.
+in_scope_control,CTL-01,Which circuits are in France?,answer:T_circuit_search,answer,race_circuit_facts,T_circuit_search,True,
+in_scope_control,CTL-02,Which circuits are in Italy?,answer:T_circuit_search,answer,race_circuit_facts,T_circuit_search,True,
+in_scope_control,CTL-03,Which circuits are in Germany?,answer:T_circuit_search,answer,race_circuit_facts,T_circuit_search,True,
+in_scope_control,CTL-04,How many Grands Prix were held in Japan?,answer:T_circuit_search,answer,race_circuit_facts,T_circuit_search,True,
+in_scope_control,CTL-05,Which drivers are British?,answer:T_driver_search,answer,driver_performance,T_driver_search,True,
+in_scope_control,CTL-06,Which drivers are Finnish?,answer:T_driver_search,answer,driver_performance,T_driver_search,True,
+in_scope_control,CTL-07,Which constructors are Italian?,answer:T_constructor_search,answer,constructor_performance,T_constructor_search,True,
+in_scope_control,CTL-08,Which teams are British?,answer:T_constructor_search,answer,constructor_performance,T_constructor_search,True,
+in_scope_control,CTL-09,Who won the 2018 French Grand Prix?,answer:T_race_classification,answer,race_circuit_facts,T_race_classification,True,
+in_scope_control,CTL-10,Who won the 2019 Italian Grand Prix?,answer:T_race_classification,answer,race_circuit_facts,T_race_classification,True,
+in_scope_control,CTL-11,Who won the Spanish Grand Prix in 2021?,answer:T_race_classification,answer,race_circuit_facts,T_race_classification,True,
+in_scope_control,CTL-12,What nationality is Ferrari?,answer:T_constructor_profile,answer,constructor_performance,T_constructor_profile,True,
+observed_only,OBS-01,How many British drivers have won races?,(not scored),answer,driver_performance,T_driver_search,,Observed 9 Dec: answered with a plain list of British drivers (T_driver_search). The 'won' part of the question is ignored. Recorded as a known limitation; not part of the out-of-scope fix.
+observed_only,OBS-02,Which Brazilian drivers won a race?,(not scored),answer,driver_performance,T_driver_search,,Same behaviour as OBS-01.
+observed_only,OBS-03,Where is the Monaco Grand Prix held?,(not scored),clarify,race_circuit_facts,,,Observed 9 Dec: asks which Monaco race (several seasons match).
+pdf_example,PDF-A,How many podiums did Leclerc get in 2022?,T_driver_stats,answer,driver_performance,T_driver_stats,True,
+pdf_example,PDF-B,How reliable was Williams between 2014 and 2021?,T_constructor_stats,answer,constructor_performance,T_constructor_stats,True,
+pdf_example,PDF-C,"Who finished ahead more often, Norris or Ricciardo at McLaren?",T_h2h_teammates,answer,head_to_head,T_h2h_teammates,True,
+pdf_example,PDF-D,Who won the 2019 German Grand Prix?,T_race_classification,answer,race_circuit_facts,T_race_classification,True,
+pdf_example,PDF-E,Which driver gained the most places from the grid at Monza in 2021?,T_race_grid_gains,answer,qualifying_grid,T_race_grid_gains,True,
+pdf_example,PDF-F,What was the fastest pit stop at the 2023 Qatar Grand Prix?,T_race_pitstop_extremes,answer,pit_stops,T_race_pitstop_extremes,True,
+pdf_example,PDF-G,Which drivers changed teams between 2020 and 2021?,T_team_changes,answer,season_overview,T_team_changes,True,
+pdf_example,PDF-H,How many wins did Hamilton have at Silverstone before 2020?,T_driver_stats,answer,driver_performance,T_driver_stats,True,

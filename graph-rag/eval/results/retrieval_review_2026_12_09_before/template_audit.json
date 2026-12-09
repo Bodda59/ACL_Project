@@ -1,0 +1,413 @@
+{
+  "templates": {
+    "T_driver_stats": {
+      "intent": "driver_performance",
+      "relationship_patterns": 6,
+      "problems": [],
+      "notes": [],
+      "has_subgraph_data": false
+    },
+    "T_driver_results_list": {
+      "intent": "driver_performance",
+      "relationship_patterns": 6,
+      "problems": [],
+      "notes": [],
+      "has_subgraph_data": false
+    },
+    "T_driver_points_by_season": {
+      "intent": "driver_performance",
+      "relationship_patterns": 6,
+      "problems": [],
+      "notes": [],
+      "has_subgraph_data": false
+    },
+    "T_constructor_stats": {
+      "intent": "constructor_performance",
+      "relationship_patterns": 5,
+      "problems": [],
+      "notes": [],
+      "has_subgraph_data": false
+    },
+    "T_constructor_points_split": {
+      "intent": "constructor_performance",
+      "relationship_patterns": 6,
+      "problems": [],
+      "notes": [],
+      "has_subgraph_data": false
+    },
+    "T_constructor_points_by_season": {
+      "intent": "constructor_performance",
+      "relationship_patterns": 6,
+      "problems": [],
+      "notes": [],
+      "has_subgraph_data": false
+    },
+    "T_h2h_teammates": {
+      "intent": "head_to_head",
+      "relationship_patterns": 7,
+      "problems": [],
+      "notes": [],
+      "has_subgraph_data": false
+    },
+    "T_h2h_drivers_totals": {
+      "intent": "head_to_head",
+      "relationship_patterns": 4,
+      "problems": [],
+      "notes": [],
+      "has_subgraph_data": false
+    },
+    "T_h2h_drivers_grid": {
+      "intent": "head_to_head",
+      "relationship_patterns": 8,
+      "problems": [],
+      "notes": [],
+      "has_subgraph_data": false
+    },
+    "T_h2h_constructors": {
+      "intent": "head_to_head",
+      "relationship_patterns": 6,
+      "problems": [],
+      "notes": [],
+      "has_subgraph_data": false
+    },
+    "T_race_classification": {
+      "intent": "race_circuit_facts",
+      "relationship_patterns": 4,
+      "problems": [],
+      "notes": [],
+      "has_subgraph_data": true
+    },
+    "T_race_driver_result": {
+      "intent": "race_circuit_facts",
+      "relationship_patterns": 4,
+      "problems": [],
+      "notes": [],
+      "has_subgraph_data": true
+    },
+    "T_race_team_result": {
+      "intent": "race_circuit_facts",
+      "relationship_patterns": 4,
+      "problems": [],
+      "notes": [],
+      "has_subgraph_data": true
+    },
+    "T_race_fastest_lap": {
+      "intent": "race_circuit_facts",
+      "relationship_patterns": 3,
+      "problems": [],
+      "notes": [],
+      "has_subgraph_data": true
+    },
+    "T_race_details": {
+      "intent": "race_circuit_facts",
+      "relationship_patterns": 1,
+      "problems": [],
+      "notes": [],
+      "has_subgraph_data": true
+    },
+    "T_circuit_profile": {
+      "intent": "race_circuit_facts",
+      "relationship_patterns": 1,
+      "problems": [],
+      "notes": [],
+      "has_subgraph_data": false
+    },
+    "T_circuit_winners": {
+      "intent": "race_circuit_facts",
+      "relationship_patterns": 4,
+      "problems": [],
+      "notes": [],
+      "has_subgraph_data": true
+    },
+    "T_circuit_search": {
+      "intent": "race_circuit_facts",
+      "relationship_patterns": 1,
+      "problems": [],
+      "notes": [],
+      "has_subgraph_data": false
+    },
+    "T_race_qualifying": {
+      "intent": "qualifying_grid",
+      "relationship_patterns": 12,
+      "problems": [],
+      "notes": [],
+      "has_subgraph_data": true
+    },
+    "T_driver_qualifying_race": {
+      "intent": "qualifying_grid",
+      "relationship_patterns": 5,
+      "problems": [],
+      "notes": [],
+      "has_subgraph_data": true
+    },
+    "T_driver_poles": {
+      "intent": "qualifying_grid",
+      "relationship_patterns": 6,
+      "problems": [],
+      "notes": [],
+      "has_subgraph_data": false
+    },
+    "T_driver_q3": {
+      "intent": "qualifying_grid",
+      "relationship_patterns": 4,
+      "problems": [],
+      "notes": [],
+      "has_subgraph_data": false
+    },
+    "T_race_grid_gains": {
+      "intent": "qualifying_grid",
+      "relationship_patterns": 3,
+      "problems": [],
+      "notes": [],
+      "has_subgraph_data": true
+    },
+    "T_race_pitstop_extremes": {
+      "intent": "pit_stops",
+      "relationship_patterns": 2,
+      "problems": [],
+      "notes": [],
+      "has_subgraph_data": true
+    },
+    "T_race_pitstops": {
+      "intent": "pit_stops",
+      "relationship_patterns": 2,
+      "problems": [],
+      "notes": [],
+      "has_subgraph_data": false
+    },
+    "T_race_pitstop_average": {
+      "intent": "pit_stops",
+      "relationship_patterns": 6,
+      "problems": [],
+      "notes": [],
+      "has_subgraph_data": false
+    },
+    "T_driver_pitstops_race": {
+      "intent": "pit_stops",
+      "relationship_patterns": 2,
+      "problems": [],
+      "notes": [],
+      "has_subgraph_data": true
+    },
+    "T_driver_pitstops_season": {
+      "intent": "pit_stops",
+      "relationship_patterns": 3,
+      "problems": [],
+      "notes": [],
+      "has_subgraph_data": false
+    },
+    "T_team_pitstops_race": {
+      "intent": "pit_stops",
+      "relationship_patterns": 5,
+      "problems": [],
+      "notes": [],
+      "has_subgraph_data": true
+    },
+    "T_season_calendar": {
+      "intent": "season_overview",
+      "relationship_patterns": 2,
+      "problems": [],
+      "notes": [],
+      "has_subgraph_data": true
+    },
+    "T_season_driver_points": {
+      "intent": "season_overview",
+      "relationship_patterns": 3,
+      "problems": [],
+      "notes": [],
+      "has_subgraph_data": false
+    },
+    "T_season_constructor_points": {
+      "intent": "season_overview",
+      "relationship_patterns": 3,
+      "problems": [],
+      "notes": [],
+      "has_subgraph_data": false
+    },
+    "T_season_winners": {
+      "intent": "season_overview",
+      "relationship_patterns": 4,
+      "problems": [],
+      "notes": [],
+      "has_subgraph_data": false
+    },
+    "T_season_participants": {
+      "intent": "season_overview",
+      "relationship_patterns": 4,
+      "problems": [],
+      "notes": [],
+      "has_subgraph_data": false
+    },
+    "T_team_changes": {
+      "intent": "season_overview",
+      "relationship_patterns": 4,
+      "problems": [],
+      "notes": [],
+      "has_subgraph_data": false
+    },
+    "T_driver_profile": {
+      "intent": "driver_performance",
+      "relationship_patterns": 0,
+      "problems": [],
+      "notes": [],
+      "has_subgraph_data": false
+    },
+    "T_driver_search": {
+      "intent": "driver_performance",
+      "relationship_patterns": 0,
+      "problems": [],
+      "notes": [],
+      "has_subgraph_data": false
+    },
+    "T_driver_teams": {
+      "intent": "driver_performance",
+      "relationship_patterns": 3,
+      "problems": [],
+      "notes": [],
+      "has_subgraph_data": false
+    },
+    "T_driver_career_span": {
+      "intent": "driver_performance",
+      "relationship_patterns": 2,
+      "problems": [],
+      "notes": [],
+      "has_subgraph_data": false
+    },
+    "T_constructor_profile": {
+      "intent": "constructor_performance",
+      "relationship_patterns": 2,
+      "problems": [],
+      "notes": [],
+      "has_subgraph_data": false
+    },
+    "T_constructor_drivers": {
+      "intent": "constructor_performance",
+      "relationship_patterns": 3,
+      "problems": [],
+      "notes": [],
+      "has_subgraph_data": false
+    },
+    "T_constructor_search": {
+      "intent": "constructor_performance",
+      "relationship_patterns": 0,
+      "problems": [],
+      "notes": [],
+      "has_subgraph_data": false
+    },
+    "T_drivers_for_both": {
+      "intent": "constructor_performance",
+      "relationship_patterns": 4,
+      "problems": [],
+      "notes": [],
+      "has_subgraph_data": false
+    },
+    "T_rank_drivers": {
+      "intent": "driver_performance",
+      "relationship_patterns": 4,
+      "problems": [],
+      "notes": [],
+      "has_subgraph_data": false
+    },
+    "T_rank_constructors": {
+      "intent": "constructor_performance",
+      "relationship_patterns": 4,
+      "problems": [],
+      "notes": [],
+      "has_subgraph_data": false
+    },
+    "T_issue_event": {
+      "intent": "recorded_issues",
+      "relationship_patterns": 6,
+      "problems": [],
+      "notes": [],
+      "has_subgraph_data": false
+    },
+    "T_issue_summary": {
+      "intent": "recorded_issues",
+      "relationship_patterns": 6,
+      "problems": [],
+      "notes": [],
+      "has_subgraph_data": false
+    },
+    "T_issue_events": {
+      "intent": "recorded_issues",
+      "relationship_patterns": 6,
+      "problems": [],
+      "notes": [],
+      "has_subgraph_data": false
+    },
+    "T_issue_comparison": {
+      "intent": "recorded_issues",
+      "relationship_patterns": 6,
+      "problems": [],
+      "notes": [
+        "declared but unused parameters: ['issue_families']"
+      ],
+      "has_subgraph_data": false
+    },
+    "T_pre_driver_circuit_record": {
+      "intent": "podium_prediction",
+      "relationship_patterns": 4,
+      "problems": [],
+      "notes": [],
+      "has_subgraph_data": false
+    },
+    "T_pre_constructor_reliability": {
+      "intent": "podium_prediction",
+      "relationship_patterns": 3,
+      "problems": [],
+      "notes": [],
+      "has_subgraph_data": false
+    },
+    "T_pre_driver_recent_results": {
+      "intent": "podium_prediction",
+      "relationship_patterns": 4,
+      "problems": [],
+      "notes": [],
+      "has_subgraph_data": false
+    }
+  },
+  "summary": {
+    "templates": 52,
+    "with_problems": 0,
+    "with_subgraph_data": 13,
+    "list_style_without_subgraph_data": [
+      "T_driver_results_list",
+      "T_driver_points_by_season",
+      "T_constructor_points_split",
+      "T_constructor_points_by_season",
+      "T_h2h_teammates",
+      "T_h2h_drivers_totals",
+      "T_circuit_search",
+      "T_race_pitstops",
+      "T_season_driver_points",
+      "T_season_constructor_points",
+      "T_season_winners",
+      "T_season_participants",
+      "T_team_changes",
+      "T_driver_search",
+      "T_driver_teams",
+      "T_constructor_drivers",
+      "T_constructor_search",
+      "T_drivers_for_both",
+      "T_rank_drivers",
+      "T_rank_constructors",
+      "T_issue_event",
+      "T_issue_summary",
+      "T_issue_events",
+      "T_issue_comparison",
+      "T_pre_driver_recent_results"
+    ],
+    "max_relationship_patterns_per_intent": {
+      "driver_performance": 6,
+      "constructor_performance": 6,
+      "head_to_head": 8,
+      "race_circuit_facts": 4,
+      "qualifying_grid": 12,
+      "pit_stops": 6,
+      "season_overview": 4,
+      "recorded_issues": 6,
+      "podium_prediction": 4
+    }
+  }
+}

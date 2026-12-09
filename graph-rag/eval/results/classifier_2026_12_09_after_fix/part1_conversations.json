@@ -1,0 +1,267 @@
+{
+  "purpose": "Pre-run conversation expectations, separate from single-question classifier accuracy. No LLM or prediction-model evaluation.",
+  "cases": [
+    {
+      "id": "CHAT-01",
+      "description": "Supply a missing race season",
+      "turns": [
+        {
+          "question": "Tell me who won the Canadian Grand Prix.",
+          "expected": {
+            "status": "clarify",
+            "intent": "race_circuit_facts",
+            "slot": "year"
+          }
+        },
+        {
+          "question": "2018",
+          "expected": {
+            "status": "answer",
+            "intent": "race_circuit_facts",
+            "template": "T_race_classification",
+            "entities": {
+              "race_id": "2018 Canadian Grand Prix"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "CHAT-02",
+      "description": "Resolve an ambiguous surname",
+      "turns": [
+        {
+          "question": "Tell me Schumacher's nationality.",
+          "expected": {
+            "status": "clarify",
+            "intent": "driver_performance",
+            "slot": "driver_id"
+          }
+        },
+        {
+          "question": "Ralf Schumacher",
+          "expected": {
+            "status": "answer",
+            "intent": "driver_performance",
+            "template": "T_driver_profile",
+            "entities": {
+              "driver_id": "Ralf Schumacher"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "CHAT-03",
+      "description": "Replace a year without losing the driver",
+      "turns": [
+        {
+          "question": "In 2018, what points total did Daniel Ricciardo accumulate?",
+          "expected": {
+            "status": "answer",
+            "intent": "driver_performance",
+            "template": "T_driver_stats",
+            "params": {
+              "year_from": 2018,
+              "year_to": 2018
+            }
+          }
+        },
+        {
+          "question": "And for 2019?",
+          "expected": {
+            "status": "answer",
+            "intent": "driver_performance",
+            "template": "T_driver_stats",
+            "entities": {
+              "driver_id": "Daniel Ricciardo"
+            },
+            "params": {
+              "year_from": 2019,
+              "year_to": 2019
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "CHAT-04",
+      "description": "Change topic without leaking optional circuit filters",
+      "turns": [
+        {
+          "question": "How many wins did Sebastian Vettel get at Suzuka in 2013?",
+          "expected": {
+            "status": "answer",
+            "intent": "driver_performance",
+            "template": "T_driver_stats"
+          }
+        },
+        {
+          "question": "For 2018, give the points total earned by Renault.",
+          "expected": {
+            "status": "answer",
+            "intent": "constructor_performance",
+            "template": "T_constructor_stats",
+            "params": {
+              "circuit_id": null,
+              "year_from": 2018,
+              "year_to": 2018
+            },
+            "absent_entities": [
+              "driver_id"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "CHAT-05",
+      "description": "An unsupported detour preserves a pending season",
+      "turns": [
+        {
+          "question": "Tell me who won the Canadian Grand Prix.",
+          "expected": {
+            "status": "clarify",
+            "intent": "race_circuit_facts",
+            "slot": "year"
+          }
+        },
+        {
+          "question": "What is tomorrow's weather in Toronto?",
+          "expected": {
+            "status": "out_of_scope",
+            "intent": "out_of_scope"
+          }
+        },
+        {
+          "question": "2018",
+          "expected": {
+            "status": "answer",
+            "intent": "race_circuit_facts",
+            "template": "T_race_classification",
+            "entities": {
+              "race_id": "2018 Canadian Grand Prix"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "CHAT-06",
+      "description": "Complete a missing comparison partner",
+      "turns": [
+        {
+          "question": "Compare Fernando Alonso with another driver on career wins.",
+          "expected": {
+            "status": "clarify",
+            "intent": "head_to_head",
+            "slot": "driver2_id"
+          }
+        },
+        {
+          "question": "Kimi Raikkonen",
+          "expected": {
+            "status": "answer",
+            "intent": "head_to_head",
+            "template": "T_h2h_drivers_totals",
+            "entities": {
+              "driver_id": "Fernando Alonso",
+              "driver2_id": "Kimi R\u00e4ikk\u00f6nen"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "CHAT-07",
+      "description": "Prediction handoff accepts incomplete prefill",
+      "turns": [
+        {
+          "question": "Forecast a podium finish for George Russell starting from P4.",
+          "expected": {
+            "status": "prediction",
+            "intent": "podium_prediction",
+            "prediction": {
+              "grid": 4,
+              "race_id": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "CHAT-08",
+      "description": "Historical podium question is not a prediction request",
+      "turns": [
+        {
+          "question": "Did Sebastian Vettel finish on the podium at the 2019 German Grand Prix?",
+          "expected": {
+            "status": "answer",
+            "intent": "race_circuit_facts",
+            "template": "T_race_driver_result"
+          }
+        }
+      ]
+    },
+    {
+      "id": "CHAT-09",
+      "description": "An unsuccessful question makes the next short follow-up ask again",
+      "turns": [
+        {
+          "question": "Tell me who won the Canadian Grand Prix in 2018.",
+          "expected": {
+            "status": "answer",
+            "intent": "race_circuit_facts",
+            "template": "T_race_classification"
+          }
+        },
+        {
+          "question": "Help me understand something about Formula 1.",
+          "expected": {
+            "status": "clarify"
+          }
+        },
+        {
+          "question": "And for 2019?",
+          "expected": {
+            "status": "clarify"
+          }
+        }
+      ]
+    },
+    {
+      "id": "CHAT-10",
+      "description": "A wrong reply type cannot answer a missing-season question",
+      "turns": [
+        {
+          "question": "Tell me who won the Canadian Grand Prix.",
+          "expected": {
+            "status": "clarify",
+            "intent": "race_circuit_facts",
+            "slot": "year"
+          }
+        },
+        {
+          "question": "Daniel Ricciardo",
+          "expected": {
+            "status": "clarify",
+            "intent": "race_circuit_facts",
+            "slot": "year"
+          }
+        },
+        {
+          "question": "2018",
+          "expected": {
+            "status": "answer",
+            "intent": "race_circuit_facts",
+            "template": "T_race_classification",
+            "absent_entities": [
+              "driver_id"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "taxonomy_update": "Ten families approved by Youssef; issue questions moved to recorded_issues. Current known development/regression wording, not unseen accuracy. Historical snapshots preserved."
+}

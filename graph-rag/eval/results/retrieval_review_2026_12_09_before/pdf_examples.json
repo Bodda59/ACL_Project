@@ -1,0 +1,74 @@
+[
+  {
+    "id": "PDF-A",
+    "text": "How many podiums did Leclerc get in 2022?",
+    "status": "answer",
+    "template": "T_driver_stats",
+    "expected_template": "T_driver_stats",
+    "mismatches": {},
+    "ok": true
+  },
+  {
+    "id": "PDF-B",
+    "text": "How reliable was Williams between 2014 and 2021?",
+    "status": "answer",
+    "template": "T_constructor_stats",
+    "expected_template": "T_constructor_stats",
+    "mismatches": {},
+    "ok": true
+  },
+  {
+    "id": "PDF-C",
+    "text": "Who finished ahead more often, Norris or Ricciardo at McLaren?",
+    "status": "answer",
+    "template": "T_h2h_teammates",
+    "expected_template": "T_h2h_teammates",
+    "mismatches": {},
+    "ok": true
+  },
+  {
+    "id": "PDF-D",
+    "text": "Who won the 2019 German Grand Prix?",
+    "status": "answer",
+    "template": "T_race_classification",
+    "expected_template": "T_race_classification",
+    "mismatches": {},
+    "ok": true
+  },
+  {
+    "id": "PDF-E",
+    "text": "Which driver gained the most places from the grid at Monza in 2021?",
+    "status": "answer",
+    "template": "T_race_grid_gains",
+    "expected_template": "T_race_grid_gains",
+    "mismatches": {},
+    "ok": true
+  },
+  {
+    "id": "PDF-F",
+    "text": "What was the fastest pit stop at the 2023 Qatar Grand Prix?",
+    "status": "answer",
+    "template": "T_race_pitstop_extremes",
+    "expected_template": "T_race_pitstop_extremes",
+    "mismatches": {},
+    "ok": true
+  },
+  {
+    "id": "PDF-G",
+    "text": "Which drivers changed teams between 2020 and 2021?",
+    "status": "answer",
+    "template": "T_team_changes",
+    "expected_template": "T_team_changes",
+    "mismatches": {},
+    "ok": true
+  },
+  {
+    "id": "PDF-H",
+    "text": "How many wins did Hamilton have at Silverstone before 2020?",
+    "status": "answer",
+    "template": "T_driver_stats",
+    "expected_template": "T_driver_stats",
+    "mismatches": {},
+    "ok": true
+  }
+]
