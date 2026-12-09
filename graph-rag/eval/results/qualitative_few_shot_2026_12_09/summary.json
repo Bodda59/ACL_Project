@@ -1,0 +1,46 @@
+{
+  "expected_jobs": 120,
+  "saved_jobs": 120,
+  "complete": true,
+  "questions": 40,
+  "models": {
+    "groq:openai/gpt-oss-120b": {
+      "saved": 40,
+      "completed": 40,
+      "failed": 0,
+      "qa_few_shot_completed": 36,
+      "prediction_prompt_completed": 4,
+      "mean_latency_s": 1.276,
+      "mean_input_tokens": 2053.65,
+      "mean_output_tokens": 351.38
+    },
+    "gemini:gemini-3.5-flash-lite": {
+      "saved": 40,
+      "completed": 40,
+      "failed": 0,
+      "qa_few_shot_completed": 36,
+      "prediction_prompt_completed": 4,
+      "mean_latency_s": 2.531,
+      "mean_input_tokens": 2105.28,
+      "mean_output_tokens": 128.8
+    },
+    "openrouter:nvidia/nemotron-3.5-lightning:free": {
+      "saved": 40,
+      "completed": 40,
+      "failed": 0,
+      "qa_few_shot_completed": 36,
+      "prediction_prompt_completed": 4,
+      "mean_latency_s": 25.103,
+      "mean_input_tokens": 2122.97,
+      "mean_output_tokens": 2559.43
+    }
+  },
+  "prompt_modes": {
+    "few_shot_grounded_qa_and_direct_gate_probes": 36,
+    "prediction_prompt_unchanged": 4
+  },
+  "errors": {},
+  "source_zero_shot_run": "2026-12-08T14:53:27.454711+00:00",
+  "note": "Q1-32 and Q33-36 used few-shot messages. Q33-36 bypassed the normal app gate with no graph rows. Q37-40 reused the separate prediction prompt without QA examples.",
+  "paused_models": []
+}

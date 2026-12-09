@@ -169,6 +169,29 @@ Its 17 extra system rows are not LLM answers. Families differ; document model-si
 rationale and unknown proprietary sizes honestly in the final report. These are
 recorded IDs/results, not a fresh model availability check.
 
+### Current paired prompt comparison (36 matched Q&A prompts)
+
+The current zero-shot and few-shot review sheets share Q1–Q36: 32 grounded questions
+with retrieved rows and four direct out-of-scope probes with empty graph rows. All
+three models completed all 36 calls in both styles using paired questions and context.
+Means below use those same 36 calls. Correctness and faithfulness remain pending the
+assigned human ratings.
+
+| Model | Prompt style | Complete | Mean latency | Mean input tokens | Mean output tokens |
+|---|---|---:|---:|---:|---:|
+| Groq (`openai/gpt-oss-120b`) | Zero-shot | 36/36 | 1.207 s | 1,709.50 | 317.50 |
+| Gemini (`gemini-3.5-flash-lite`) | Zero-shot | 36/36 | 6.114 s | 1,728.94 | 107.44 |
+| OpenRouter (`nvidia/nemotron-3.5-lightning:free`) | Zero-shot | 36/36 | 39.399 s | 1,718.19 | 3,105.42 |
+| Groq (`openai/gpt-oss-120b`) | Few-shot | 36/36 | 1.226 s | 2,159.39 | 325.36 |
+| Gemini (`gemini-3.5-flash-lite`) | Few-shot | 36/36 | 2.274 s | 2,186.06 | 122.11 |
+| OpenRouter (`nvidia/nemotron-3.5-lightning:free`) | Few-shot | 36/36 | 25.013 s | 2,205.08 | 2,541.50 |
+
+Q33–Q36 are out-of-scope model probes with empty graph rows; score their refusal
+behavior and faithfulness manually. The app’s own fixed-refusal behavior is assessed
+separately. Q37–Q40 are prediction explanations under a separate fixed prompt; assess
+explanation fidelity separately, not as a zero-/few-shot comparison. A fifth prediction
+case (Q41) is supplementary in the zero-shot run and is outside the 40-question sheets.
+
 **Fallback is required by the assignment:** a failed/missing-key/incomplete model
 response shows only API connection error plus a direct reading of retrieved rows.
 For example, the code can display Driver: Norris; Points: 116. This is not another
@@ -361,9 +384,10 @@ Paths below are under eval/results/ unless explicitly beginning docs/.
 
 | Evidence | Location |
 |---|---|
-| Current three-model/two-style raw prompts/answers, two AI-rated sheets | llm_ten_families_2026_11_30/ |
-| Earlier before/after LLM experiments | llm_baseline_2026_11_29/, llm_partial_context_fix_2026_11_29/; historical models/prompts, not current-ten-family quality gains |
-| Original intent baseline / current seen regression / calibration | part1_baseline_2026_11_29/, part1_ten_families_final_2026_11_30/, classifiers_ten_families_2026_11_30/ |
+| Raw zero-shot/few-shot source runs (matched supported rows; few-shot direct OOS probes excluded from canonical results) | qualitative_2026_12_08/ and qualitative_few_shot_2026_12_09/ |
+| Superseded 54-question LLM run | archive/llm_ten_families_2026_11_30/; historical only |
+| Historical 14-intent LLM runs | old_14_intents/llm_baseline_2026_11_29/ and old_14_intents/llm_partial_context_fix_2026_11_29/; archived, not current-ten-family quality results |
+| Classifier evidence | old_14_intents/part1_baseline_2026_11_29/ (historical 14 labels); part1_ten_families_final_2026_11_30/, classifiers_ten_families_2026_11_30/, classifier_2026_12_08/ (ten labels) |
 | Current backend QA | part2_review_2026_12_01/ |
 | Pre-fix prompt/evidence index and first-fix verification | checkpoint_2026_12_01_96e6d9c/, part3_review_fixes_2026_12_01/ |
 | Seventeen intermediate/superseded runs, 145 files | archive/superseded_development_runs_2026_12_01.zip |
@@ -371,20 +395,20 @@ Paths below are under eval/results/ unless explicitly beginning docs/.
 | Retrieval review before / after the out-of-scope fix (26 probes, 12 controls, 8 assignment examples, 52-query audit) | retrieval_review_2026_12_09_before/, retrieval_review_2026_12_09_after/ |
 | Backend QA before / after the fix, and classifier regression after it | qa_2026_12_09_before_fix/, qa_2026_12_09_after_fix/, classifier_2026_12_09_after_fix/ |
 
-Archives retain original paths/bytes and hash manifests. All 194 checkpoint-protected
-files still match at active or archived locations. Main baselines, source ratings and
-the historical LLM before/after pair were not moved. Extract archived material into
-a separate recovery folder; never overwrite current evidence. The raw logs/prompts
-and provenance needed for later report work remain available.
+The historical 14-intent runs are grouped under old_14_intents/ without changing their
+contents. The frozen 2026-12-01 checkpoint manifest keeps the original pre-move paths;
+old_14_intents/README.md maps those paths to the archived directories. Do not use those
+results as current ten-intent metrics. Other protected evidence and raw logs remain intact.
 
 Every turn log includes message, intent/entities, template/Cypher/params, rows,
 prompt/answer/model, latency/tokens, prompt style, session and fallback status.
 Keep API failures separate from successful-response means; system refusals are
 app/gate behavior, not intrinsic LLM refusal. Literal matching flags are review
-hints, not semantic correctness/faithfulness scores. Current AI ratings are
-provisional. The adjudicated CSV formerly attached from Downloads was unavailable
-before cleanup; recover the original if needed, rather than inventing its decisions.
-The two source rater sheets remain preserved.
+hints, not semantic correctness/faithfulness scores. The zero-shot review is docs/Milestone_3_Review_Sheet.html and its PDF; the few-shot
+review is docs/Milestone_3_Review_Sheet_Few_Shot.html. Use these existing assigned
+review sheets; do not create duplicate ratings. The old 54-question comparison and
+its ratings are archived and are not current human ratings. The Section 6 report's
+LLM-comparison page remains pending the team's completed reviews.
 
 ## Review changes, 9 December 2026
 

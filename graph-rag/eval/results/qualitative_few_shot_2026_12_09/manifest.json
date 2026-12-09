@@ -1,0 +1,17 @@
+{
+  "created": "2026-12-09T11:26:45.399445+00:00",
+  "source_run": "graph-rag/eval/results/qualitative_2026_12_08",
+  "source_contexts_sha256": "d43e9b224ad3626957b30901b9e71df57d8445d17c4f042eb4d1cb2266c5ad5e",
+  "source_manifest_sha256": "b6ea0335761f0d95bb972178ea30a80a9ff7f568e734214a084abb72c2fe65af",
+  "models": [
+    "groq:openai/gpt-oss-120b",
+    "gemini:gemini-3.5-flash-lite",
+    "openrouter:nvidia/nemotron-3.5-lightning:free"
+  ],
+  "expected_questions": 40,
+  "expected_model_calls": 120,
+  "max_completion_tokens": 8192,
+  "prompt_policy": "Q1-32 and Q33-36 few-shot QA prompt; Q33-36 directly bypass app gate with no retrieved rows; Q37-40 use unchanged separate prediction prompt.",
+  "supplementary_question_41": "Excluded to match the 40-question review sheet.",
+  "credential_keys": "Provider module reads configured keys from the ignored local environment; secret values are not saved in this run."
+}

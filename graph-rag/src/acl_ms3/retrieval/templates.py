@@ -1112,7 +1112,7 @@ LIMIT $limit
 ISSUE_COMPARISON = Template(
     id="T_issue_comparison", intent="recorded_issues", required=("year_from", "year_to"),
     optional=tuple(x for x in _ISSUE_OPTIONS if x not in ("year_from", "year_to")),
-    defaults=_ISSUE_DEFAULTS,
+    defaults={k: v for k, v in _ISSUE_DEFAULTS.items() if k != "issue_families"},
     scope=_ISSUE_SCOPE + " Compares raw counts per season; exposure differs, so counts are not failure probabilities.",
     cypher=_ISSUE_ROWS + """
 WITH res, st, s ORDER BY res.positionText
