@@ -1,0 +1,52 @@
+{
+  "note": "Hand-written aliases. Targets are Milestone 2 refs (driverRef, constructorRef, circuitRef), not IDs. An alias listing several targets is ambiguous: it is narrowed by season, then the user is asked.",
+  "drivers": {
+    "checo": ["perez"],
+    "kimi": ["raikkonen"],
+    "hulk": ["hulkenberg"],
+    "schumi": ["michael_schumacher"]
+  },
+  "constructors": {
+    "redbull": ["red_bull"],
+    "red bull racing": ["red_bull"],
+    "mercedes amg": ["mercedes"],
+    "mercedes benz": ["mercedes"],
+    "mercs": ["mercedes"],
+    "scuderia ferrari": ["ferrari"],
+    "aston": ["aston_martin"],
+    "alfa": ["alfa"],
+    "haas f1 team": ["haas"],
+    "lotus": ["lotus_racing", "team_lotus", "lotus_f1"]
+  },
+  "circuits": {
+    "spa": ["spa"],
+    "spa francorchamps": ["spa"],
+    "monza": ["monza"],
+    "monaco": ["monaco"],
+    "monte carlo": ["monaco"],
+    "silverstone": ["silverstone"],
+    "suzuka": ["suzuka"],
+    "interlagos": ["interlagos"],
+    "imola": ["imola"],
+    "zandvoort": ["zandvoort"],
+    "hungaroring": ["hungaroring"],
+    "cota": ["americas"],
+    "barcelona": ["catalunya", "montjuic", "pedralbes"],
+    "catalunya": ["catalunya"],
+    "montreal": ["villeneuve"],
+    "baku": ["baku"],
+    "abu dhabi": ["yas_marina"],
+    "yas marina": ["yas_marina"],
+    "singapore": ["marina_bay"],
+    "marina bay": ["marina_bay"],
+    "qatar": ["losail"],
+    "losail": ["losail"],
+    "lusail": ["losail"],
+    "sakhir": ["bahrain"],
+    "jeddah": ["jeddah"],
+    "las vegas": ["vegas"]
+  },
+  "nationalities_with_no_drivers": ["Egyptian", "Saudi", "Greek", "Turkish", "Norwegian"],
+  "bare_words_meaning_the_team": ["ferrari", "mclaren", "williams", "brabham", "mercedes", "renault", "honda"],
+  "surnames_that_are_common_words": ["may", "will", "law", "day", "best", "hill", "page", "key", "england", "pole", "gap", "young", "white", "brown", "green", "sharp", "driver", "race", "winter", "ward", "park", "hunt", "rose", "west", "east", "north", "south"]
+}

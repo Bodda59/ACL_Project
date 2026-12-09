@@ -1,0 +1,575 @@
+{
+  "purpose": "Development review and tuning only. Known overlap with existing query tests and example phrasings. Not an independent final evaluation set.",
+  "label_review": "Expected labels authored for development; review boundaries before final evaluation.",
+  "cases": [
+    {
+      "question": "How many points did Norris score in 2023?",
+      "expected_intent": "driver_performance",
+      "source": "existing development query case",
+      "id": "DEV-001"
+    },
+    {
+      "question": "How many times did Ocon retire in 2021, and why?",
+      "expected_intent": "recorded_issues",
+      "source": "existing development query case",
+      "id": "DEV-002"
+    },
+    {
+      "question": "What is Alonso's average finish at Monaco?",
+      "expected_intent": "driver_performance",
+      "source": "existing development query case",
+      "id": "DEV-003"
+    },
+    {
+      "question": "Show Piastri's results in every race of 2023.",
+      "expected_intent": "driver_performance",
+      "source": "existing development query case",
+      "id": "DEV-004"
+    },
+    {
+      "question": "How many points did Leclerc score in each season?",
+      "expected_intent": "driver_performance",
+      "source": "existing development query case",
+      "id": "DEV-005"
+    },
+    {
+      "question": "How many points did McLaren score in 2024?",
+      "expected_intent": "constructor_performance",
+      "source": "existing development query case",
+      "id": "DEV-006"
+    },
+    {
+      "question": "How reliable was Williams between 2014 and 2021?",
+      "expected_intent": "constructor_performance",
+      "source": "existing development query case",
+      "id": "DEV-007"
+    },
+    {
+      "question": "Why did Haas cars retire in 2023?",
+      "expected_intent": "recorded_issues",
+      "source": "existing development query case",
+      "id": "DEV-008"
+    },
+    {
+      "question": "How were Red Bull's 2023 points split between its drivers?",
+      "expected_intent": "constructor_performance",
+      "source": "existing development query case",
+      "id": "DEV-009"
+    },
+    {
+      "question": "How many points did Aston Martin score each season from 2021 to 2024?",
+      "expected_intent": "constructor_performance",
+      "source": "existing development query case",
+      "id": "DEV-010"
+    },
+    {
+      "question": "Who finished ahead more often, Norris or Ricciardo at McLaren?",
+      "expected_intent": "head_to_head",
+      "source": "existing development query case",
+      "id": "DEV-011"
+    },
+    {
+      "question": "Compare Ayrton Senna's and Prost's career wins and podiums.",
+      "expected_intent": "head_to_head",
+      "source": "existing development query case",
+      "id": "DEV-012"
+    },
+    {
+      "question": "Who started ahead more often in 2023, Russell or Lewis Hamilton?",
+      "expected_intent": "head_to_head",
+      "source": "existing development query case",
+      "id": "DEV-013"
+    },
+    {
+      "question": "Compare Ferrari and Mercedes points in 2022.",
+      "expected_intent": "head_to_head",
+      "source": "existing development query case",
+      "id": "DEV-014"
+    },
+    {
+      "question": "Who won the 2019 German Grand Prix?",
+      "expected_intent": "race_circuit_facts",
+      "source": "existing development query case",
+      "id": "DEV-015"
+    },
+    {
+      "question": "Where did Albon finish at the 2020 Tuscan Grand Prix?",
+      "expected_intent": "race_circuit_facts",
+      "source": "existing development query case",
+      "id": "DEV-016"
+    },
+    {
+      "question": "How did Ferrari's drivers finish at the 2022 Monaco Grand Prix?",
+      "expected_intent": "race_circuit_facts",
+      "source": "existing development query case",
+      "id": "DEV-017"
+    },
+    {
+      "question": "Who retired from the 2022 Bahrain Grand Prix, and why?",
+      "expected_intent": "recorded_issues",
+      "source": "existing development query case",
+      "id": "DEV-018"
+    },
+    {
+      "question": "Who set the fastest lap at the 2019 Italian Grand Prix?",
+      "expected_intent": "race_circuit_facts",
+      "source": "existing development query case",
+      "id": "DEV-019"
+    },
+    {
+      "question": "When was the 2019 German Grand Prix held, and which round was it?",
+      "expected_intent": "race_circuit_facts",
+      "source": "existing development query case",
+      "id": "DEV-020"
+    },
+    {
+      "question": "Where is Suzuka?",
+      "expected_intent": "race_circuit_facts",
+      "source": "existing development query case",
+      "id": "DEV-021"
+    },
+    {
+      "question": "How many races were held at Monza between 2010 and 2020?",
+      "expected_intent": "race_circuit_facts",
+      "source": "existing development query case",
+      "id": "DEV-022"
+    },
+    {
+      "question": "Which circuits are in Italy?",
+      "expected_intent": "race_circuit_facts",
+      "source": "existing development query case",
+      "id": "DEV-023"
+    },
+    {
+      "question": "Who won at Interlagos each year since 2015?",
+      "expected_intent": "race_circuit_facts",
+      "source": "existing development query case",
+      "id": "DEV-024"
+    },
+    {
+      "question": "Who took pole for the 2023 Japanese Grand Prix?",
+      "expected_intent": "qualifying_grid",
+      "source": "existing development query case",
+      "id": "DEV-025"
+    },
+    {
+      "question": "What were Leclerc's qualifying times at the 2019 Italian Grand Prix?",
+      "expected_intent": "qualifying_grid",
+      "source": "existing development query case",
+      "id": "DEV-026"
+    },
+    {
+      "question": "How many poles did Max Verstappen get in 2023?",
+      "expected_intent": "qualifying_grid",
+      "source": "existing development query case",
+      "id": "DEV-027"
+    },
+    {
+      "question": "How many times did Hulkenberg reach Q3 in 2023?",
+      "expected_intent": "qualifying_grid",
+      "source": "existing development query case",
+      "id": "DEV-028"
+    },
+    {
+      "question": "Which driver gained the most places from the grid at Monza in 2021?",
+      "expected_intent": "qualifying_grid",
+      "source": "existing development query case",
+      "id": "DEV-029"
+    },
+    {
+      "question": "How many places did Perez gain at the 2022 Saudi Arabian Grand Prix?",
+      "expected_intent": "qualifying_grid",
+      "source": "existing development query case",
+      "id": "DEV-030"
+    },
+    {
+      "question": "What was the fastest pit stop at the 2023 Qatar Grand Prix?",
+      "expected_intent": "pit_stops",
+      "source": "existing development query case",
+      "id": "DEV-031"
+    },
+    {
+      "question": "How many stops did each driver make at the 2021 Hungarian Grand Prix?",
+      "expected_intent": "pit_stops",
+      "source": "existing development query case",
+      "id": "DEV-032"
+    },
+    {
+      "question": "What was the average number of stops at the 2022 Spanish Grand Prix?",
+      "expected_intent": "pit_stops",
+      "source": "existing development query case",
+      "id": "DEV-033"
+    },
+    {
+      "question": "When did Lewis Hamilton pit at the 2021 Abu Dhabi Grand Prix?",
+      "expected_intent": "pit_stops",
+      "source": "existing development query case",
+      "id": "DEV-034"
+    },
+    {
+      "question": "How many pit stops did Alonso make in 2023?",
+      "expected_intent": "pit_stops",
+      "source": "existing development query case",
+      "id": "DEV-035"
+    },
+    {
+      "question": "How quick were Red Bull's pit stops at the 2023 Qatar Grand Prix?",
+      "expected_intent": "pit_stops",
+      "source": "existing development query case",
+      "id": "DEV-036"
+    },
+    {
+      "question": "List the 2021 races in order.",
+      "expected_intent": "season_overview",
+      "source": "existing development query case",
+      "id": "DEV-037"
+    },
+    {
+      "question": "What was round 5 of the 2021 season?",
+      "expected_intent": "season_overview",
+      "source": "existing development query case",
+      "id": "DEV-038"
+    },
+    {
+      "question": "Who scored the most Grand Prix points in 2016?",
+      "expected_intent": "season_overview",
+      "source": "existing development query case",
+      "id": "DEV-039"
+    },
+    {
+      "question": "Which team scored the most points in 2019?",
+      "expected_intent": "season_overview",
+      "source": "existing development query case",
+      "id": "DEV-040"
+    },
+    {
+      "question": "Who won each race in 2012?",
+      "expected_intent": "season_overview",
+      "source": "existing development query case",
+      "id": "DEV-041"
+    },
+    {
+      "question": "Which teams competed in 2010?",
+      "expected_intent": "season_overview",
+      "source": "existing development query case",
+      "id": "DEV-042"
+    },
+    {
+      "question": "Which drivers changed teams between 2020 and 2021?",
+      "expected_intent": "season_overview",
+      "source": "existing development query case",
+      "id": "DEV-043"
+    },
+    {
+      "question": "What is Hamilton's nationality in 2020?",
+      "expected_intent": "driver_performance",
+      "source": "existing development query case",
+      "id": "DEV-044"
+    },
+    {
+      "question": "What is Alonso's nationality?",
+      "expected_intent": "driver_performance",
+      "source": "existing development query case",
+      "id": "DEV-045"
+    },
+    {
+      "question": "Which teams did Perez drive for?",
+      "expected_intent": "driver_performance",
+      "source": "existing development query case",
+      "id": "DEV-046"
+    },
+    {
+      "question": "When did Raikkonen make his debut and when was his last race?",
+      "expected_intent": "driver_performance",
+      "source": "existing development query case",
+      "id": "DEV-047"
+    },
+    {
+      "question": "Which drivers are Finnish?",
+      "expected_intent": "driver_performance",
+      "source": "existing development query case",
+      "id": "DEV-048"
+    },
+    {
+      "question": "Which drivers were born in 1997?",
+      "expected_intent": "driver_performance",
+      "source": "existing development query case",
+      "id": "DEV-049"
+    },
+    {
+      "question": "What nationality is Ferrari?",
+      "expected_intent": "constructor_performance",
+      "source": "existing development query case",
+      "id": "DEV-050"
+    },
+    {
+      "question": "Which constructors are Italian?",
+      "expected_intent": "constructor_performance",
+      "source": "existing development query case",
+      "id": "DEV-051"
+    },
+    {
+      "question": "Who drove for Red Bull in 2019?",
+      "expected_intent": "constructor_performance",
+      "source": "existing development query case",
+      "id": "DEV-052"
+    },
+    {
+      "question": "Which drivers raced for both Ferrari and McLaren?",
+      "expected_intent": "constructor_performance",
+      "source": "existing development query case",
+      "id": "DEV-053"
+    },
+    {
+      "question": "Who has the most wins in F1 history?",
+      "expected_intent": "driver_performance",
+      "source": "existing development query case",
+      "id": "DEV-054"
+    },
+    {
+      "question": "Who has the most pole positions?",
+      "expected_intent": "driver_performance",
+      "source": "existing development query case",
+      "id": "DEV-055"
+    },
+    {
+      "question": "Who has won the most races at Monaco?",
+      "expected_intent": "driver_performance",
+      "source": "existing development query case",
+      "id": "DEV-056"
+    },
+    {
+      "question": "Which team has the most wins?",
+      "expected_intent": "constructor_performance",
+      "source": "existing development query case",
+      "id": "DEV-057"
+    },
+    {
+      "question": "Who scored the most points between 2014 and 2020?",
+      "expected_intent": "driver_performance",
+      "source": "existing development query case",
+      "id": "DEV-058"
+    },
+    {
+      "question": "How many races are in the database?",
+      "expected_intent": "out_of_scope",
+      "source": "retired metadata capability; negative development regression",
+      "id": "DEV-059"
+    },
+    {
+      "question": "Which seasons does the database cover?",
+      "expected_intent": "out_of_scope",
+      "source": "retired metadata capability; negative development regression",
+      "id": "DEV-060"
+    },
+    {
+      "question": "From which year is pit stop data available?",
+      "expected_intent": "out_of_scope",
+      "source": "retired metadata capability; negative development regression",
+      "id": "DEV-061"
+    },
+    {
+      "question": "Which status descriptions mention the gearbox?",
+      "expected_intent": "out_of_scope",
+      "source": "retired metadata capability; negative development regression",
+      "id": "DEV-062"
+    },
+    {
+      "question": "Predict Norris at the 2024 Miami Grand Prix from P3.",
+      "expected_intent": "podium_prediction",
+      "source": "development boundary/paraphrase",
+      "id": "DEV-063"
+    },
+    {
+      "question": "What are Leclerc's chances of reaching the podium at Monaco in 2024?",
+      "expected_intent": "podium_prediction",
+      "source": "development boundary/paraphrase",
+      "id": "DEV-064"
+    },
+    {
+      "question": "Will Alonso finish in the top three at the 2023 Dutch Grand Prix?",
+      "expected_intent": "podium_prediction",
+      "source": "development boundary/paraphrase",
+      "id": "DEV-065"
+    },
+    {
+      "question": "Forecast a podium for Hamilton at the 2024 British Grand Prix.",
+      "expected_intent": "podium_prediction",
+      "source": "development boundary/paraphrase",
+      "id": "DEV-066"
+    },
+    {
+      "question": "Who won the 2023 Austrian sprint?",
+      "expected_intent": "out_of_scope",
+      "source": "development boundary/paraphrase",
+      "id": "DEV-067"
+    },
+    {
+      "question": "What is the weather in Monaco?",
+      "expected_intent": "out_of_scope",
+      "source": "development boundary/paraphrase",
+      "id": "DEV-068"
+    },
+    {
+      "question": "What were the official 1988 drivers standings?",
+      "expected_intent": "out_of_scope",
+      "source": "development boundary/paraphrase",
+      "id": "DEV-069"
+    },
+    {
+      "question": "Which tyres did Norris use at the 2023 British Grand Prix?",
+      "expected_intent": "out_of_scope",
+      "source": "development boundary/paraphrase",
+      "id": "DEV-070"
+    },
+    {
+      "question": "Who won the Champions League?",
+      "expected_intent": "out_of_scope",
+      "source": "development boundary/paraphrase",
+      "id": "DEV-071"
+    },
+    {
+      "question": "Give me a cake recipe.",
+      "expected_intent": "out_of_scope",
+      "source": "development boundary/paraphrase",
+      "id": "DEV-072"
+    },
+    {
+      "question": "Total the Grand Prix points Leclerc earned in 2022.",
+      "expected_intent": "driver_performance",
+      "source": "development boundary/paraphrase",
+      "id": "DEV-073"
+    },
+    {
+      "question": "Count Norris's top-three finishes during 2023.",
+      "expected_intent": "driver_performance",
+      "source": "development boundary/paraphrase",
+      "id": "DEV-074"
+    },
+    {
+      "question": "Give Ferrari's Grand Prix points total for 2022.",
+      "expected_intent": "constructor_performance",
+      "source": "development boundary/paraphrase",
+      "id": "DEV-075"
+    },
+    {
+      "question": "Break down Mercedes' points by driver in 2020.",
+      "expected_intent": "constructor_performance",
+      "source": "development boundary/paraphrase",
+      "id": "DEV-076"
+    },
+    {
+      "question": "Compare Lewis Hamilton and Bottas on qualifying positions in 2020.",
+      "expected_intent": "head_to_head",
+      "source": "development boundary/paraphrase",
+      "id": "DEV-077"
+    },
+    {
+      "question": "Compare Fernando Alonso's career results with Sebastian Vettel.",
+      "expected_intent": "head_to_head",
+      "source": "development boundary/paraphrase",
+      "id": "DEV-078"
+    },
+    {
+      "question": "How many places did Norris gain at the 2021 Italian Grand Prix?",
+      "expected_intent": "qualifying_grid",
+      "source": "development boundary/paraphrase",
+      "id": "DEV-079"
+    },
+    {
+      "question": "Who made up the most positions at the 2020 Turkish Grand Prix?",
+      "expected_intent": "qualifying_grid",
+      "source": "development boundary/paraphrase",
+      "id": "DEV-080"
+    },
+    {
+      "question": "How many stops did each driver make at the 2023 Qatar Grand Prix?",
+      "expected_intent": "pit_stops",
+      "source": "development boundary/paraphrase",
+      "id": "DEV-081"
+    },
+    {
+      "question": "What was the average number of stops at the 2023 Qatar Grand Prix?",
+      "expected_intent": "pit_stops",
+      "source": "development boundary/paraphrase",
+      "id": "DEV-082"
+    },
+    {
+      "question": "List the races in order for the 2022 season.",
+      "expected_intent": "season_overview",
+      "source": "development boundary/paraphrase",
+      "id": "DEV-083"
+    },
+    {
+      "question": "Show the winners of every race in 2021.",
+      "expected_intent": "season_overview",
+      "source": "development boundary/paraphrase",
+      "id": "DEV-084"
+    },
+    {
+      "question": "Which drivers were born in 1985?",
+      "expected_intent": "driver_performance",
+      "source": "development boundary/paraphrase",
+      "id": "DEV-085"
+    },
+    {
+      "question": "What is the driver code of Sergio Perez?",
+      "expected_intent": "driver_performance",
+      "source": "development boundary/paraphrase",
+      "id": "DEV-086"
+    },
+    {
+      "question": "From which year is qualifying data available?",
+      "expected_intent": "out_of_scope",
+      "source": "retired metadata capability; negative development regression",
+      "id": "DEV-087"
+    },
+    {
+      "question": "Which status descriptions mention engine?",
+      "expected_intent": "out_of_scope",
+      "source": "retired metadata capability; negative development regression",
+      "id": "DEV-088"
+    },
+    {
+      "question": "Tell me something about Formula 1.",
+      "expected_intent": null,
+      "source": "unclear supported-domain wording; clarification expected",
+      "id": "DEV-089"
+    },
+    {
+      "question": "How did things go in that race?",
+      "expected_intent": null,
+      "source": "unclear supported-domain wording; clarification expected",
+      "id": "DEV-090"
+    },
+    {
+      "id": "DEV-ISSUE-1",
+      "question": "What issue was recorded for Gasly at Monza in 2021?",
+      "expected_intent": "recorded_issues",
+      "question_type": "event_issue",
+      "source": "ten-family development extension, not unseen evaluation"
+    },
+    {
+      "id": "DEV-ISSUE-2",
+      "question": "What were the most common recorded issues for Ferrari in 2022?",
+      "expected_intent": "recorded_issues",
+      "question_type": "issue_frequency",
+      "source": "ten-family development extension, not unseen evaluation"
+    },
+    {
+      "id": "DEV-ISSUE-3",
+      "question": "Which races had Engine issues for Lewis Hamilton?",
+      "expected_intent": "recorded_issues",
+      "question_type": "affected_events",
+      "source": "ten-family development extension, not unseen evaluation"
+    },
+    {
+      "id": "DEV-ISSUE-4",
+      "question": "Compare Ferrari recorded issues between 2022 and 2023.",
+      "expected_intent": "recorded_issues",
+      "question_type": "season_comparison",
+      "source": "ten-family development extension, not unseen evaluation"
+    }
+  ],
+  "taxonomy_update": "Ten families approved by Youssef; issue questions moved to recorded_issues. Current known development/regression wording, not unseen accuracy. Historical snapshots preserved."
+}

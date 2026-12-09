@@ -1,0 +1,26 @@
+{
+  "model": "BAAI/bge-small-en-v1.5",
+  "minimum_score": 0.77,
+  "minimum_margin": 0.015,
+  "purpose": "Current ten-family development calibration on 94 seen questions; thresholds retained, model weights unchanged.",
+  "selection_objective": "Minimize 3 * wrong accepted labels + missed labels on the development cases.",
+  "development_cases_sha256": "7a5bc640bee2d8b652d6f5e16a10e62bb05cba8f367366540e50788c65d4036a",
+  "calibration_report": "eval/results/classifiers_ten_families_2026_11_30/calibration.json",
+  "development_result": {
+    "correct": 88,
+    "wrong_label": 0,
+    "clarify_instead_of_label": 6
+  },
+  "intent_labels": [
+    "driver_performance",
+    "constructor_performance",
+    "head_to_head",
+    "race_circuit_facts",
+    "qualifying_grid",
+    "pit_stops",
+    "season_overview",
+    "recorded_issues",
+    "podium_prediction",
+    "out_of_scope"
+  ]
+}

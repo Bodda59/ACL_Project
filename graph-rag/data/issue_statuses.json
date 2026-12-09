@@ -1,0 +1,839 @@
+{
+  "purpose": "Recorded label groups; not verified causes. Outcomes remain separate. Source: graph-only groundwork 30 November 2026.",
+  "statuses": [
+    {
+      "status": "Finished",
+      "group": "classified_finish",
+      "ambiguous": false,
+      "mechanical_family": null
+    },
+    {
+      "status": "+1 Lap",
+      "group": "classified_finish",
+      "ambiguous": false,
+      "mechanical_family": null
+    },
+    {
+      "status": "Engine",
+      "group": "mechanical",
+      "ambiguous": false,
+      "mechanical_family": "engine_and_fuel"
+    },
+    {
+      "status": "+2 Laps",
+      "group": "classified_finish",
+      "ambiguous": false,
+      "mechanical_family": null
+    },
+    {
+      "status": "Accident",
+      "group": "accident_collision",
+      "ambiguous": false,
+      "mechanical_family": null
+    },
+    {
+      "status": "Did not qualify",
+      "group": "did_not_start_or_qualify_or_withdrawn",
+      "ambiguous": false,
+      "mechanical_family": null
+    },
+    {
+      "status": "Collision",
+      "group": "accident_collision",
+      "ambiguous": false,
+      "mechanical_family": null
+    },
+    {
+      "status": "Gearbox",
+      "group": "mechanical",
+      "ambiguous": false,
+      "mechanical_family": "gearbox_and_driveline"
+    },
+    {
+      "status": "Spun off",
+      "group": "accident_collision",
+      "ambiguous": true,
+      "mechanical_family": null
+    },
+    {
+      "status": "+3 Laps",
+      "group": "classified_finish",
+      "ambiguous": false,
+      "mechanical_family": null
+    },
+    {
+      "status": "Suspension",
+      "group": "mechanical",
+      "ambiguous": false,
+      "mechanical_family": "running_gear_and_controls"
+    },
+    {
+      "status": "+4 Laps",
+      "group": "classified_finish",
+      "ambiguous": false,
+      "mechanical_family": null
+    },
+    {
+      "status": "Did not prequalify",
+      "group": "did_not_start_or_qualify_or_withdrawn",
+      "ambiguous": false,
+      "mechanical_family": null
+    },
+    {
+      "status": "Transmission",
+      "group": "mechanical",
+      "ambiguous": false,
+      "mechanical_family": "gearbox_and_driveline"
+    },
+    {
+      "status": "Electrical",
+      "group": "mechanical",
+      "ambiguous": false,
+      "mechanical_family": "electrical_and_energy"
+    },
+    {
+      "status": "Brakes",
+      "group": "mechanical",
+      "ambiguous": false,
+      "mechanical_family": "running_gear_and_controls"
+    },
+    {
+      "status": "Withdrew",
+      "group": "did_not_start_or_qualify_or_withdrawn",
+      "ambiguous": false,
+      "mechanical_family": null
+    },
+    {
+      "status": "+5 Laps",
+      "group": "classified_finish",
+      "ambiguous": false,
+      "mechanical_family": null
+    },
+    {
+      "status": "Clutch",
+      "group": "mechanical",
+      "ambiguous": false,
+      "mechanical_family": "gearbox_and_driveline"
+    },
+    {
+      "status": "Not classified",
+      "group": "other_or_ambiguous",
+      "ambiguous": true,
+      "mechanical_family": null
+    },
+    {
+      "status": "Fuel system",
+      "group": "mechanical",
+      "ambiguous": false,
+      "mechanical_family": "engine_and_fuel"
+    },
+    {
+      "status": "+6 Laps",
+      "group": "classified_finish",
+      "ambiguous": false,
+      "mechanical_family": null
+    },
+    {
+      "status": "Disqualified",
+      "group": "other_or_ambiguous",
+      "ambiguous": true,
+      "mechanical_family": null
+    },
+    {
+      "status": "Turbo",
+      "group": "mechanical",
+      "ambiguous": false,
+      "mechanical_family": "engine_and_fuel"
+    },
+    {
+      "status": "Hydraulics",
+      "group": "mechanical",
+      "ambiguous": false,
+      "mechanical_family": "running_gear_and_controls"
+    },
+    {
+      "status": "Overheating",
+      "group": "mechanical",
+      "ambiguous": false,
+      "mechanical_family": "lubrication_and_cooling"
+    },
+    {
+      "status": "Ignition",
+      "group": "mechanical",
+      "ambiguous": false,
+      "mechanical_family": "electrical_and_energy"
+    },
+    {
+      "status": "Oil leak",
+      "group": "mechanical",
+      "ambiguous": false,
+      "mechanical_family": "lubrication_and_cooling"
+    },
+    {
+      "status": "Throttle",
+      "group": "mechanical",
+      "ambiguous": false,
+      "mechanical_family": "engine_and_fuel"
+    },
+    {
+      "status": "Retired",
+      "group": "other_or_ambiguous",
+      "ambiguous": true,
+      "mechanical_family": null
+    },
+    {
+      "status": "+7 Laps",
+      "group": "classified_finish",
+      "ambiguous": false,
+      "mechanical_family": null
+    },
+    {
+      "status": "Out of fuel",
+      "group": "other_or_ambiguous",
+      "ambiguous": true,
+      "mechanical_family": null
+    },
+    {
+      "status": "Halfshaft",
+      "group": "mechanical",
+      "ambiguous": false,
+      "mechanical_family": "gearbox_and_driveline"
+    },
+    {
+      "status": "Wheel",
+      "group": "other_or_ambiguous",
+      "ambiguous": true,
+      "mechanical_family": null
+    },
+    {
+      "status": "Oil pressure",
+      "group": "mechanical",
+      "ambiguous": false,
+      "mechanical_family": "lubrication_and_cooling"
+    },
+    {
+      "status": "Fuel pump",
+      "group": "mechanical",
+      "ambiguous": false,
+      "mechanical_family": "engine_and_fuel"
+    },
+    {
+      "status": "Differential",
+      "group": "mechanical",
+      "ambiguous": false,
+      "mechanical_family": "gearbox_and_driveline"
+    },
+    {
+      "status": "Collision damage",
+      "group": "accident_collision",
+      "ambiguous": false,
+      "mechanical_family": null
+    },
+    {
+      "status": "Tyre",
+      "group": "other_or_ambiguous",
+      "ambiguous": true,
+      "mechanical_family": null
+    },
+    {
+      "status": "Handling",
+      "group": "other_or_ambiguous",
+      "ambiguous": true,
+      "mechanical_family": null
+    },
+    {
+      "status": "+8 Laps",
+      "group": "classified_finish",
+      "ambiguous": false,
+      "mechanical_family": null
+    },
+    {
+      "status": "Fuel leak",
+      "group": "mechanical",
+      "ambiguous": false,
+      "mechanical_family": "engine_and_fuel"
+    },
+    {
+      "status": "Steering",
+      "group": "mechanical",
+      "ambiguous": false,
+      "mechanical_family": "running_gear_and_controls"
+    },
+    {
+      "status": "Radiator",
+      "group": "mechanical",
+      "ambiguous": false,
+      "mechanical_family": "lubrication_and_cooling"
+    },
+    {
+      "status": "Power Unit",
+      "group": "mechanical",
+      "ambiguous": false,
+      "mechanical_family": "engine_and_fuel"
+    },
+    {
+      "status": "Puncture",
+      "group": "other_or_ambiguous",
+      "ambiguous": true,
+      "mechanical_family": null
+    },
+    {
+      "status": "+9 Laps",
+      "group": "classified_finish",
+      "ambiguous": false,
+      "mechanical_family": null
+    },
+    {
+      "status": "Wheel bearing",
+      "group": "mechanical",
+      "ambiguous": false,
+      "mechanical_family": "running_gear_and_controls"
+    },
+    {
+      "status": "Injection",
+      "group": "mechanical",
+      "ambiguous": false,
+      "mechanical_family": "engine_and_fuel"
+    },
+    {
+      "status": "Fuel pressure",
+      "group": "mechanical",
+      "ambiguous": false,
+      "mechanical_family": "engine_and_fuel"
+    },
+    {
+      "status": "+10 Laps",
+      "group": "classified_finish",
+      "ambiguous": false,
+      "mechanical_family": null
+    },
+    {
+      "status": "Water leak",
+      "group": "mechanical",
+      "ambiguous": false,
+      "mechanical_family": "lubrication_and_cooling"
+    },
+    {
+      "status": "Alternator",
+      "group": "mechanical",
+      "ambiguous": false,
+      "mechanical_family": "electrical_and_energy"
+    },
+    {
+      "status": "Physical",
+      "group": "other_or_ambiguous",
+      "ambiguous": true,
+      "mechanical_family": null
+    },
+    {
+      "status": "Exhaust",
+      "group": "mechanical",
+      "ambiguous": false,
+      "mechanical_family": "engine_and_fuel"
+    },
+    {
+      "status": "Chassis",
+      "group": "other_or_ambiguous",
+      "ambiguous": true,
+      "mechanical_family": null
+    },
+    {
+      "status": "Mechanical",
+      "group": "mechanical",
+      "ambiguous": false,
+      "mechanical_family": "unspecified_mechanical"
+    },
+    {
+      "status": "Magneto",
+      "group": "mechanical",
+      "ambiguous": false,
+      "mechanical_family": "electrical_and_energy"
+    },
+    {
+      "status": "Driveshaft",
+      "group": "mechanical",
+      "ambiguous": false,
+      "mechanical_family": "gearbox_and_driveline"
+    },
+    {
+      "status": "Axle",
+      "group": "mechanical",
+      "ambiguous": false,
+      "mechanical_family": "gearbox_and_driveline"
+    },
+    {
+      "status": "Heat shield fire",
+      "group": "other_or_ambiguous",
+      "ambiguous": true,
+      "mechanical_family": null
+    },
+    {
+      "status": "+11 Laps",
+      "group": "classified_finish",
+      "ambiguous": false,
+      "mechanical_family": null
+    },
+    {
+      "status": "Battery",
+      "group": "mechanical",
+      "ambiguous": false,
+      "mechanical_family": "electrical_and_energy"
+    },
+    {
+      "status": "Power loss",
+      "group": "other_or_ambiguous",
+      "ambiguous": true,
+      "mechanical_family": null
+    },
+    {
+      "status": "Distributor",
+      "group": "mechanical",
+      "ambiguous": false,
+      "mechanical_family": "electrical_and_energy"
+    },
+    {
+      "status": "Oil pump",
+      "group": "mechanical",
+      "ambiguous": false,
+      "mechanical_family": "lubrication_and_cooling"
+    },
+    {
+      "status": "+13 Laps",
+      "group": "classified_finish",
+      "ambiguous": false,
+      "mechanical_family": null
+    },
+    {
+      "status": "Injury",
+      "group": "other_or_ambiguous",
+      "ambiguous": true,
+      "mechanical_family": null
+    },
+    {
+      "status": "+12 Laps",
+      "group": "classified_finish",
+      "ambiguous": false,
+      "mechanical_family": null
+    },
+    {
+      "status": "+14 Laps",
+      "group": "classified_finish",
+      "ambiguous": false,
+      "mechanical_family": null
+    },
+    {
+      "status": "Oil pipe",
+      "group": "mechanical",
+      "ambiguous": false,
+      "mechanical_family": "lubrication_and_cooling"
+    },
+    {
+      "status": "Broken wing",
+      "group": "other_or_ambiguous",
+      "ambiguous": true,
+      "mechanical_family": null
+    },
+    {
+      "status": "Electronics",
+      "group": "mechanical",
+      "ambiguous": false,
+      "mechanical_family": "electrical_and_energy"
+    },
+    {
+      "status": "Driver unwell",
+      "group": "other_or_ambiguous",
+      "ambiguous": true,
+      "mechanical_family": null
+    },
+    {
+      "status": "Rear wing",
+      "group": "other_or_ambiguous",
+      "ambiguous": true,
+      "mechanical_family": null
+    },
+    {
+      "status": "Vibrations",
+      "group": "other_or_ambiguous",
+      "ambiguous": true,
+      "mechanical_family": null
+    },
+    {
+      "status": "+15 Laps",
+      "group": "classified_finish",
+      "ambiguous": false,
+      "mechanical_family": null
+    },
+    {
+      "status": "107% Rule",
+      "group": "did_not_start_or_qualify_or_withdrawn",
+      "ambiguous": false,
+      "mechanical_family": null
+    },
+    {
+      "status": "Water pressure",
+      "group": "mechanical",
+      "ambiguous": false,
+      "mechanical_family": "lubrication_and_cooling"
+    },
+    {
+      "status": "Wheel nut",
+      "group": "other_or_ambiguous",
+      "ambiguous": true,
+      "mechanical_family": null
+    },
+    {
+      "status": "Excluded",
+      "group": "other_or_ambiguous",
+      "ambiguous": true,
+      "mechanical_family": null
+    },
+    {
+      "status": "+16 Laps",
+      "group": "classified_finish",
+      "ambiguous": false,
+      "mechanical_family": null
+    },
+    {
+      "status": "+17 Laps",
+      "group": "classified_finish",
+      "ambiguous": false,
+      "mechanical_family": null
+    },
+    {
+      "status": "Injured",
+      "group": "other_or_ambiguous",
+      "ambiguous": true,
+      "mechanical_family": null
+    },
+    {
+      "status": "Water pump",
+      "group": "mechanical",
+      "ambiguous": false,
+      "mechanical_family": "lubrication_and_cooling"
+    },
+    {
+      "status": "ERS",
+      "group": "mechanical",
+      "ambiguous": false,
+      "mechanical_family": "electrical_and_energy"
+    },
+    {
+      "status": "Front wing",
+      "group": "other_or_ambiguous",
+      "ambiguous": true,
+      "mechanical_family": null
+    },
+    {
+      "status": "Supercharger",
+      "group": "mechanical",
+      "ambiguous": false,
+      "mechanical_family": "engine_and_fuel"
+    },
+    {
+      "status": "Technical",
+      "group": "other_or_ambiguous",
+      "ambiguous": true,
+      "mechanical_family": null
+    },
+    {
+      "status": "+18 Laps",
+      "group": "classified_finish",
+      "ambiguous": false,
+      "mechanical_family": null
+    },
+    {
+      "status": "+19 Laps",
+      "group": "classified_finish",
+      "ambiguous": false,
+      "mechanical_family": null
+    },
+    {
+      "status": "+22 Laps",
+      "group": "classified_finish",
+      "ambiguous": false,
+      "mechanical_family": null
+    },
+    {
+      "status": "+24 Laps",
+      "group": "classified_finish",
+      "ambiguous": false,
+      "mechanical_family": null
+    },
+    {
+      "status": "Fuel",
+      "group": "other_or_ambiguous",
+      "ambiguous": true,
+      "mechanical_family": null
+    },
+    {
+      "status": "Pneumatics",
+      "group": "mechanical",
+      "ambiguous": false,
+      "mechanical_family": "running_gear_and_controls"
+    },
+    {
+      "status": "Undertray",
+      "group": "other_or_ambiguous",
+      "ambiguous": true,
+      "mechanical_family": null
+    },
+    {
+      "status": "+25 Laps",
+      "group": "classified_finish",
+      "ambiguous": false,
+      "mechanical_family": null
+    },
+    {
+      "status": "Fatal accident",
+      "group": "accident_collision",
+      "ambiguous": false,
+      "mechanical_family": null
+    },
+    {
+      "status": "Fire",
+      "group": "other_or_ambiguous",
+      "ambiguous": true,
+      "mechanical_family": null
+    },
+    {
+      "status": "Fuel pipe",
+      "group": "mechanical",
+      "ambiguous": false,
+      "mechanical_family": "engine_and_fuel"
+    },
+    {
+      "status": "Illness",
+      "group": "other_or_ambiguous",
+      "ambiguous": true,
+      "mechanical_family": null
+    },
+    {
+      "status": "Spark plugs",
+      "group": "mechanical",
+      "ambiguous": false,
+      "mechanical_family": "electrical_and_energy"
+    },
+    {
+      "status": "Water pipe",
+      "group": "mechanical",
+      "ambiguous": false,
+      "mechanical_family": "lubrication_and_cooling"
+    },
+    {
+      "status": "Wheel rim",
+      "group": "other_or_ambiguous",
+      "ambiguous": true,
+      "mechanical_family": null
+    },
+    {
+      "status": "Damage",
+      "group": "other_or_ambiguous",
+      "ambiguous": true,
+      "mechanical_family": null
+    },
+    {
+      "status": "Drivetrain",
+      "group": "mechanical",
+      "ambiguous": false,
+      "mechanical_family": "gearbox_and_driveline"
+    },
+    {
+      "status": "Fuel rig",
+      "group": "other_or_ambiguous",
+      "ambiguous": true,
+      "mechanical_family": null
+    },
+    {
+      "status": "Oil line",
+      "group": "mechanical",
+      "ambiguous": false,
+      "mechanical_family": "lubrication_and_cooling"
+    },
+    {
+      "status": "Safety",
+      "group": "other_or_ambiguous",
+      "ambiguous": true,
+      "mechanical_family": null
+    },
+    {
+      "status": "Safety concerns",
+      "group": "other_or_ambiguous",
+      "ambiguous": true,
+      "mechanical_family": null
+    },
+    {
+      "status": "Stalled",
+      "group": "other_or_ambiguous",
+      "ambiguous": true,
+      "mechanical_family": null
+    },
+    {
+      "status": "Track rod",
+      "group": "mechanical",
+      "ambiguous": false,
+      "mechanical_family": "running_gear_and_controls"
+    },
+    {
+      "status": "+20 Laps",
+      "group": "classified_finish",
+      "ambiguous": false,
+      "mechanical_family": null
+    },
+    {
+      "status": "+21 Laps",
+      "group": "classified_finish",
+      "ambiguous": false,
+      "mechanical_family": null
+    },
+    {
+      "status": "+23 Laps",
+      "group": "classified_finish",
+      "ambiguous": false,
+      "mechanical_family": null
+    },
+    {
+      "status": "+26 Laps",
+      "group": "classified_finish",
+      "ambiguous": false,
+      "mechanical_family": null
+    },
+    {
+      "status": "+29 Laps",
+      "group": "classified_finish",
+      "ambiguous": false,
+      "mechanical_family": null
+    },
+    {
+      "status": "+30 Laps",
+      "group": "classified_finish",
+      "ambiguous": false,
+      "mechanical_family": null
+    },
+    {
+      "status": "+42 Laps",
+      "group": "classified_finish",
+      "ambiguous": false,
+      "mechanical_family": null
+    },
+    {
+      "status": "+44 Laps",
+      "group": "classified_finish",
+      "ambiguous": false,
+      "mechanical_family": null
+    },
+    {
+      "status": "+46 Laps",
+      "group": "classified_finish",
+      "ambiguous": false,
+      "mechanical_family": null
+    },
+    {
+      "status": "Brake duct",
+      "group": "other_or_ambiguous",
+      "ambiguous": true,
+      "mechanical_family": null
+    },
+    {
+      "status": "CV joint",
+      "group": "mechanical",
+      "ambiguous": false,
+      "mechanical_family": "gearbox_and_driveline"
+    },
+    {
+      "status": "Cooling system",
+      "group": "mechanical",
+      "ambiguous": false,
+      "mechanical_family": "lubrication_and_cooling"
+    },
+    {
+      "status": "Crankshaft",
+      "group": "mechanical",
+      "ambiguous": false,
+      "mechanical_family": "engine_and_fuel"
+    },
+    {
+      "status": "Debris",
+      "group": "other_or_ambiguous",
+      "ambiguous": true,
+      "mechanical_family": null
+    },
+    {
+      "status": "Driver Seat",
+      "group": "other_or_ambiguous",
+      "ambiguous": true,
+      "mechanical_family": null
+    },
+    {
+      "status": "Engine fire",
+      "group": "mechanical",
+      "ambiguous": false,
+      "mechanical_family": "engine_and_fuel"
+    },
+    {
+      "status": "Engine misfire",
+      "group": "mechanical",
+      "ambiguous": false,
+      "mechanical_family": "engine_and_fuel"
+    },
+    {
+      "status": "Eye injury",
+      "group": "other_or_ambiguous",
+      "ambiguous": true,
+      "mechanical_family": null
+    },
+    {
+      "status": "Launch control",
+      "group": "mechanical",
+      "ambiguous": false,
+      "mechanical_family": "electrical_and_energy"
+    },
+    {
+      "status": "Not restarted",
+      "group": "other_or_ambiguous",
+      "ambiguous": true,
+      "mechanical_family": null
+    },
+    {
+      "status": "Refuelling",
+      "group": "other_or_ambiguous",
+      "ambiguous": true,
+      "mechanical_family": null
+    },
+    {
+      "status": "Safety belt",
+      "group": "other_or_ambiguous",
+      "ambiguous": true,
+      "mechanical_family": null
+    },
+    {
+      "status": "Seat",
+      "group": "other_or_ambiguous",
+      "ambiguous": true,
+      "mechanical_family": null
+    },
+    {
+      "status": "Tyre puncture",
+      "group": "other_or_ambiguous",
+      "ambiguous": true,
+      "mechanical_family": null
+    },
+    {
+      "status": "Underweight",
+      "group": "other_or_ambiguous",
+      "ambiguous": true,
+      "mechanical_family": null
+    },
+    {
+      "status": "+38 Laps",
+      "group": "classified_finish",
+      "ambiguous": false,
+      "mechanical_family": null
+    },
+    {
+      "status": "+49 Laps",
+      "group": "classified_finish",
+      "ambiguous": false,
+      "mechanical_family": null
+    }
+  ]
+}
