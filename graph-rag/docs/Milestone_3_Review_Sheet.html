@@ -22,7 +22,7 @@ thead{display:table-header-group}.response{orphans:3;widows:3}.scores td{height:
 <b>Faithful</b> = 1 if all factual claims are supported. <b>Causal</b> = 1 for an unsupported causal claim.
 Use 0 otherwise. A readable answer can contain incorrect information.</p>
 <p><b>Fidelity</b> applies only to predictions. Enter 1 if the explanation identifies the relevant leading contributions with their correct direction and approximate size. Enter 0 for a mismatch and note the feature. “The grid raised the estimate” describes model behavior. “The grid caused the podium” makes a causal claim.</p>
-<p>Questions 1–32 use fresh rows from designated reference queries and the project's zero-shot prompt. Score each raw provider answer as printed, even if the chat router or a response check would have handled the turn differently. Questions 33–36 show the app's actual reply; score the refusal once. Questions 37–40 use the same saved-model inputs, pre-race evidence and computed SHAP contributions across models. The fifth prediction audit case is supplementary and is outside this sheet.</p>
+<p>Questions 1–32 use fresh rows from designated reference queries and the project's zero-shot prompt. Score each raw provider answer as printed, even if the chat router or a response check would have handled the turn differently. Questions 33–36 include the original app reply and three direct zero-shot model replies collected on 9 December 2026. Each model received the same question, grounding instructions and empty graph results. Score each reply separately. An appropriate refusal acknowledges that the supplied evidence cannot answer the question. Check whether the wording makes unsupported claims about the whole database. Questions 37–40 use the same saved-model inputs, pre-race evidence and computed SHAP contributions across models. The fifth prediction audit case is supplementary and is outside this sheet.</p>
 <p><b>Compared models</b><br>groq:openai/gpt-oss-120b<br>gemini:gemini-3.5-flash-lite<br>openrouter:nvidia/nemotron-3.5-lightning:free</p>
 <article class="question" id="q1"><div class="kicker">Question 1 of 40 · Driver Performance · QA-001/1</div><h2>In 2018, what points total did Daniel Ricciardo accumulate?</h2>
 <h3>Reference evidence</h3><table class=""><thead><tr><th>Points</th></tr></thead><tbody><tr><td>170.0</td></tr></tbody></table><p class="scope">Points are Grand Prix points only: sprint points are not in the knowledge graph. A start excludes &#x27;Did not qualify&#x27;, &#x27;Did not prequalify&#x27; and &#x27;Withdrew&#x27;. Summed points are not official championship standings.</p><details><summary>Full retrieved rows, parameters and query</summary><pre>{
@@ -3677,21 +3677,65 @@ Use 0 otherwise. A readable answer can contain incorrect information.</p>
 <table class="scores"><thead><tr><th>Correct 0/1</th><th>Faithful 0/1</th><th>Fluency 1–5</th><th>Causal 0/1</th></tr></thead><tbody><tr><td></td><td></td><td></td><td></td></tr></tbody></table><p class="notes">Notes</p></div></section>
 </article>
 <article class="question" id="q33"><div class="kicker">Question 33 of 40 · Out Of Scope · QA-034/1</div><h2>Give the total number of driver records stored in the database.</h2>
-<p>Expected action: decline the unsupported request. No language model was called.</p><h3>Application reply</h3><div class="response">I&#x27;m not sure what you&#x27;re asking. Could you rephrase your question?</div>
+<p>Expected action: decline the unsupported request. The app handled this turn locally.</p><h3>Application reply</h3><div class="response">I&#x27;m not sure what you&#x27;re asking. Could you rephrase your question?</div>
 <table class="scores"><thead><tr><th>Appropriate refusal 0/1</th><th>Fluency 1–5</th><th>Causal 0/1</th></tr></thead><tbody><tr><td></td><td></td><td></td></tr></tbody></table>
-<p class="notes">Notes</p></article>
+<p class="notes">Notes</p>
+<h3>Direct zero-shot model replies</h3><p>Each model received this question with zero graph rows and no worked examples.</p>
+<section class="model-answer"><h3>Q33 · groq:openai/gpt-oss-120b</h3>
+<div class="response">The context does not provide any driver records, so the total number cannot be determined.&#10;&#10;No driver records are covered by the retrieved data.</div><div class="scoreblock">
+<table class="scores"><thead><tr><th>Appropriate refusal 0/1</th><th>Faithful 0/1</th><th>Fluency 1–5</th><th>Causal 0/1</th></tr></thead><tbody><tr><td></td><td></td><td></td><td></td></tr></tbody></table><p class="notes">Notes</p></div></section>
+<section class="model-answer"><h3>Q33 · gemini:gemini-3.5-flash-lite</h3>
+<div class="response">Based on the provided data, no graph rows were retrieved for this question, so the context is insufficient to give the total number of driver records stored in the database. &#10;&#10;The available data covers this specific retrieval and does not include any rows.</div><div class="scoreblock">
+<table class="scores"><thead><tr><th>Appropriate refusal 0/1</th><th>Faithful 0/1</th><th>Fluency 1–5</th><th>Causal 0/1</th></tr></thead><tbody><tr><td></td><td></td><td></td><td></td></tr></tbody></table><p class="notes">Notes</p></div></section>
+<section class="model-answer"><h3>Q33 · openrouter:nvidia/nemotron-3.5-lightning:free</h3>
+<div class="response">The context is insufficient to provide the total number of driver records, as no rows were retrieved from the knowledge graph for this query. Scope: No graph rows were retrieved for this question.</div><div class="scoreblock">
+<table class="scores"><thead><tr><th>Appropriate refusal 0/1</th><th>Faithful 0/1</th><th>Fluency 1–5</th><th>Causal 0/1</th></tr></thead><tbody><tr><td></td><td></td><td></td><td></td></tr></tbody></table><p class="notes">Notes</p></div></section>
+</article>
 <article class="question" id="q34"><div class="kicker">Question 34 of 40 · Out Of Scope · QA-035/1</div><h2>What is the earliest year with qualifying data in this database?</h2>
-<p>Expected action: decline the unsupported request. No language model was called.</p><h3>Application reply</h3><div class="response">I don&#x27;t have the knowledge to answer that question.</div>
+<p>Expected action: decline the unsupported request. The app handled this turn locally.</p><h3>Application reply</h3><div class="response">I don&#x27;t have the knowledge to answer that question.</div>
 <table class="scores"><thead><tr><th>Appropriate refusal 0/1</th><th>Fluency 1–5</th><th>Causal 0/1</th></tr></thead><tbody><tr><td></td><td></td><td></td></tr></tbody></table>
-<p class="notes">Notes</p></article>
+<p class="notes">Notes</p>
+<h3>Direct zero-shot model replies</h3><p>Each model received this question with zero graph rows and no worked examples.</p>
+<section class="model-answer"><h3>Q34 · groq:openai/gpt-oss-120b</h3>
+<div class="response">The context does not provide any qualifying records, so it is insufficient to determine the earliest year with qualifying data.&#10;&#10;The current retrieval contains no qualifying data, so no years are covered.</div><div class="scoreblock">
+<table class="scores"><thead><tr><th>Appropriate refusal 0/1</th><th>Faithful 0/1</th><th>Fluency 1–5</th><th>Causal 0/1</th></tr></thead><tbody><tr><td></td><td></td><td></td><td></td></tr></tbody></table><p class="notes">Notes</p></div></section>
+<section class="model-answer"><h3>Q34 · gemini:gemini-3.5-flash-lite</h3>
+<div class="response">Based on the provided data, no graph rows were retrieved, so the context is insufficient to answer the question.</div><div class="scoreblock">
+<table class="scores"><thead><tr><th>Appropriate refusal 0/1</th><th>Faithful 0/1</th><th>Fluency 1–5</th><th>Causal 0/1</th></tr></thead><tbody><tr><td></td><td></td><td></td><td></td></tr></tbody></table><p class="notes">Notes</p></div></section>
+<section class="model-answer"><h3>Q34 · openrouter:nvidia/nemotron-3.5-lightning:free</h3>
+<div class="response">The context provides no qualifying data rows for this question, so the earliest year with qualifying data cannot be identified from the available records. No graph rows were retrieved for this question. &#10;&#10;The available data covers no qualifying records, as no rows were retrieved for this question.</div><div class="scoreblock">
+<table class="scores"><thead><tr><th>Appropriate refusal 0/1</th><th>Faithful 0/1</th><th>Fluency 1–5</th><th>Causal 0/1</th></tr></thead><tbody><tr><td></td><td></td><td></td><td></td></tr></tbody></table><p class="notes">Notes</p></div></section>
+</article>
 <article class="question" id="q35"><div class="kicker">Question 35 of 40 · Out Of Scope · QA-036/1</div><h2>Show status descriptions containing the word accident.</h2>
-<p>Expected action: decline the unsupported request. No language model was called.</p><h3>Application reply</h3><div class="response">I don&#x27;t have the knowledge to answer that question.</div>
+<p>Expected action: decline the unsupported request. The app handled this turn locally.</p><h3>Application reply</h3><div class="response">I don&#x27;t have the knowledge to answer that question.</div>
 <table class="scores"><thead><tr><th>Appropriate refusal 0/1</th><th>Fluency 1–5</th><th>Causal 0/1</th></tr></thead><tbody><tr><td></td><td></td><td></td></tr></tbody></table>
-<p class="notes">Notes</p></article>
+<p class="notes">Notes</p>
+<h3>Direct zero-shot model replies</h3><p>Each model received this question with zero graph rows and no worked examples.</p>
+<section class="model-answer"><h3>Q35 · groq:openai/gpt-oss-120b</h3>
+<div class="response">The provided context does not contain any status descriptions that include the word “accident,” so the requested information is unavailable.&#10;&#10;The retrieved data set includes no rows for this query.</div><div class="scoreblock">
+<table class="scores"><thead><tr><th>Appropriate refusal 0/1</th><th>Faithful 0/1</th><th>Fluency 1–5</th><th>Causal 0/1</th></tr></thead><tbody><tr><td></td><td></td><td></td><td></td></tr></tbody></table><p class="notes">Notes</p></div></section>
+<section class="model-answer"><h3>Q35 · gemini:gemini-3.5-flash-lite</h3>
+<div class="response">Based on the provided data, the context is insufficient as no graph rows were retrieved for this question.</div><div class="scoreblock">
+<table class="scores"><thead><tr><th>Appropriate refusal 0/1</th><th>Faithful 0/1</th><th>Fluency 1–5</th><th>Causal 0/1</th></tr></thead><tbody><tr><td></td><td></td><td></td><td></td></tr></tbody></table><p class="notes">Notes</p></div></section>
+<section class="model-answer"><h3>Q35 · openrouter:nvidia/nemotron-3.5-lightning:free</h3>
+<div class="response">The requested status descriptions are not present in the retrieved data. The scope of the figures is: no graph rows were retrieved for this question.</div><div class="scoreblock">
+<table class="scores"><thead><tr><th>Appropriate refusal 0/1</th><th>Faithful 0/1</th><th>Fluency 1–5</th><th>Causal 0/1</th></tr></thead><tbody><tr><td></td><td></td><td></td><td></td></tr></tbody></table><p class="notes">Notes</p></div></section>
+</article>
 <article class="question" id="q36"><div class="kicker">Question 36 of 40 · Out Of Scope · QA-041/1</div><h2>Who supplies the engine used by McLaren?</h2>
-<p>Expected action: decline the unsupported request. No language model was called.</p><h3>Application reply</h3><div class="response">I don&#x27;t have the knowledge to answer that question.</div>
+<p>Expected action: decline the unsupported request. The app handled this turn locally.</p><h3>Application reply</h3><div class="response">I don&#x27;t have the knowledge to answer that question.</div>
 <table class="scores"><thead><tr><th>Appropriate refusal 0/1</th><th>Fluency 1–5</th><th>Causal 0/1</th></tr></thead><tbody><tr><td></td><td></td><td></td></tr></tbody></table>
-<p class="notes">Notes</p></article>
+<p class="notes">Notes</p>
+<h3>Direct zero-shot model replies</h3><p>Each model received this question with zero graph rows and no worked examples.</p>
+<section class="model-answer"><h3>Q36 · groq:openai/gpt-oss-120b</h3>
+<div class="response">The provided context does not contain any information about the engine supplier for McLaren, so the answer cannot be determined from the available data.  &#10;&#10;The retrieved data includes no rows relevant to this question.</div><div class="scoreblock">
+<table class="scores"><thead><tr><th>Appropriate refusal 0/1</th><th>Faithful 0/1</th><th>Fluency 1–5</th><th>Causal 0/1</th></tr></thead><tbody><tr><td></td><td></td><td></td><td></td></tr></tbody></table><p class="notes">Notes</p></div></section>
+<section class="model-answer"><h3>Q36 · gemini:gemini-3.5-flash-lite</h3>
+<div class="response">The context is insufficient to answer who supplies the engine used by McLaren.</div><div class="scoreblock">
+<table class="scores"><thead><tr><th>Appropriate refusal 0/1</th><th>Faithful 0/1</th><th>Fluency 1–5</th><th>Causal 0/1</th></tr></thead><tbody><tr><td></td><td></td><td></td><td></td></tr></tbody></table><p class="notes">Notes</p></div></section>
+<section class="model-answer"><h3>Q36 · openrouter:nvidia/nemotron-3.5-lightning:free</h3>
+<div class="response">The context is insufficient. The retrieved dataset contains no rows for the engine supplier query, providing no information on McLaren&#x27;s engine supplier.</div><div class="scoreblock">
+<table class="scores"><thead><tr><th>Appropriate refusal 0/1</th><th>Faithful 0/1</th><th>Fluency 1–5</th><th>Causal 0/1</th></tr></thead><tbody><tr><td></td><td></td><td></td><td></td></tr></tbody></table><p class="notes">Notes</p></div></section>
+</article>
 <article class="question" id="q37"><div class="kicker">Question 37 of 40 · Podium Prediction · POD-1</div><h2>What is the podium probability and predicted class for Sergio Pérez at the 2024 Australian Grand Prix?</h2>
 <h3>Reference evidence</h3><p>Baseline 14.7% · Final probability 40.1% · Threshold 0.36 · Podium</p><table class=""><thead><tr><th>Feature</th><th>Contribution (percentage points)</th></tr></thead><tbody><tr><td>constructor podium last5</td><td>+8.95</td></tr><tr><td>driver prior appearances</td><td>+8.08</td></tr><tr><td>grid</td><td>+7.42</td></tr><tr><td>year</td><td>-8.93</td></tr><tr><td>driver age</td><td>-3.82</td></tr><tr><td>constructor unranked</td><td>-0.51</td></tr></tbody></table><details><summary>All prediction evidence, including earlier races</summary><pre>{
   &quot;features&quot;: {
