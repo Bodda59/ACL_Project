@@ -11,7 +11,7 @@
   "supplementary": 1,
   "commit": "0d7fce7",
   "grounded": "Fresh read-only reference-template rows with previously frozen benchmark entities and the current zero-shot grounded prompt. Raw provider answers are recorded before any UI response guard.",
-  "out_of_scope": "Actual pipeline decisions with a fresh empty session for each question. Zero provider requests.",
+  "out_of_scope": "The original run recorded four app decisions locally. The worksheet also includes a separate direct zero-shot evaluation of the same questions on all three models with empty graph rows. out_of_scope_zero_shot.json stores the exact prompts and replies. The original summary statistics exclude these additional calls.",
   "podium": "The saved MS1 model is scored once per row. Each provider gets exactly the same features, probability, local SHAP and pre-race graph facts plus the recorded user question. Index 41 is supplementary.",
   "rating_status": "Unscored. Two independent human reviewers required."
 }
