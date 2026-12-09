@@ -4,7 +4,7 @@ import re
 
 from acl_ms3.config import DATA
 
-STATUS_ROWS = json.loads((DATA / 'issue_statuses.json').read_text())['statuses']
+STATUS_ROWS = json.loads((DATA / 'issue_statuses.json').read_text(encoding='utf-8'))['statuses']
 GROUPS = {r['status']: r['group'] for r in STATUS_ROWS}
 FAMILIES = {r['status']: r['mechanical_family'] for r in STATUS_ROWS}
 AMBIGUOUS = [r['status'] for r in STATUS_ROWS if r['ambiguous']]

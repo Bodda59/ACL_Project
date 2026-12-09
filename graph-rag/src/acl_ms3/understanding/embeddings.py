@@ -14,7 +14,7 @@ from acl_ms3.understanding.intents import (LABELS, OUT_OF_SCOPE_CUES, Decision, 
                                           metadata_request, outside_f1)
 
 SETTINGS_PATH = DATA / "embedding_settings.json"
-SETTINGS = json.loads(SETTINGS_PATH.read_text()) if SETTINGS_PATH.exists() else {}
+SETTINGS = json.loads(SETTINGS_PATH.read_text(encoding="utf-8")) if SETTINGS_PATH.exists() else {}
 MODEL = os.getenv("EMBEDDING_MODEL", "BAAI/bge-small-en-v1.5")
 # A different model needs its own development calibration. Environment overrides win.
 PROFILE = SETTINGS if SETTINGS.get("model") == MODEL else {}

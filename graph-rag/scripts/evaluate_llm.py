@@ -6,7 +6,6 @@ Literal screens find review candidates; they are NOT semantic correctness scores
 """
 import argparse
 import csv
-import fcntl
 from collections import defaultdict
 from datetime import datetime, timezone
 from decimal import Decimal
@@ -27,6 +26,24 @@ from acl_ms3.understanding.gazetteer import Gazetteer
 from acl_ms3.understanding.session import Session
 from acl_ms3.understanding.intents import LABELS
 from evaluate_qa import AuditedGraph, judge, resolve_slots
+
+try:
+    import fcntl          # Linux and macOS
+except ImportError:       # Windows has no fcntl; msvcrt gives the same non-blocking lock
+    fcntl = None
+    import msvcrt
+
+
+def lock_exclusive(handle):
+    """Take a non-blocking exclusive lock on an open file; raise BlockingIOError if it is held."""
+    if fcntl is not None:
+        fcntl.flock(handle, fcntl.LOCK_EX | fcntl.LOCK_NB)
+        return
+    handle.seek(0)
+    try:
+        msvcrt.locking(handle.fileno(), msvcrt.LK_NBLCK, 1)
+    except OSError:
+        raise BlockingIOError from None
 
 
 def dump(path, value):
@@ -207,7 +224,7 @@ def run(output, delay, only_models=None):
     # Prevent separate terminals from calling the same pending jobs concurrently.
     with (output / ".evaluation.lock").open("a") as lock:
         try:
-            fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+            lock_exclusive(lock)
         except BlockingIOError:
             raise RuntimeError("This evaluation folder already has a running comparison") from None
         return _run_locked(output, delay, only_models)

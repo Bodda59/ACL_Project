@@ -196,7 +196,7 @@ def test_turn_log_keeps_prompt_metrics_and_fallback_flag(tmp_path):
     result=pipeline.handle("How many wins did Leclerc get in 2022?",Session(),models=["groq:good","groq:bad"])
     path=tmp_path/"turns.jsonl"
     turnlog.write(result.log,path)
-    record=json.loads(path.read_text())
+    record=json.loads(path.read_text(encoding="utf-8"))
     assert record["models"][0]["answer"] == result.answers[0]["text"]
     assert record["models"][0]["prompt"] == result.answers[0]["prompt"]
     assert record["models"][0]["latency_s"] == 0.1

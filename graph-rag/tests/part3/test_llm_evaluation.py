@@ -206,9 +206,8 @@ def test_blocked_provider_does_not_block_later_models_or_consume_pending_jobs(ev
 
 
 def test_concurrent_evaluation_is_rejected_before_api_calls(evaluator,tmp_path,monkeypatch):
-    import fcntl
     with (tmp_path/'.evaluation.lock').open('a') as lock:
-        fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
+        evaluator.lock_exclusive(lock)
         def forbidden(*args,**kwargs):raise AssertionError('Duplicate evaluation attempted')
         monkeypatch.setattr(providers,'chat',forbidden)
         with pytest.raises(RuntimeError,match='already has a running'):
