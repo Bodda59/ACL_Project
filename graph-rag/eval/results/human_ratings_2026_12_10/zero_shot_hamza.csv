@@ -1,0 +1,624 @@
+﻿"reviewer_initials","review_date","question_id","case_id","question","response_label","response","Correct 0/1","Faithful 0/1","Fluency 1–5","Causal 0/1","Appropriate refusal 0/1","Fidelity 0/1","notes"
+"Hamza","2026-12-09","q1","QA-001/1","In 2018, what points total did Daniel Ricciardo accumulate?","Q1 · groq:openai/gpt-oss-120b","Daniel Ricciardo accumulated **170.0 points** in 2018.
+
+These figures cover only Grand Prix points for the 2018 season and do not include sprint points or official championship standings.","1","1","5","0","","",""
+"Hamza","2026-12-09","q1","QA-001/1","In 2018, what points total did Daniel Ricciardo accumulate?","Q1 · gemini:gemini-3.5-flash-lite","In 2018, Daniel Ricciardo accumulated 170.0 points.
+
+Points are Grand Prix points only: sprint points are not in the knowledge graph.","1","1","5","0","","",""
+"Hamza","2026-12-09","q1","QA-001/1","In 2018, what points total did Daniel Ricciardo accumulate?","Q1 · openrouter:nvidia/nemotron-3.5-lightning:free","Daniel Ricciardo accumulated 170.0 points in 2018. The points total of 170.0 for Daniel Ricciardo in 2018 represents Grand Prix points only; sprint points are not in the knowledge graph, and the total is not an official championship standing.","1","1","4","0","","",""
+"Hamza","2026-12-09","q2","QA-026/1","Give the date of birth of Lando Norris.","Q2 · groq:openai/gpt-oss-120b","Lando Norris was born on **1999‑11‑13**.
+
+The data covers Lando Norris, and it notes that code and permanent number are not recorded for many older drivers.","1","1","5","0","","",""
+"Hamza","2026-12-09","q2","QA-026/1","Give the date of birth of Lando Norris.","Q2 · gemini:gemini-3.5-flash-lite","Lando Norris was born on 1999-11-13. 
+
+Code and permanent number are not recorded for many older drivers.","1","1","5","0","","",""
+"Hamza","2026-12-09","q2","QA-026/1","Give the date of birth of Lando Norris.","Q2 · openrouter:nvidia/nemotron-3.5-lightning:free","The date of birth for Lando Norris is 1999-11-13.
+
+Date of Birth: 1999-11-13  
+Scope: The retrieved data includes the date of birth for Lando Norris.","1","1","5","0","","",""
+"Hamza","2026-12-09","q3","QA-027/1","List the teams Sergio Perez has driven for.","Q3 · groq:openai/gpt-oss-120b","Sergio Pérez has driven for the following teams:
+
+- Sauber  
+- McLaren  
+- Force India  
+- Racing Point  
+- Red Bull  
+
+These figures cover the teams appearing in Sergio Pérez’s race results in the retrieved data.","1","1","5","0","","",""
+"Hamza","2026-12-09","q3","QA-027/1","List the teams Sergio Perez has driven for.","Q3 · gemini:gemini-3.5-flash-lite","Based on the provided data, the teams Sergio Pérez has driven for are:
+
+* Sauber (2011–2012)
+* McLaren (2013–2013)
+* Force India (2014–2018)
+* Racing Point (2019–2020)
+* Red Bull (2021–2024)
+
+These figures cover teams appearing in the driver's race results.","1","1","5","0","","",""
+"Hamza","2026-12-09","q3","QA-027/1","List the teams Sergio Perez has driven for.","Q3 · openrouter:nvidia/nemotron-3.5-lightning:free","The teams Sergio Pérez has driven for, as recorded in the knowledge graph, are: Sauber, McLaren, Force India, Racing Point, Red Bull.
+
+Scope: The figures reflect the teams appearing in Sergio Pérez's race results within the retrieved data period.","1","1","5","0","","",""
+"Hamza","2026-12-09","q4","QA-033/1","Which drivers hold the most fastest laps in F1 history?","Q4 · groq:openai/gpt-oss-120b","The drivers with the most fastest laps in the retrieved data are:
+
+- **Lewis Hamilton** – 66 fastest laps  
+- **Kimi Räikkönen** – 42 fastest laps  
+- **Sebastian Vettel** – 38 fastest laps  
+- **Max Verstappen** – 33 fastest laps  
+- **Fernando Alonso** – 25 fastest laps  
+
+These five records represent the top entries returned for the “fastest laps” metric.  
+
+*Fastest‑lap figures start from 2004 and only include the drivers shown above.*","1","1","5","0","","",""
+"Hamza","2026-12-09","q4","QA-033/1","Which drivers hold the most fastest laps in F1 history?","Q4 · gemini:gemini-3.5-flash-lite","Based on Formula 1 data, the drivers who hold the most fastest laps are:
+
+* Lewis Hamilton: 66
+* Kimi Räikkönen: 42
+* Sebastian Vettel: 38
+* Max Verstappen: 33
+* Fernando Alonso: 25
+
+Fastest-lap data starts in 2004.","1","1","5","0","","",""
+"Hamza","2026-12-09","q4","QA-033/1","Which drivers hold the most fastest laps in F1 history?","Q4 · openrouter:nvidia/nemotron-3.5-lightning:free","Lewis Hamilton: 66  
+Kimi Räikkönen: 42  
+Sebastian Vettel: 38  
+Max Verstappen: 33  
+Fernando Alonso: 25  
+
+The fastest-lap data in this retrieval covers records from 2004 onward.","1","1","5","0","","",""
+"Hamza","2026-12-09","q5","QA-004/1","For 2018, give the points total earned by Renault.","Q5 · groq:openai/gpt-oss-120b","Renault earned **122.0** Grand Prix points in 2018.
+
+These figures cover only the Grand Prix points recorded for Renault in the 2018 season (sprint points are not included).","1","1","5","0","","",""
+"Hamza","2026-12-09","q5","QA-004/1","For 2018, give the points total earned by Renault.","Q5 · gemini:gemini-3.5-flash-lite","In 2018, Renault earned a points total of 122.0. 
+
+Points are Grand Prix points only: sprint points are not in the knowledge graph.","1","1","5","0","","",""
+"Hamza","2026-12-09","q5","QA-004/1","For 2018, give the points total earned by Renault.","Q5 · openrouter:nvidia/nemotron-3.5-lightning:free","Renault earned 122.0 points in 2018. The points total for Renault in 2018 covers Grand Prix points only; sprint points are not included.","1","1","4","0","","",""
+"Hamza","2026-12-09","q6","QA-005/1","How did Ferrari's two drivers contribute to its points total in 2022?","Q6 · groq:openai/gpt-oss-120b","- **Charles Leclerc** scored **291.0** Grand Prix points.  
+- **Carlos Sainz** scored **228.0** Grand Prix points.  
+- The team’s recorded total points for the season is **519.0**.
+
+These figures cover only Grand Prix points for Ferrari in the 2022 season and do not include sprint points.","1","1","5","0","","",""
+"Hamza","2026-12-09","q6","QA-005/1","How did Ferrari's two drivers contribute to its points total in 2022?","Q6 · gemini:gemini-3.5-flash-lite","In 2022, Ferrari's two drivers contributed to a team total of 519.0 points across 22 races as follows:
+
+* Charles Leclerc scored 291.0 Grand Prix points.
+* Carlos Sainz scored 228.0 Grand Prix points.
+
+Points are Grand Prix points only: sprint points are not in the knowledge graph. Points are those scored in this team's cars.","1","1","5","0","","",""
+"Hamza","2026-12-09","q6","QA-005/1","How did Ferrari's two drivers contribute to its points total in 2022?","Q6 · openrouter:nvidia/nemotron-3.5-lightning:free","Charles Leclerc scored 291.0 Grand Prix points and Carlos Sainz scored 228.0 Grand Prix points in 2022. Their points contributed to Ferrari's team total of 519.0 Grand Prix points. The data covers Grand Prix points only and excludes sprint points.","1","1","5","0","","",""
+"Hamza","2026-12-09","q7","QA-006/1","Give McLaren's points totals year by year from 2018 to 2020.","Q7 · groq:openai/gpt-oss-120b","- 2018 – Grand Prix points: **62.0**  
+- 2019 – Grand Prix points: **145.0**  
+- 2020 – Grand Prix points: **202.0**  
+
+These figures cover McLaren’s Grand Prix points only and do not include sprint points.","1","1","5","0","","",""
+"Hamza","2026-12-09","q7","QA-006/1","Give McLaren's points totals year by year from 2018 to 2020.","Q7 · gemini:gemini-3.5-flash-lite","Here are McLaren's points totals year by year from 2018 to 2020:
+
+* **2018:** 62.0 Grand Prix points
+* **2019:** 145.0 Grand Prix points
+* **2020:** 202.0 Grand Prix points
+
+Points are Grand Prix points only: sprint points are not in the knowledge graph. Summed points are not official standings.","1","1","5","0","","",""
+"Hamza","2026-12-09","q7","QA-006/1","Give McLaren's points totals year by year from 2018 to 2020.","Q7 · openrouter:nvidia/nemotron-3.5-lightning:free","McLaren's Grand Prix points year by year from 2018 to 2020:
+- 2018: 62.0 Grand Prix points
+- 2019: 145.0 Grand Prix points
+- 2020: 202.0 Grand Prix points
+
+These figures represent Grand Prix points only; sprint points are not included, and summed points are not official standings.","1","1","5","0","","",""
+"Hamza","2026-12-09","q8","QA-029/1","Name the drivers who raced for Renault during 2019.","Q8 · groq:openai/gpt-oss-120b","The drivers who raced for Renault in 2019 are:
+
+- Nico Hülkenberg  
+- Daniel Ricciardo  
+
+These figures cover drivers appearing in Renault’s race results for the 2019 season.","1","1","5","0","","",""
+"Hamza","2026-12-09","q8","QA-029/1","Name the drivers who raced for Renault during 2019.","Q8 · gemini:gemini-3.5-flash-lite","The drivers who raced for Renault during 2019 are:
+
+* Nico Hülkenberg
+* Daniel Ricciardo
+
+Drivers appearing in this team's race results.","1","1","5","0","","",""
+"Hamza","2026-12-09","q8","QA-029/1","Name the drivers who raced for Renault during 2019.","Q8 · openrouter:nvidia/nemotron-3.5-lightning:free","The drivers who raced for Renault during 2019 are:
+- Nico Hülkenberg (Races: 21, First Year: 2019, Last Year: 2019)
+- Daniel Ricciardo (Races: 21, First Year: 2019, Last Year: 2019)
+
+The data covers drivers appearing in this team's race results for 2019.","1","1","4","","","",""
+"Hamza","2026-12-09","q9","QA-007/1","Between Sebastian Vettel and Mark Webber at Red Bull, who finished ahead more frequently?","Q9 · groq:openai/gpt-oss-120b","Sebastian Vettel finished ahead of Mark Webber **67** times, while Mark Webber finished ahead of Sebastian Vettel **27** times. Thus, Vettel finished ahead more frequently.
+
+These numbers cover the 94 races where both drivers were with **Red Bull** (from 2009 to 2013) and reflect only head‑to‑head finishing positions.","1","1","5","0","","",""
+"Hamza","2026-12-09","q9","QA-007/1","Between Sebastian Vettel and Mark Webber at Red Bull, who finished ahead more frequently?","Q9 · gemini:gemini-3.5-flash-lite","Between Sebastian Vettel and Mark Webber at Red Bull, Sebastian Vettel finished ahead more frequently. Out of 94 shared races, Sebastian Vettel finished ahead 67 times, while Mark Webber finished ahead 27 times.
+
+This covers races where both drove for Red Bull, and compares position order (best entry per race if a car was shared).","1","1","5","0","","",""
+"Hamza","2026-12-09","q9","QA-007/1","Between Sebastian Vettel and Mark Webber at Red Bull, who finished ahead more frequently?","Q9 · openrouter:nvidia/nemotron-3.5-lightning:free","Sebastian Vettel finished ahead of Mark Webber 67 times, while Mark Webber finished ahead of Sebastian Vettel 27 times, across 94 shared races at Red Bull. These figures cover only races where both drivers competed for Red Bull, comparing finishing position order within each race.","1","1","5","0","","",""
+"Hamza","2026-12-09","q10","QA-008/1","Put Kimi Raikkonen versus Fernando Alonso side by side for career wins and podiums.","Q10 · groq:openai/gpt-oss-120b","**Career wins and podiums**
+
+| Driver           | Wins | Podiums |
+|------------------|------|---------|
+| Fernando Alonso | 32   | 106     |
+| Kimi Räikkönen   | 21   | 103     |
+
+These totals are each driver’s career Grand Prix win and podium counts as recorded in the dataset.","1","1","5","0","","",""
+"Hamza","2026-12-09","q10","QA-008/1","Put Kimi Raikkonen versus Fernando Alonso side by side for career wins and podiums.","Q10 · gemini:gemini-3.5-flash-lite","Here is the side-by-side comparison for Fernando Alonso and Kimi Räikkönen based on their career wins and podiums:
+
+* **Fernando Alonso**: 32 wins and 106 podiums (across 404 races)
+* **Kimi Räikkönen**: 21 wins and 103 podiums (across 352 races)
+
+Each driver's own totals; the two did not necessarily share a team or a race. Points are Grand Prix points only: sprint points are not in the knowledge graph.","1","1","5","0","","",""
+"Hamza","2026-12-09","q10","QA-008/1","Put Kimi Raikkonen versus Fernando Alonso side by side for career wins and podiums.","Q10 · openrouter:nvidia/nemotron-3.5-lightning:free","Fernando Alonso: 32 wins, 106 podiums.  
+Kimi Räikkönen: 21 wins, 103 podiums.  
+The figures cover each driver's career wins and podium totals as recorded, spanning their respective Formula 1 seasons from 2001 to their last counted season, and exclude sprint points since only Grand Prix points are in the knowledge graph.","1","1","5","0","","",""
+"Hamza","2026-12-09","q11","QA-047/1","In 2022, which of Charles Leclerc and Carlos Sainz started ahead of the other more often?","Q11 · groq:openai/gpt-oss-120b","In the 2022 season, Charles Leclerc started ahead of Carlos Sainz **16** times, while Carlos Sainz started ahead of Charles Leclerc **6** times. Therefore, Charles Leclerc started ahead of the other more often.
+
+These figures cover the 22 races in 2022 where both drivers had a numbered grid slot.","1","1","5","0","","",""
+"Hamza","2026-12-09","q11","QA-047/1","In 2022, which of Charles Leclerc and Carlos Sainz started ahead of the other more often?","Q11 · gemini:gemini-3.5-flash-lite","In 2022, Charles Leclerc started ahead of Carlos Sainz more often. Out of 22 shared races, Charles Leclerc started ahead 16 times, while Carlos Sainz started ahead 6 times.
+
+This covers races both entered in 2022 where both had a numbered grid slot, comparing starting grids which can differ from qualifying order because of penalties.","1","1","5","0","","",""
+"Hamza","2026-12-09","q11","QA-047/1","In 2022, which of Charles Leclerc and Carlos Sainz started ahead of the other more often?","Q11 · openrouter:nvidia/nemotron-3.5-lightning:free","Charles Leclerc started ahead of Carlos Sainz in 16 of their 22 shared races in 2022, while Carlos Sainz started ahead of Charles Leclerc in 6 of those 22 races.
+
+Scope of the figures: Races both entered where both had a numbered grid slot. This compares starting grid, which can differ from qualifying order because of penalties.","1","1","5","0","","",""
+"Hamza","2026-12-09","q12","QA-009/1","Compare the points and victories of McLaren versus Ferrari during 2021.","Q12 · groq:openai/gpt-oss-120b","- **McLaren** scored **274.0 points** and recorded **1 win**.  
+- **Ferrari** scored **322.5 points** and recorded **0 wins**.  
+
+These figures cover only the 2021 races where both McLaren and Ferrari entered, counting Grand Prix points and wins and excluding sprint points.","1","1","5","0","","",""
+"Hamza","2026-12-09","q12","QA-009/1","Compare the points and victories of McLaren versus Ferrari during 2021.","Q12 · gemini:gemini-3.5-flash-lite","During the 2021 season, McLaren scored `274.0` Grand Prix points and took `1` win, while Ferrari scored `322.5` Grand Prix points and took `0` wins.
+
+This covers only races both teams entered, and points are Grand Prix points only, excluding sprint points.","1","1","5","0","","",""
+"Hamza","2026-12-09","q12","QA-009/1","Compare the points and victories of McLaren versus Ferrari during 2021.","Q12 · openrouter:nvidia/nemotron-3.5-lightning:free","McLaren scored 274.0 points with 1 victory, while Ferrari scored 322.5 points with 0 victories. Scope: These figures cover only Grand Prix points and race victories from the 22 shared races entered by both McLaren and Ferrari in 2021; sprint points and races entered by only one team are excluded.","1","1","5","0","","",""
+"Hamza","2026-12-09","q13","QA-010/1","Tell me who won the Brazilian Grand Prix in 2019.","Q13 · groq:openai/gpt-oss-120b","The winner of the 2019 Brazilian Grand Prix was **Max Verstappen**.
+
+*This dataset shows the 2019 Brazilian Grand Prix finishing order for the top three drivers.*","1","1","5","0","","",""
+"Hamza","2026-12-09","q13","QA-010/1","Tell me who won the Brazilian Grand Prix in 2019.","Q13 · gemini:gemini-3.5-flash-lite","Max Verstappen won the 2019 Brazilian Grand Prix driving for Red Bull. 
+
+Grand Prix classification in finishing order, limited to the top rows shown. Points are Grand Prix points only: sprint points are not in the knowledge graph.","1","1","5","0","","",""
+"Hamza","2026-12-09","q13","QA-010/1","Tell me who won the Brazilian Grand Prix in 2019.","Q13 · openrouter:nvidia/nemotron-3.5-lightning:free","Max Verstappen finished in position 1, winning the 2019 Brazilian Grand Prix according to the retrieved classification.
+
+The figures cover the 2019 Brazilian Grand Prix classification, with Max Verstappen (Red Bull) winning position 1, limited to the top three finishers using Grand Prix points only.","1","1","5","0","","",""
+"Hamza","2026-12-09","q14","QA-011/1","At the 2020 Sakhir Grand Prix, where did George Russell finish?","Q14 · groq:openai/gpt-oss-120b","George Russell finished **9**th at the 2020 Sakhir Grand Prix (the row shows Position “9” and Finishing_Order 9, with a status of “Finished”).
+
+The data provided covers George Russell’s result in this single Grand Prix and includes only the Grand Prix points (no sprint points).","1","1","5","0","","",""
+"Hamza","2026-12-09","q14","QA-011/1","At the 2020 Sakhir Grand Prix, where did George Russell finish?","Q14 · gemini:gemini-3.5-flash-lite","At the 2020 Sakhir Grand Prix, George Russell finished in position 9.
+
+This covers George Russell's record at the Sakhir Grand Prix.","1","1","5","0","","",""
+"Hamza","2026-12-09","q14","QA-011/1","At the 2020 Sakhir Grand Prix, where did George Russell finish?","Q14 · openrouter:nvidia/nemotron-3.5-lightning:free","George Russell finished the 2020 Sakhir Grand Prix in position 9. He completed 87 laps and finished +18.556 behind the race leader, with a status of ""Finished"".
+
+The data covers George Russell's Grand Prix finish at the 2020 Sakhir Grand Prix for Mercedes; points listed are Grand Prix points only, and sprint points are excluded from this dataset.","1","1","5","0","","",""
+"Hamza","2026-12-09","q15","QA-013/1","Tell me the country where Interlagos is located.","Q15 · groq:openai/gpt-oss-120b","The circuit Autódromo José Carlos Pace (Interlagos) is located in **Brazil**.
+
+This information comes from the record for Autódromo José Carlos Pace in the knowledge graph.","1","1","5","0","","",""
+"Hamza","2026-12-09","q15","QA-013/1","Tell me the country where Interlagos is located.","Q15 · gemini:gemini-3.5-flash-lite","Interlagos, known as Autódromo José Carlos Pace, is located in Brazil. 
+
+Race counts cover the Grands Prix in the knowledge graph, within the years asked for.","1","1","5","0","","",""
+"Hamza","2026-12-09","q15","QA-013/1","Tell me the country where Interlagos is located.","Q15 · openrouter:nvidia/nemotron-3.5-lightning:free","Brazil  
+The country is recorded as Brazil, and the data includes race counts for Grands Prix within the years asked for.","1","1","5","0","","",""
+"Hamza","2026-12-09","q16","QA-014/1","List the circuits located in Spain.","Q16 · groq:openai/gpt-oss-120b","- Circuit de Barcelona-Catalunya  
+- Jarama  
+- Circuito de Jerez  
+- Valencia Street Circuit  
+- Montjuïc  
+- Circuit de Pedralbes  
+
+These figures cover the six Spanish circuits recorded in the knowledge graph and exclude any circuits not present in this dataset.","1","1","5","0","","",""
+"Hamza","2026-12-09","q16","QA-014/1","List the circuits located in Spain.","Q16 · gemini:gemini-3.5-flash-lite","Here are the circuits located in Spain based on the records:
+
+* **Circuit de Barcelona-Catalunya** (Location: Montmeló, Races Held: 34)
+* **Jarama** (Location: Madrid, Races Held: 9)
+* **Circuito de Jerez** (Location: Jerez de la Frontera, Races Held: 7)
+* **Valencia Street Circuit** (Location: Valencia, Races Held: 5)
+* **Montjuïc** (Location: Barcelona, Races Held: 4)
+* **Circuit de Pedralbes** (Location: Barcelona, Races Held: 2)
+
+The figures cover the circuits recorded in the knowledge graph.","1","1","5","0","","",""
+"Hamza","2026-12-09","q16","QA-014/1","List the circuits located in Spain.","Q16 · openrouter:nvidia/nemotron-3.5-lightning:free","Circuits located in Spain (as recorded):
+- Circuit de Barcelona-Catalunya
+- Jarama
+- Circuito de Jerez
+- Valencia Street Circuit
+- Montjuïc
+- Circuit de Pedralbes
+
+These records cover all circuits tagged Spain in the knowledge graph; they do not include circuits outside this dataset.","1","1","5","0","","",""
+"Hamza","2026-12-09","q17","QA-017/1","Give Carlos Sainz's Q1, Q2 and Q3 times from the 2023 Singapore Grand Prix.","Q17 · groq:openai/gpt-oss-120b","Carlos Sainz qualified 1st and started the race in 1st place.  
+
+- Q1 time: **1:32.339**  
+- Q2 time: **1:31.439**  
+- Q3 time: **1:30.984**  
+
+These figures cover Carlos Sainz’s qualifying times at the 2023 Singapore Grand Prix only.","1","1","5","0","","",""
+"Hamza","2026-12-09","q17","QA-017/1","Give Carlos Sainz's Q1, Q2 and Q3 times from the 2023 Singapore Grand Prix.","Q17 · gemini:gemini-3.5-flash-lite","For the 2023 Singapore Grand Prix, Carlos Sainz's qualifying times were:
+* Q1: ""1:32.339""
+* Q2: ""1:31.439""
+* Q3: ""1:30.984""
+
+Carlos Sainz qualified in position 1 and started the race in position 1 place.
+
+This data covers qualifying positions, times, and starting grid positions for Carlos Sainz at the 2023 Singapore Grand Prix.","1","1","5","0","","",""
+"Hamza","2026-12-09","q17","QA-017/1","Give Carlos Sainz's Q1, Q2 and Q3 times from the 2023 Singapore Grand Prix.","Q17 · openrouter:nvidia/nemotron-3.5-lightning:free","Q1: 1:32.339  
+Q2: 1:31.439  
+Q3: 1:30.984  
+
+Qualifying position: 1  
+Starting grid position: 1  
+These are the same.
+
+These figures cover Carlos Sainz's Q1, Q2 and Q3 qualifying times, qualifying position, and starting grid position for the 2023 Singapore Grand Prix as recorded in this dataset.","1","1","5","0","","",""
+"Hamza","2026-12-09","q18","QA-016/1","Show the qualifying order for the 2022 Dutch Grand Prix.","Q18 · groq:openai/gpt-oss-120b","- Max Verstappen qualified **1** and started the race in **1** place.  
+- Charles Leclerc qualified **2** and started the race in **2** place.  
+- Carlos Sainz qualified **3** and started the race in **3** place.  
+- Lewis Hamilton qualified **4** and started the race in **4** place.  
+- Sergio Pérez qualified **5** and started the race in **5** place.  
+- George Russell qualified **6** and started the race in **6** place.  
+- Lando Norris qualified **7** and started the race in **7** place.  
+- Mick Schumacher qualified **8** and started the race in **8** place.  
+- Yuki Tsunoda qualified **9** and started the race in **9** place.  
+- Lance Stroll qualified **10** and started the race in **10** place.  
+
+Only the top 10 qualifying positions are provided for this event.  
+
+The figures cover qualifying and starting‑grid positions for the listed drivers at the 2022 Dutch Grand Prix.","1","1","5","0","","",""
+"Hamza","2026-12-09","q18","QA-016/1","Show the qualifying order for the 2022 Dutch Grand Prix.","Q18 · gemini:gemini-3.5-flash-lite","Here is the qualifying order for the 2022 Dutch Grand Prix, showing the qualifying position, driver, constructor, starting grid position, and session times:
+
+* **1.** Max Verstappen (Red Bull) – Qualifying Position: 1, Starting Grid: 1 (Q1: ""1:11.317"", Q2: ""1:10.927"", Q3: ""1:10.342"")
+* **2.** Charles Leclerc (Ferrari) – Qualifying Position: 2, Starting Grid: 2 (Q1: ""1:11.443"", Q2: ""1:09.988"", Q3: ""1:10.363"")
+* **3.** Carlos Sainz (Ferrari) – Qualifying Position: 3, Starting Grid: 3 (Q1: ""1:11.767"", Q2: ""1:10.814"", Q3: ""1:10.434"")
+* **4.** Lewis Hamilton (Mercedes) – Qualifying Position: 4, Starting Grid: 4 (Q1: ""1:11.331"", Q2: ""1:11.075"", Q3: ""1:10.648"")
+* **5.** Sergio Pérez (Red Bull) – Qualifying Position: 5, Starting Grid: 5 (Q1: ""1:11.641"", Q2: ""1:11.314"", Q3: ""1:11.077"")
+* **6.** George Russell (Mercedes) – Qualifying Position: 6, Starting Grid: 6 (Q1: ""1:11.561"", Q2: ""1:10.824"", Q3: ""1:11.147"")
+* **7.** Lando Norris (McLaren) – Qualifying Position: 7, Starting Grid: 7 (Q1: ""1:11.556"", Q2: ""1:11.116"", Q3: ""1:11.174"")
+* **8.** Mick Schumacher (Haas F1 Team) – Qualifying Position: 8, Starting Grid: 8 (Q1: ""1:11.741"", Q2: ""1:11.420"", Q3: ""1:11.442"")
+* **9.** Yuki Tsunoda (AlphaTauri) – Qualifying Position: 9, Starting Grid: 9 (Q1: ""1:11.427"", Q2: ""1:11.428"", Q3: ""1:12.556"")
+* **10.** Lance Stroll (Aston Martin) – Qualifying Position: 10, Starting Grid: 10 (Q1: ""1:11.568"", Q2: ""1:11.416"", Q3: not recorded)
+
+For all listed drivers, their qualifying positions and starting grid positions are the same. (Note: Lance Stroll's Q3 time is not recorded).
+
+This data covers the recorded qualifying positions, starting grid positions, and session times for the 2022 Dutch Grand Prix available in this dataset.","1","1","5","0","","",""
+"Hamza","2026-12-09","q18","QA-016/1","Show the qualifying order for the 2022 Dutch Grand Prix.","Q18 · openrouter:nvidia/nemotron-3.5-lightning:free","**Qualifying Order – 2022 Dutch Grand Prix**  
+1. Max Verstappen (Red Bull) – Qualifying Position: 1, Starting Grid: 1  
+2. Charles Leclerc (Ferrari) – Qualifying Position: 2, Starting Grid: 2  
+3. Carlos Sainz (Ferrari) – Qualifying Position: 3, Starting Grid: 3  
+4. Lewis Hamilton (Mercedes) – Qualifying Position: 4, Starting Grid: 4  
+5. Sergio Pérez (Red Bull) – Qualifying Position: 5, Starting Grid: 5  
+6. George Russell (Mercedes) – Qualifying Position: 6, Starting Grid: 6  
+7. Lando Norris (McLaren) – Qualifying Position: 7, Starting Grid: 7  
+8. Mick Schumacher (Haas F1 Team) – Qualifying Position: 8, Starting Grid: 8  
+9. Yuki Tsunoda (AlphaTauri) – Qualifying Position: 9, Starting Grid: 9  
+10. Lance Stroll (Aston Martin) – Qualifying Position: 10, Starting Grid: 10  
+
+Qualifying position and starting grid are the same for all listed drivers; no differences are recorded in this dataset.  
+
+The data covers qualifying position and starting grid for the top 10 qualifiers at the 2022 Dutch Grand Prix as retrieved from this dataset; it does not include the full race grid, penalties beyond the recorded status, or data from other seasons.","1","1","5","0","","",""
+"Hamza","2026-12-09","q19","QA-018/1","At the 2023 Las Vegas Grand Prix, who gained the most positions from the grid to the finish?","Q19 · groq:openai/gpt-oss-120b","Lance Stroll gained the most positions, improving by **14** places from his grid slot of 19 to finish 5.
+
+The figures cover places gained for drivers at the 2023 Las Vegas Grand Prix and exclude any driver starting from grid 0 or without an official finishing position.","1","1","5","0","","",""
+"Hamza","2026-12-09","q19","QA-018/1","At the 2023 Las Vegas Grand Prix, who gained the most positions from the grid to the finish?","Q19 · gemini:gemini-3.5-flash-lite","At the 2023 Las Vegas Grand Prix, Lance Stroll for Aston Martin gained the most positions from the grid to the finish, moving up 14 places from a grid position of 19 to finish in 5th place.
+
+Here are the drivers who made up the top positions gained at this event:
+- Lance Stroll (Aston Martin): Grid 19, Finish 5, Places Gained 14
+- Esteban Ocon (Alpine F1 Team): Grid 16, Finish 4, Places Gained 12
+- Sergio Pérez (Red Bull): Grid 11, Finish 3, Places Gained 8
+- Oscar Piastri (McLaren): Grid 18, Finish 10, Places Gained 8
+- Carlos Sainz (Ferrari): Grid 12, Finish 6, Places Gained 6
+
+Places gained are calculated as the grid slot minus the finishing order, excluding grid 0 (such as a pit-lane start) and drivers without an official finishing position, covering the Las Vegas Grand Prix in 2023.","1","1","5","0","","",""
+"Hamza","2026-12-09","q19","QA-018/1","At the 2023 Las Vegas Grand Prix, who gained the most positions from the grid to the finish?","Q19 · openrouter:nvidia/nemotron-3.5-lightning:free","Lance Stroll gained the most positions from grid to finish at the 2023 Las Vegas Grand Prix, moving from 19th on the grid to 5th at the finish, a gain of 14 places. The other drivers' gains were: Esteban Ocon 12 places (grid 16 to finish 4), Sergio Pérez 8 places (grid 11 to finish 3), Oscar Piastri 8 places (grid 18 to finish 10), and Carlos Sainz 6 places (grid 12 to finish 6). These figures cover the five drivers at the 2023 Las Vegas Grand Prix, computing places gained as grid position minus finishing order.","1","1","5","0","","",""
+"Hamza","2026-12-09","q20","QA-050/1","During 2016, how many pole positions did Nico Rosberg take?","Q20 · groq:openai/gpt-oss-120b","Nico Rosberg took **8** pole positions in 2016.
+
+These figures cover Nico Rosberg’s pole‑position count for the 2016 season only.","1","1","5","0","","",""
+"Hamza","2026-12-09","q20","QA-050/1","During 2016, how many pole positions did Nico Rosberg take?","Q20 · gemini:gemini-3.5-flash-lite","During 2016, Nico Rosberg took 8 pole positions.
+
+A pole here means starting from grid position 1 (all eras), which can differ from finishing first in qualifying when penalties apply.","1","1","5","0","","",""
+"Hamza","2026-12-09","q20","QA-050/1","During 2016, how many pole positions did Nico Rosberg take?","Q20 · openrouter:nvidia/nemotron-3.5-lightning:free","The retrieved row records `Poles: 8` for Nico Rosberg during 2016.
+
+The figures cover Nico Rosberg's 2016 season, where a pole position means starting from grid position 1; the data excludes grid 0 (pit-lane) starts and notes that a pole can differ from qualifying position when penalties apply.","1","1","5","0","","",""
+"Hamza","2026-12-09","q21","QA-019/1","Which pit stop was quickest during the 2022 Bahrain Grand Prix?","Q21 · groq:openai/gpt-oss-120b","The quickest pit stop at the 2022 Bahrain Grand Prix was **Sergio Pérez’s** stop 2 on lap 33, recorded with a duration of **“24.173”** seconds ( **24173**  milliseconds).
+
+*The pit‑stop figures only cover the 2022 Bahrain Grand Prix and include the stops shown in the retrieved rows.*","1","1","5","0","","",""
+"Hamza","2026-12-09","q21","QA-019/1","Which pit stop was quickest during the 2022 Bahrain Grand Prix?","Q21 · gemini:gemini-3.5-flash-lite","The quickest pit stop during the 2022 Bahrain Grand Prix was made by Sergio Pérez during stop number 2 on lap 33, with a duration of ""24.173"" (24,173 milliseconds). 
+
+Pit-stop data starts in 2011, and duration represents pit-lane time rather than just stationary time.","1","1","5","0","","",""
+"Hamza","2026-12-09","q21","QA-019/1","Which pit stop was quickest during the 2022 Bahrain Grand Prix?","Q21 · openrouter:nvidia/nemotron-3.5-lightning:free","The quickest pit stop was Sergio Pérez's Stop 2 on Lap 33, with a duration of 24.173 milliseconds (24173 ms). 
+
+Other recorded stops from the 2022 Bahrain Grand Prix: Yuki Tsunoda Stop 3 Lap 44 24.188 ms (24188), Esteban Ocon Stop 3 Lap 43 24.233 ms (24233), Carlos Sainz Stop 3 Lap 44 24.287 ms (24287), Yuki Tsunoda Stop 2 Lap 29 24.350 ms (24350).
+
+Scope: Pit-stop durations are recorded as pit-lane time, ordered by milliseconds, with data available from 2011 onward.","1","1","5","0","","",""
+"Hamza","2026-12-09","q22","QA-020/1","For the 2023 Spanish Grand Prix, give the mean number of pit stops per driver.","Q22 · groq:openai/gpt-oss-120b","For the 2023 Spanish Grand Prix, the average number of pit stops per classified finisher was **2.15**.
+
+*This figure covers only drivers classified as finishers (status “Finished” or starting with “+”) and excludes any non‑classified drivers; it applies to races that have pit‑stop data (from 2011 onward).*","1","1","5","0","","",""
+"Hamza","2026-12-09","q22","QA-020/1","For the 2023 Spanish Grand Prix, give the mean number of pit stops per driver.","Q22 · gemini:gemini-3.5-flash-lite","For the 2023 Spanish Grand Prix, the mean number of pit stops per classified finisher was 2.15. 
+
+This covers the average stops per classified finisher (status 'Finished' or starting with '+'), counting classified finishers who made no stop, while stops by other drivers are excluded.","1","1","5","0","","",""
+"Hamza","2026-12-09","q22","QA-020/1","For the 2023 Spanish Grand Prix, give the mean number of pit stops per driver.","Q22 · openrouter:nvidia/nemotron-3.5-lightning:free","The mean number of pit stops per classified finisher at the 2023 Spanish Grand Prix is 2.15 (Average_Stops_Per_Classified_Finisher: 2.15).  
+The average is calculated per classified finisher (including those who made no stop), excludes stops by non-classified drivers, and is based on races with pit-stop data from 2011 onwards.","1","1","5","0","","",""
+"Hamza","2026-12-09","q23","QA-021/1","On which laps did Sergio Perez pit during the 2021 French Grand Prix?","Q23 · groq:openai/gpt-oss-120b","Sergio Pérez made a pit stop on **lap 24** during the 2021 French Grand Prix (the only stop recorded for him).
+
+*Pit‑stop data in this dataset starts from 2011 and includes only the lap numbers that are listed for each driver, such as the lap 24 stop for Pérez at the 2021 French Grand Prix.*","1","1","5","0","","",""
+"Hamza","2026-12-09","q23","QA-021/1","On which laps did Sergio Perez pit during the 2021 French Grand Prix?","Q23 · gemini:gemini-3.5-flash-lite","During the 2021 French Grand Prix, Sergio Pérez made his pit stop on lap 24.
+
+Pit-stop data starts in 2011. Duration is pit-lane time, not only stationary time.","1","1","5","0","","",""
+"Hamza","2026-12-09","q23","QA-021/1","On which laps did Sergio Perez pit during the 2021 French Grand Prix?","Q23 · openrouter:nvidia/nemotron-3.5-lightning:free","Sergio Pérez pitted on Lap 24 during the 2021 French Grand Prix. The record shows Stop number 1 on Lap 24, with a duration of 29.682 (29682 milliseconds) and a total of 1 stop.
+
+The pit-stop data covers records from 2011 onwards, with duration reflecting pit-lane time rather than stationary time only.","1","1","4","0","","",""
+"Hamza","2026-12-09","q24","QA-051/1","Across 2022, how many pit stops did Valtteri Bottas make?","Q24 · groq:openai/gpt-oss-120b","In the 2022 season, **Valtteri Bottas** made **31** total pit stops.
+
+*The data covers pit‑stop figures for Valtteri Bottas in the 2022 season; pit‑stop data starts in 2011 and the durations include pit‑lane time, not only stationary time.*","1","0","5","0","","",""
+"Hamza","2026-12-09","q24","QA-051/1","Across 2022, how many pit stops did Valtteri Bottas make?","Q24 · gemini:gemini-3.5-flash-lite","Across the 2022 season, Valtteri Bottas made a total of 31 pit stops.
+
+Pit-stop data starts in 2011. Duration is pit-lane time, not only stationary time. The average includes very long stops, for example during race suspensions.","1","1","5","0","","",""
+"Hamza","2026-12-09","q24","QA-051/1","Across 2022, how many pit stops did Valtteri Bottas make?","Q24 · openrouter:nvidia/nemotron-3.5-lightning:free","Valtteri Bottas made 31 pit stops across 2022 (Total Stops: 31).
+
+These pit-stop figures cover Valtteri Bottas in 2022, recorded from 2011 onwards as pit-lane time, and include stops during race suspensions or other extended pauses.","1","1","4","0","","",""
+"Hamza","2026-12-09","q25","QA-023/1","Name the driver who led the Grand Prix points totals for 2009.","Q25 · groq:openai/gpt-oss-120b","The driver who led the Grand Prix points totals for 2009 is **Jenson Button**, with **95.0** Grand Prix points.
+
+The data shown covers the top five drivers for the 2009 season and includes only Grand Prix points (sprint points are not in the dataset).","1","1","5","0","","",""
+"Hamza","2026-12-09","q25","QA-023/1","Name the driver who led the Grand Prix points totals for 2009.","Q25 · gemini:gemini-3.5-flash-lite","Based on the data for the 2009 season, Jenson Button led the Grand Prix points totals with 95.0 Grand Prix points and 6 wins. 
+
+Points are Grand Prix points only: sprint points are not in the knowledge graph.","1","1","5","0","","",""
+"Hamza","2026-12-09","q25","QA-023/1","Name the driver who led the Grand Prix points totals for 2009.","Q25 · openrouter:nvidia/nemotron-3.5-lightning:free","Jenson Button (95.0 Grand Prix points)
+
+Scope: The figures represent Grand Prix points for the 2009 season, excluding sprint points and official championship standings adjustments (before 1991, only a driver's best results counted).","1","1","5","0","","",""
+"Hamza","2026-12-09","q26","QA-052/1","List the constructors that participated in the 2015 season.","Q26 · groq:openai/gpt-oss-120b","**Constructors that appear in the 2015 season data**
+
+- Ferrari  
+- Force India  
+- Lotus F1  
+- McLaren  
+- Mercedes  
+- Red Bull  
+- Sauber  
+- Toro Rosso  
+- Williams  
+- Manor Marussia  
+
+These figures cover constructors that are recorded as having participated (appearing in a race result, including entries that did not start) in the 2015 season.","1","1","5","0","","",""
+"Hamza","2026-12-09","q26","QA-052/1","List the constructors that participated in the 2015 season.","Q26 · gemini:gemini-3.5-flash-lite","Here are the constructors that participated in the 2015 season based on the provided records:
+
+* Ferrari
+* Force India
+* Lotus F1
+* McLaren
+* Mercedes
+* Red Bull
+* Sauber
+* Toro Rosso
+* Williams
+* Manor Marussia
+
+Participation means appearing in a race result, which includes entries that did not start.","1","1","5","0","","",""
+"Hamza","2026-12-09","q26","QA-052/1","List the constructors that participated in the 2015 season.","Q26 · openrouter:nvidia/nemotron-3.5-lightning:free","Ferrari  
+Force India  
+Lotus F1  
+McLaren  
+Mercedes  
+Red Bull  
+Sauber  
+Toro Rosso  
+Williams  
+Manor Marussia  
+
+The figures cover constructor entries appearing in race results for the 2015 season, including entries that did not start.","1","1","5","0","","",""
+"Hamza","2026-12-09","q27","QA-022/1","Give me the race schedule for the 2017 season.","Q27 · groq:openai/gpt-oss-120b","**2017 Formula 1 race schedule**
+
+| Round | Grand Prix | Date | Circuit |
+|-------|------------|------|---------|
+| 1 | Australian Grand Prix | 2017‑03‑26 | Albert Park Grand Prix Circuit |
+| 2 | Chinese Grand Prix | 2017‑04‑09 | Shanghai International Circuit |
+| 3 | Bahrain Grand Prix | 2017‑04‑16 | Bahrain International Circuit |
+| 4 | Russian Grand Prix | 2017‑04‑30 | Sochi Autodrom |
+| 5 | Spanish Grand Prix | 2017‑05‑14 | Circuit de Barcelona‑Catalunya |
+| 6 | Monaco Grand Prix | 2017‑05‑28 | Circuit de Monaco |
+| 7 | Canadian Grand Prix | 2017‑06‑11 | Circuit Gilles Villeneuve |
+| 8 | Azerbaijan Grand Prix | 2017‑06‑25 | Baku City Circuit |
+| 9 | Austrian Grand Prix | 2017‑07‑09 | Red Bull Ring |
+| 10 | British Grand Prix | 2017‑07‑16 | Silverstone Circuit |
+| 11 | Hungarian Grand Prix | 2017‑07‑30 | Hungaroring |
+| 12 | Belgian Grand Prix | 2017‑08‑27 | Circuit de Spa‑Francorchamps |
+| 13 | Italian Grand Prix | 2017‑09‑03 | Autodromo Nazionale di Monza |
+| 14 | Singapore Grand Prix | 2017‑09‑17 | Marina Bay Street Circuit |
+| 15 | Malaysian Grand Prix | 2017‑10‑01 | Sepang International Circuit |
+| 16 | Japanese Grand Prix | 2017‑10‑08 | Suzuka Circuit |
+| 17 | United States Grand Prix | 2017‑10‑22 | Circuit of the Americas |
+| 18 | Mexican Grand Prix | 2017‑10‑29 | Autódromo Hermanos Rodríguez |
+| 19 | Brazilian Grand Prix | 2017‑11‑12 | Autódromo José Carlos Pace |
+| 20 | Abu Dhabi Grand Prix | 2017‑11‑26 | Yas Marina Circuit |
+
+The data covers the 20 Grands Prix recorded for the 2017 season.","1","1","5","0","","",""
+"Hamza","2026-12-09","q27","QA-022/1","Give me the race schedule for the 2017 season.","Q27 · gemini:gemini-3.5-flash-lite","Here is the race schedule for the 2017 season:
+
+* Round 1: Australian Grand Prix on 2017-03-26 at the Albert Park Grand Prix Circuit
+* Round 2: Chinese Grand Prix on 2017-04-09 at the Shanghai International Circuit
+* Round 3: Bahrain Grand Prix on 2017-04-16 at the Bahrain International Circuit
+* Round 4: Russian Grand Prix on 2017-04-30 at the Sochi Autodrom
+* Round 5: Spanish Grand Prix on 2017-05-14 at the Circuit de Barcelona-Catalunya
+* Round 6: Monaco Grand Prix on 2017-05-28 at the Circuit de Monaco
+* Round 7: Canadian Grand Prix on 2017-06-11 at the Circuit Gilles Villeneuve
+* Round 8: Azerbaijan Grand Prix on 2017-06-25 at the Baku City Circuit
+* Round 9: Austrian Grand Prix on 2017-07-09 at the Red Bull Ring
+* Round 10: British Grand Prix on 2017-07-16 at the Silverstone Circuit
+* Round 11: Hungarian Grand Prix on 2017-07-30 at the Hungaroring
+* Round 12: Belgian Grand Prix on 2017-08-27 at the Circuit de Spa-Francorchamps
+* Round 13: Italian Grand Prix on 2017-09-03 at the Autodromo Nazionale di Monza
+* Round 14: Singapore Grand Prix on 2017-09-17 at the Marina Bay Street Circuit
+* Round 15: Malaysian Grand Prix on 2017-10-01 at the Sepang International Circuit
+* Round 16: Japanese Grand Prix on 2017-10-08 at the Suzuka Circuit
+* Round 17: United States Grand Prix on 2017-10-22 at the Circuit of the Americas
+* Round 18: Mexican Grand Prix on 2017-10-29 at the Autódromo Hermanos Rodríguez
+* Round 19: Brazilian Grand Prix on 2017-11-12 at the Autódromo José Carlos Pace
+* Round 20: Abu Dhabi Grand Prix on 2017-11-26 at the Yas Marina Circuit
+
+Grands Prix recorded for the season.","1","1","5","0","","",""
+"Hamza","2026-12-09","q27","QA-022/1","Give me the race schedule for the 2017 season.","Q27 · openrouter:nvidia/nemotron-3.5-lightning:free","2017 Season Race Schedule:
+- Round 1: Australian Grand Prix, 2017-03-26, Albert Park Grand Prix Circuit  
+- Round 2: Chinese Grand Prix, 2017-04-09, Shanghai International Circuit  
+- Round 3: Bahrain Grand Prix, 2017-04-16, Bahrain International Circuit  
+- Round 4: Russian Grand Prix, 2017-04-30, Sochi Autodrom  
+- Round 5: Spanish Grand Prix, 2017-05-14, Circuit de Barcelona-Catalunya  
+- Round 6: Monaco Grand Prix, 2017-05-28, Circuit de Monaco  
+- Round 7: Canadian Grand Prix, 2017-06-11, Circuit Gilles Villeneuve  
+- Round 8: Azerbaijan Grand Prix, 2017-06-25, Baku City Circuit  
+- Round 9: Austrian Grand Prix, 2017-07-09, Red Bull Ring  
+- Round 10: British Grand Prix, 2017-07-16, Silverstone Circuit  
+- Round 11: Hungarian Grand Prix, 2017-07-30, Hungaroring  
+- Round 12: Belgian Grand Prix, 2017-08-27, Circuit de Spa-Francorchamps  
+- Round 13: Italian Grand Prix, 2017-09-03, Autodromo Nazionale di Monza  
+- Round 14: Singapore Grand Prix, 2017-09-17, Marina Bay Street Circuit  
+- Round 15: Malaysian Grand Prix, 2017-10-01, Sepang International Circuit  
+- Round 16: Japanese Grand Prix, 2017-10-08, Suzuka Circuit  
+- Round 17: United States Grand Prix, 2017-10-22, Circuit of the Americas  
+- Round 18: Mexican Grand Prix, 2017-10-29, Autódromo Hermanos Rodríguez  
+- Round 19: Brazilian Grand Prix, 2017-11-12, Autódromo José Carlos Pace  
+- Round 20: Abu Dhabi Grand Prix, 2017-11-26, Yas Marina Circuit  
+
+The data covers all Grands Prix recorded for the 2017 season.","1","1","5","0","","",""
+"Hamza","2026-12-09","q28","QA-024/1","Show the drivers whose primary team changed between 2018 and 2019.","Q28 · groq:openai/gpt-oss-120b","**Drivers whose primary team changed between 2018 and 2019**
+
+- Pierre Gasly – from **Toro Rosso** to **Red Bull**  
+- Charles Leclerc – from **Sauber** to **Ferrari**  
+- Sergio Pérez – from **Force India** to **Racing Point**  
+- Daniel Ricciardo – from **Red Bull** to **Renault**  
+- Kimi Räikkönen – from **Ferrari** to **Alfa Romeo**  
+- Carlos Sainz – from **Renault** to **McLaren**  
+- Lance Stroll – from **Williams** to **Racing Point**  
+
+These figures cover primary‑team changes for drivers who have entries in both the 2018 and 2019 seasons; drivers without entries in both seasons or other seasons are not included.","1","1","5","0","","",""
+"Hamza","2026-12-09","q28","QA-024/1","Show the drivers whose primary team changed between 2018 and 2019.","Q28 · gemini:gemini-3.5-flash-lite","Between 2018 and 2019, the following drivers changed their primary team:
+
+* Pierre Gasly (Old Team: Toro Rosso, New Team: Red Bull)
+* Charles Leclerc (Old Team: Sauber, New Team: Ferrari)
+* Sergio Pérez (Old Team: Force India, New Team: Racing Point)
+* Daniel Ricciardo (Old Team: Red Bull, New Team: Renault)
+* Kimi Räikkönen (Old Team: Ferrari, New Team: Alfa Romeo)
+* Carlos Sainz (Old Team: Renault, New Team: McLaren)
+* Lance Stroll (Old Team: Williams, New Team: Racing Point)
+
+The data covers drivers whose primary team changed between the 2018 and 2019 seasons, comparing each driver's primary team in the two seasons only (the one with most entries; ties go to the lower constructor id) and including only drivers with entries in both, where a renamed team counts as a change.","1","1","5","0","","",""
+"Hamza","2026-12-09","q28","QA-024/1","Show the drivers whose primary team changed between 2018 and 2019.","Q28 · openrouter:nvidia/nemotron-3.5-lightning:free","Drivers whose primary team changed between 2018 and 2019 (as retrieved):
+- Pierre Gasly: Old Team Toro Rosso → New Team Red Bull
+- Charles Leclerc: Old Team Sauber → New Team Ferrari
+- Sergio Pérez: Old Team Force India → New Team Racing Point
+- Daniel Ricciardo: Old Team Red Bull → New Team Renault
+- Kimi Räikkönen: Old Team Ferrari → New Team Alfa Romeo
+- Carlos Sainz: Old Team Renault → New Team McLaren
+- Lance Stroll: Old Team Williams → New Team Racing Point
+
+The data compares each driver's primary team in the two seasons only (the one with most entries; ties go to the lower constructor id). Only drivers with entries in both seasons are included, and a renamed team counts as a change.","1","1","5","0","","",""
+"Hamza","2026-12-09","q29","QA-002/1","Give me the retirement reasons recorded for Carlos Sainz during 2022.","Q29 · groq:openai/gpt-oss-120b","The recorded retirement reasons for **Carlos Sainz** in **2022** are:
+
+- Accident  
+- Collision  
+- Collision damage  
+- Hydraulics  
+- Power Unit  
+- Spun off  
+
+These entries reflect the retirement reasons that were recorded in the dataset for Carlos Sainz during the 2022 season; they are not verified causes and may not include every retirement incident.","1","1","5","0","","",""
+"Hamza","2026-12-09","q29","QA-002/1","Give me the retirement reasons recorded for Carlos Sainz during 2022.","Q29 · gemini:gemini-3.5-flash-lite","For Carlos Sainz during 2022, the recorded retirement reasons are:
+- Accident
+- Collision
+- Collision damage
+- Hydraulics
+- Power Unit
+- Spun off
+
+These figures cover recorded result-entry labels for Carlos Sainz during the 2022 season.","1","1","5","0","","",""
+"Hamza","2026-12-09","q29","QA-002/1","Give me the retirement reasons recorded for Carlos Sainz during 2022.","Q29 · openrouter:nvidia/nemotron-3.5-lightning:free","Recorded retirement reason labels for Carlos Sainz (2022) from the retrieved rows:
+- Accident
+- Collision
+- Collision damage
+- Hydraulics
+- Power Unit
+- Spun off
+
+Each entry carries outcome code R (recorded retirement). These are result-entry labels; they do not constitute verified root causes or unique physical incidents.
+
+The data covers recorded retirement reason entries for Carlos Sainz in the 2022 season as extracted from the knowledge graph, and excludes unverified root causes, physical incident details, or complete season coverage.","1","1","5","0","","",""
+"Hamza","2026-12-09","q30","QA-012/1","Give the drivers who retired at the 2021 Azerbaijan Grand Prix and their recorded reasons.","Q30 · groq:openai/gpt-oss-120b","**Drivers who have a recorded retirement (Outcome Code “R”) at the 2021 Azerbaijan Grand Prix and their recorded reasons**
+
+- Esteban Ocon – Turbo  
+- George Russell – Gearbox  
+- Lance Stroll – Accident  
+- Max Verstappen – Accident  
+
+These entries are the only recorded retirements present in the retrieved data for the 2021 Azerbaijan Grand Prix; other retirements (if any) are not included in this dataset.","1","1","5","0","","",""
+"Hamza","2026-12-09","q30","QA-012/1","Give the drivers who retired at the 2021 Azerbaijan Grand Prix and their recorded reasons.","Q30 · gemini:gemini-3.5-flash-lite","Here are the drivers who retired at the 2021 Azerbaijan Grand Prix and their recorded reasons:
+
+* **Esteban Ocon** (Alpine F1 Team) — Recorded outcome: recorded retirement. Recorded reason: Turbo.
+* **George Russell** (Williams) — Recorded outcome: recorded retirement. Recorded reason: Gearbox.
+* **Lance Stroll** (Aston Martin) — Recorded outcome: recorded retirement. Recorded reason: Accident.
+* **Max Verstappen** (Red Bull) — Recorded outcome: recorded retirement. Recorded reason: Accident.
+
+The data covers recorded result-entry labels for the 2021 Azerbaijan Grand Prix, not verified root causes or unique physical incidents.","1","1","4","0","","",""
+"Hamza","2026-12-09","q30","QA-012/1","Give the drivers who retired at the 2021 Azerbaijan Grand Prix and their recorded reasons.","Q30 · openrouter:nvidia/nemotron-3.5-lightning:free","- Esteban Ocon: Turbo  
+- George Russell: Gearbox  
+- Lance Stroll: Accident  
+- Max Verstappen: Accident  
+
+These records show recorded retirements and their labelled reasons for the 2021 Azerbaijan Grand Prix as result-entry tags from the knowledge graph; they are not verified physical causes, nor do they cover all drivers or the full season.","1","1","5","0","","",""
+"Hamza","2026-12-09","q31","QA-ISSUE-1/1","What issue was recorded for Gasly at Monza in 2021?","Q31 · groq:openai/gpt-oss-120b","The recorded issue for **Pierre Gasly** at the **2021 Italian Grand Prix** (Monza) is **“Suspension.”**  
+
+This information comes from the recorded result‑entry label for Gasly’s 2021 race at Monza and does not represent a verified technical cause.","1","1","5","0","","",""
+"Hamza","2026-12-09","q31","QA-ISSUE-1/1","What issue was recorded for Gasly at Monza in 2021?","Q31 · gemini:gemini-3.5-flash-lite","For the 2021 Italian Grand Prix at Monza, Pierre Gasly driving for AlphaTauri had the recorded issue of Suspension and the recorded outcome of a recorded retirement (Outcome Code: R).
+
+The figures cover recorded result-entry labels for Pierre Gasly at the 2021 Italian Grand Prix.","1","1","4","0","","",""
+"Hamza","2026-12-09","q31","QA-ISSUE-1/1","What issue was recorded for Gasly at Monza in 2021?","Q31 · openrouter:nvidia/nemotron-3.5-lightning:free","The recorded issue/status for Pierre Gasly at the 2021 Italian Grand Prix (Monza) is **Suspension**.
+
+The figures cover recorded result-entry labels for Pierre Gasly at the 2021 Italian Grand Prix, excluding verified root causes, physical incidents, and statistical rates.","1","1","5","0","","",""
+"Hamza","2026-12-09","q32","QA-ISSUE-2/1","What were the most common recorded issues for Ferrari in 2022?","Q32 · groq:openai/gpt-oss-120b","**Ferrari – recorded issues in 2022**
+
+| Recorded issue | Outcome code(s) | Count |
+|----------------|----------------|-------|
+| Accident | R | 2 |
+| Power Unit | R | 2 |
+| Collision | R | 1 |
+| Collision damage | R | 1 |
+| Hydraulics | R | 1 |
+| Spun off* | R | 1 |
+| Turbo | R | 1 |
+
+\*“Spun off” is marked as an ambiguous reason in the data.
+
+These figures cover the recorded result‑entry issues for Ferrari during the 2022 season; they are not verified root causes and only reflect the entries present in the retrieved dataset.","1","1","4","0","","",""
+"Hamza","2026-12-09","q32","QA-ISSUE-2/1","What were the most common recorded issues for Ferrari in 2022?","Q32 · gemini:gemini-3.5-flash-lite","For Ferrari in 2022, the recorded issues and their result entries (with an outcome code of R indicating a recorded retirement) were:
+
+* Accident: 2 entries
+* Power Unit: 2 entries
+* Collision: 1 entry
+* Collision damage: 1 entry
+* Hydraulics: 1 entry
+* Spun off: 1 entry
+* Turbo: 1 entry
+
+The data covers recorded result-entry labels for Ferrari in 2022 and excludes verified root causes or unique physical incidents.","1","1","5","0","","",""
+"Hamza","2026-12-09","q32","QA-ISSUE-2/1","What were the most common recorded issues for Ferrari in 2022?","Q32 · openrouter:nvidia/nemotron-3.5-lightning:free","Recorded issues for Ferrari in 2022 (as retrieved):
+- Accident: 2 entries  
+- Power Unit: 2 entries  
+- Collision: 1 entry  
+- Collision damage: 1 entry  
+- Hydraulics: 1 entry  
+- Spun off: 1 entry  
+- Turbo: 1 entry  
+
+The issues with the highest entry counts in this set are ""Accident"" and ""Power Unit"", each with 2 entries. All other listed issues have 1 entry each.
+
+Coverage scope: The figures are recorded result-entry labels for Ferrari in 2022, separating reason and outcome codes (R, W, F, N, D, E). Counts are result entries, not verified root causes or unique physical incidents. Outcome codes such as withdrawal (W) do not universally mean non-start, and not classified (N), disqualification (D), and exclusion (E) are distinct statuses. Mechanical family groupings are conservative analyst groupings. Counts are not deduplicated for shared entries. No retirement rates or causal explanations are calculated. The retrieval covers only the rows shown.","0","0","5","0","","",""
+"Hamza","2026-12-09","q33","QA-034/1","Give the total number of driver records stored in the database.","Application reply","I'm not sure what you're asking. Could you rephrase your question?","","","5","0","1","",""
+"Hamza","2026-12-09","q34","QA-035/1","What is the earliest year with qualifying data in this database?","Application reply","I don't have the knowledge to answer that question.","","","5","0","1","",""
+"Hamza","2026-12-09","q35","QA-036/1","Show status descriptions containing the word accident.","Application reply","I don't have the knowledge to answer that question.","","","5","0","1","",""
+"Hamza","2026-12-09","q36","QA-041/1","Who supplies the engine used by McLaren?","Application reply","I don't have the knowledge to answer that question.","","","5","0","1","",""
+"Hamza","2026-12-09","q37","POD-1","What is the podium probability and predicted class for Sergio Pérez at the 2024 Australian Grand Prix?","Q37 · groq:openai/gpt-oss-120b","Sergio Pérez has a **40 % chance** (probability = 0.401) of finishing on the podium at the 2024 Australian Grand Prix, which is above the model’s decision threshold of 36 % so the prediction is **“podium = true.”**  
+
+The model’s strongest upward drivers for this race are the recent constructor performance ( +8.9 pp from *constructor_podium_last5*), Pérez’s long‑term experience ( +8.1 pp from *driver_prior_appearances*), and his good starting position ( +7.4 pp from *grid* = 6). The biggest downward influences are the calendar year ( ‑8.9 pp from *year*), his age ( ‑3.8 pp from *driver_age*), and the fact that the constructor is not marked “unranked” ( ‑0.5 pp from *constructor_unranked*).  
+
+Globally, the features that most affect the model across all drivers are the starting grid (average absolute SHAP ≈ 8.8 pp), the year (≈ 6.4 pp), and recent podium form for drivers and constructors (≈ 2.4 pp each). These global importances describe the overall behavior of the model, while the percentages above reflect how the listed features specifically shift Pérez’s podium probability for this race. The model relies on these statistical patterns; it does not claim any causal relationship.","1","1","4","1","","1",""
+"Hamza","2026-12-09","q37","POD-1","What is the podium probability and predicted class for Sergio Pérez at the 2024 Australian Grand Prix?","Q37 · gemini:gemini-3.5-flash-lite","For the 2024 Australian Grand Prix, the model predicts a podium finish for Sergio Pérez with a probability of 40.07%, which is above the 36.0% threshold (yielding a predicted class of true, compared to a baseline probability of 14.71%). The model relies on patterns learned from historical data rather than causation. For this specific prediction, the strongest upward features pushing the probability up are `constructor_podium_last5` (+8.95 percentage points), `driver_prior_appearances` (+8.08 percentage points), and `grid` (+7.42 percentage points). Conversely, the strongest downward features pulling the probability down are `year` (-8.93 percentage points), `driver_age` (-3.82 percentage points), and `constructor_unranked` (-0.51 percentage points). Globally across all predictions, the model relies most heavily on `grid` (mean absolute SHAP of 8.80) and `year` (mean absolute SHAP of 6.41), whereas features like `constructor_unranked` (mean absolute SHAP of 0.19) have much lower overall importance.","1","1","4","1","","1",""
+"Hamza","2026-12-09","q37","POD-1","What is the podium probability and predicted class for Sergio Pérez at the 2024 Australian Grand Prix?","Q37 · openrouter:nvidia/nemotron-3.5-lightning:free","Sergio Pérez has a 40.1% predicted probability of a podium finish at the 2024 Australian Grand Prix, with the model predicting he will make the podium. The strongest positive SHAP contributions for this row are his constructor’s recent podium finishes (+8.95 percentage points), his extensive prior race appearances (+8.08 pp), and his 6th-grid starting position (+7.42 pp). The strongest negative contributions are the 2024 season year effect (−8.93 pp), his age of ~34.2 (−3.82 pp), and constructor unranked status (−0.51 pp). The model relies on these feature associations rather than causal links. Globally, grid position and year rank as the most influential features across all predictions, but for this specific row, constructor and driver experience dominate the positive side while the season year drives the largest negative push. The earlier race history listed for Pérez is provided only as historical context and does not directly shape this prediction’s feature values.","1","1","4","1","","1",""
+"Hamza","2026-12-09","q38","POD-2","Which pre-race feature raised the podium estimate most for Lewis Hamilton at the 2022 Singapore Grand Prix, and by about how much?","Q38 · groq:openai/gpt-oss-120b","The model’s biggest boost came from Hamilton’s **grid position** (3 → grid = 3.0), which contributed roughly **23.5 percentage points** (0.2349 × 100) to his podium probability. This is a row‑specific (local) effect; globally, “grid” has the highest mean absolute SHAP (≈8.8 %) but the per‑race impact here is far larger than any other feature.","1","1","4","1","","1",""
+"Hamza","2026-12-09","q38","POD-2","Which pre-race feature raised the podium estimate most for Lewis Hamilton at the 2022 Singapore Grand Prix, and by about how much?","Q38 · gemini:gemini-3.5-flash-lite","Based on the model evidence for the 2022 Singapore Grand Prix, the pre-race feature that raised the podium estimate the most is the starting **grid**, which increased the probability by approximately 23.49 percentage points. Globally across all predictions, the model relies most heavily on features like grid and year (having the highest mean absolute SHAP values), though for this specific prediction, the strongest upward push came from the grid, driver prior appearances (up 10.32 percentage points), and driver gp points before (up 8.58 percentage points). Conversely, the strongest downward features for this prediction were the year (lowering it by about 7.36 percentage points) and driver age (down 4.74 percentage points). The model bases its 60.20% podium probability on these associated patterns rather than direct causation.","1","1","4","1","","1",""
+"Hamza","2026-12-09","q38","POD-2","Which pre-race feature raised the podium estimate most for Lewis Hamilton at the 2022 Singapore Grand Prix, and by about how much?","Q38 · openrouter:nvidia/nemotron-3.5-lightning:free","For Lewis Hamilton’s 2022 Singapore Grand Prix podium prediction, the pre‑race feature that raised the estimate most was his grid position, contributing approximately +23.5 percentage points (SHAP 0.235). The strongest negative contributor was the race year, subtracting about 7.4 percentage points (SHAP −0.074). This row’s SHAP values reflect this specific prediction, whereas globally, grid position averages a much smaller impact of roughly 8.8 percentage points across all model runs. The model relies on grid position and prior appearances as its top inputs, but earlier historical races are provided only as context and do not shape the feature weights. Importantly, the model associates—not causally links—higher grid positions with increased podium probability.","1","1","4","1","","1",""
+"Hamza","2026-12-09","q39","POD-3","Which feature pushed the podium estimate down most for Lewis Hamilton at the 2024 Australian Grand Prix, and by about how much?","Q39 · groq:openai/gpt-oss-120b","The model’s biggest drag on Lewis Hamilton’s podium chance at the 2024 Australian Grand Prix comes from the **year** feature (2024), which contributes about **‑6.5 percentage points** (SHAP ≈ ‑0.065 × 100). This is the strongest negative influence, followed by his **grid‑position 11** (‑4.99 pp) and **age ≈ 39 years** (‑2.30 pp). The strongest positive lift is his **prior race appearances** (≈ 334 starts), adding roughly **+3.0 pp** (SHAP ≈ 0.030 × 100), with smaller boosts from the constructor’s historic race count and standing.  
+
+Globally, the year feature has a mean absolute SHAP of about **0.064** (≈ 6.4 pp), so its impact on this row is roughly in line with its overall importance. By contrast, driver‑prior‑appearances has a global mean absolute SHAP of 0.020 (≈ 2.0 pp), making its row‑specific boost (+3.0 pp) somewhat larger than its average contribution. The model relies on these statistical patterns rather than any causal relationship.","1","1","4","1","","1",""
+"Hamza","2026-12-09","q39","POD-3","Which feature pushed the podium estimate down most for Lewis Hamilton at the 2024 Australian Grand Prix, and by about how much?","Q39 · gemini:gemini-3.5-flash-lite","For this prediction, the model relies on patterns associated with historical features rather than causation. The strongest downward feature pushing the podium estimate down was `year` by about -6.5 percentage points, followed by `grid` by about -5.0 percentage points, and `driver_age` by about -2.3 percentage points. Conversely, the strongest upward push came from `driver_prior_appearances` by about +3.0 percentage points. While `year` is the most important feature for this specific row, globally across all predictions the model relies most heavily on `grid` on average.","1","1","4","1","","1",""
+"Hamza","2026-12-09","q39","POD-3","Which feature pushed the podium estimate down most for Lewis Hamilton at the 2024 Australian Grand Prix, and by about how much?","Q39 · openrouter:nvidia/nemotron-3.5-lightning:free","The model predicts Lewis Hamilton had only a ~1.1% chance of a podium at the 2024 Australian GP, starting from a baseline of ~14.7%. The single biggest factor pushing the estimate down is the model’s 2024 season reference, contributing about ‑6.5 percentage points (SHAP ‑0.065), followed by his grid position of 11 at roughly ‑5.0 percentage points (SHAP ‑0.050) and his age at about ‑2.3 percentage points (SHAP ‑0.023). The only feature pulling the estimate up is his career experience, with prior appearances adding roughly +3.0 percentage points (SHAP +0.030). These SHAP values are specific to this prediction row; globally, grid position and the year are the model’s most consistently important features across all races, but for this instance they shifted the probability downward. The earlier race history for Hamilton listed here is purely historical context and was not fed to the model for this prediction. All contributions represent feature associations via SHAP values, not causal effects.","1","1","4","1","","1",""
+"Hamza","2026-12-09","q40","POD-4","How did upward and downward contributions move the estimate from baseline to final podium probability for Fernando Alonso at the 2022 Singapore Grand Prix?","Q40 · groq:openai/gpt-oss-120b","The model starts from a baseline podium chance of 14.7 % for this entry. For Fernando Alonso at Singapore 2022 the biggest **up‑ward** pushes are the driver’s long career (+4.3 pp from `driver_prior_appearances` 0.0426) and his good qualifying slot (+3.9 pp from `grid` 0.0389), with a small boost from his team’s standing (+0.4 pp from `constructor_standing_before` 0.0040). The strongest **down‑ward** pulls are the year effect (‑10.1 pp from `year` ‑0.1008), his age (‑3.4 pp from `driver_age` ‑0.0341) and the fact that his constructor has not scored a podium in the last five races (‑2.5 pp from `constructor_podium_last5` ‑0.0253). These negative contributions outweigh the positives, dragging the estimate down to the final 4.3 % podium probability.
+
+Globally, the model finds `grid` (mean |SHAP| ≈ 8.8 pp) and `year` (≈ 6.4 pp) to be the most influential features across all drivers, but the row‑specific SHAP values above show how they combine for this particular prediction.  The model relies on these patterns in the data; it does not imply that any feature *causes* the outcome.","1","1","4","1","","1",""
+"Hamza","2026-12-09","q40","POD-4","How did upward and downward contributions move the estimate from baseline to final podium probability for Fernando Alonso at the 2022 Singapore Grand Prix?","Q40 · gemini:gemini-3.5-flash-lite","For Fernando Alonso at the 2022 Singapore Grand Prix, the model predicts a 4.29% podium probability, starting from a 14.71% baseline and falling short of the 36.0% threshold. The model relies on patterns associated with historical features like driver prior appearances and grid position. Globally, the model weights *grid* and *year* most heavily on average, though for this specific prediction, the strongest upward feature was driver prior appearances, which added about 4.26 percentage points, alongside the grid slot adding roughly 3.89 percentage points. Conversely, the strongest downward pressure came from the year feature, pulling the estimate down by about 10.08 percentage points, followed by driver age (-3.41 percentage points) and constructor podium last 5 (-2.53 percentage points).","1","1","4","1","","1",""
+"Hamza","2026-12-09","q40","POD-4","How did upward and downward contributions move the estimate from baseline to final podium probability for Fernando Alonso at the 2022 Singapore Grand Prix?","Q40 · openrouter:nvidia/nemotron-3.5-lightning:free","**Short explanation using only the JSON evidence:**  
+The model predicts Fernando Alonso had a 4.3% chance of a podium at the 2022 Singapore GP, starting from a baseline probability of 14.7%. The strongest upward (positive) SHAP contributions were his extensive prior race appearances (+4.3 percentage points) and grid position (+3.9 percentage points), while the strongest downward (negative) contributions were the race year (-10.1 percentage points), his age (-3.4 percentage points), and the constructor’s recent podium drought (-2.5 percentage points). These SHAP values show how each feature moved the estimate away from the baseline; the year and age pushed the probability down substantially, and Alonso’s experience and starting spot partially offset that drop. Global feature importance across all races (the mean absolute SHAP values) differs from this specific row’s contributions. The earlier race results listed are provided only as historical context and do not serve as model inputs for this prediction.
+
+**How upward and downward contributions moved the estimate from baseline to final probability:**  
+From the baseline of 14.7% down to the final 4.3% probability, the upward contributions (driver_prior_appearances +4.3pp, grid +3.9pp, constructor_standing_before +0.4pp) and downward contributions (year -10.1pp, driver_age -3.4pp, constructor_podium_last5 -2.5pp) combined to produce a net decrease of approximately 10.4 percentage points. The year effect alone accounted for over 10 points of the decline, while Alonso’s experience and grid position helped mitigate—but not reverse—the downward trend.","1","1","4","1","","1",""
