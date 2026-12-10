@@ -113,3 +113,19 @@ computation here; the integration/report owners must add final app/report run
 instructions. Work on branch Milestone3, keep the repository private until the
 required evaluation-time visibility change, and use the assignment's submission
 procedure. [Remaining Parts 4–6 work](docs/handoff.md#remaining-work-parts-46).
+
+## Final Section 6 test sets
+
+[Final questions](eval/qa_final_questions.json) contains 30 QA cases covering all eight graph question families, with ambiguous names, follow-ups, refusals and empty results, plus five named podium explanation cases. The QA evaluator uses live Neo4j reference rows and starts a fresh session for each case. The older 48-case regression set is available through `--questions graph-rag/eval/qa_questions.json`.
+
+[Open the test-set PDF](docs/Milestone_3_Test_Sets.pdf) or [inspect the saved results](eval/results/final_test_set_2026_12_10). To reproduce from the repository root in PowerShell, choose a new output directory:
+
+```powershell
+$runDir = "graph-rag/eval/results/final_test_set_rerun"
+uv run python graph-rag/scripts/evaluate_qa.py --output $runDir
+uv run python graph-rag/scripts/evaluate_final_podium.py $runDir
+uv run python graph-rag/scripts/compare_final_qa.py $runDir groq:openai/gpt-oss-120b gemini:gemini-3.5-flash-lite openrouter:nvidia/nemotron-3.5-lightning:free
+uv run --with reportlab python graph-rag/scripts/render_final_test_sets.py $runDir "$runDir/Test_Sets.pdf"
+```
+
+The third command makes separate provider calls on all 46 turns, including turns the app normally handles locally. Repeat that command to resume missing replies. The podium replay checks model predictions and SHAP against the final specification and includes the archived three-model explanations for the same inputs. Provider wording can vary between runs.

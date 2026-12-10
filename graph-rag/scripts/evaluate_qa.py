@@ -104,10 +104,12 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", type=Path, required=True, help="New output folder; existing results are never overwritten")
     parser.add_argument("--classifier", choices=("rules", "embedding"), default="rules")
+    parser.add_argument("--questions", type=Path, default=ROOT / "eval/qa_final_questions.json",
+                        help="QA specification (defaults to the final Milestone 3 test set).")
     parser.add_argument("--prompt-style", choices=STYLES, default="zero_shot")
     args = parser.parse_args()
-    source = ROOT / "eval/qa_questions.json"
-    spec = json.loads(source.read_text())
+    source = args.questions.resolve()
+    spec = json.loads(source.read_text(encoding="utf-8"))
     cases = spec["cases"]
     if len(cases) < 30 or len({c["id"] for c in cases}) != len(cases):
         raise ValueError("QA needs at least 30 uniquely identified cases")
@@ -130,7 +132,7 @@ def main():
                 "scope": "Backend functional QA on known supported wording; not unseen classifier accuracy or LLM quality",
                 "gold": "Manually specified template and slots; expected facts queried at evaluation time",
                 "limitations": "Gold template correctness is supported by separate CSV fact checks; this runner does not independently recompute every query's mathematics. No UI or prediction evaluation.",
-                "fingerprints": {str(p.relative_to(ROOT)): hashlib.sha256(p.read_bytes()).hexdigest() for p in paths}}
+                "fingerprints": {str(p.relative_to(ROOT) if p.is_relative_to(ROOT) else p): hashlib.sha256(p.read_bytes()).hexdigest() for p in paths}}
     (args.output / "manifest.json").write_text(json.dumps(manifest, indent=2) + "\n")
     classifier = rules.classify
     if args.classifier == "embedding":
@@ -180,8 +182,8 @@ def main():
                "passed_turns": sum(t["passed"] for c in results for t in c["turns"]),
                "query_fact_turns": sum(t["gold"] is not None for c in results for t in c["turns"])}
     (args.output / "report.json").write_text(json.dumps({"manifest": manifest, "summary": summary, "cases": results},
-                                                       indent=2, ensure_ascii=False, default=str) + "\n")
-    with (args.output / "qa_results.csv").open("w", newline="") as handle:
+                                                       indent=2, ensure_ascii=False, default=str) + "\n", encoding="utf-8")
+    with (args.output / "qa_results.csv").open("w", newline="", encoding="utf-8") as handle:
         writer = csv.writer(handle)
         writer.writerow(["case", "category", "turn", "question", "expected_status", "actual_status", "expected_template", "actual_template", "passed", "failures"])
         for c in results:

@@ -44,11 +44,15 @@ def test_empty_result_is_not_interchangeable_with_zero_points(qa):
     assert not checked["passed"] and "retrieved facts/order" in checked["failures"]
 
 
-def test_qa_spec_has_required_coverage_and_explicit_gold_slots(qa):
-    cases = json.loads((ROOT / "eval/qa_questions.json").read_text())["cases"]
+@pytest.mark.parametrize(("filename", "follow_up"), [
+    ("qa_questions.json", "follow_up_year"),
+    ("qa_final_questions.json", "follow_up"),
+])
+def test_qa_spec_has_required_coverage_and_explicit_gold_slots(qa, filename, follow_up):
+    cases = json.loads((ROOT / "eval" / filename).read_text(encoding="utf-8"))["cases"]
     gaz = Gazetteer.load()
     assert len(cases) >= 30 and len({c["id"] for c in cases}) == len(cases)
-    assert {"ambiguous_name","follow_up_year","out_of_scope","empty_results"} <= {c["category"] for c in cases}
+    assert {"ambiguous_name",follow_up,"out_of_scope","empty_results"} <= {c["category"] for c in cases}
     expected_families = {t.intent for t in TEMPLATES.values() if t not in PRE_RACE_TEMPLATES}
     covered = set()
     for case in cases:

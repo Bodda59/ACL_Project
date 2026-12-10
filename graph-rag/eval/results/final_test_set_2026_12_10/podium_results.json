@@ -1,0 +1,417 @@
+[
+  {
+    "id": "POD-1",
+    "question": "What is the podium probability and predicted class for Sergio Pérez at the 2024 Australian Grand Prix?",
+    "driver": "Sergio Pérez",
+    "race": "2024 Australian Grand Prix",
+    "checks": {
+      "probability": true,
+      "threshold": true,
+      "class": true,
+      "baseline": true,
+      "strongest_positive": true,
+      "strongest_negative": true
+    },
+    "passed": true,
+    "actual_finish": 5,
+    "probability": 0.4007021486759186,
+    "threshold": 0.36,
+    "predicted_podium": true,
+    "base_probability": 0.14708452881714948,
+    "contributions": [
+      [
+        "constructor_podium_last5",
+        0.08946634680275087
+      ],
+      [
+        "year",
+        -0.08933259557352662
+      ],
+      [
+        "driver_prior_appearances",
+        0.08079624102869597
+      ],
+      [
+        "grid",
+        0.07419333841936479
+      ],
+      [
+        "driver_podium_last5",
+        0.07267738130174714
+      ],
+      [
+        "driver_age",
+        -0.038187067886691774
+      ],
+      [
+        "constructor_standing_before",
+        0.03375507109073372
+      ],
+      [
+        "driver_standing_before",
+        0.030199321622938115
+      ],
+      [
+        "driver_gp_points_before",
+        0.005738865866834269
+      ],
+      [
+        "constructor_unranked",
+        -0.00506931065471607
+      ],
+      [
+        "driver_unranked",
+        -0.002969366169972799
+      ],
+      [
+        "constructor_prior_recorded_races",
+        0.002091163204455507
+      ],
+      [
+        "is_home",
+        0.0019433854468306848
+      ],
+      [
+        "no_grid_slot",
+        -0.0016851844429971003
+      ]
+    ],
+    "saved_explanations": {
+      "groq:openai/gpt-oss-120b": "Sergio Pérez has a **40 % chance** (probability = 0.401) of finishing on the podium at the 2024 Australian Grand Prix, which is above the model’s decision threshold of 36 % so the prediction is **“podium = true.”**  \n\nThe model’s strongest upward drivers for this race are the recent constructor performance ( +8.9 pp from *constructor_podium_last5*), Pérez’s long‑term experience ( +8.1 pp from *driver_prior_appearances*), and his good starting position ( +7.4 pp from *grid* = 6). The biggest downward influences are the calendar year ( ‑8.9 pp from *year*), his age ( ‑3.8 pp from *driver_age*), and the fact that the constructor is not marked “unranked” ( ‑0.5 pp from *constructor_unranked*).  \n\nGlobally, the features that most affect the model across all drivers are the starting grid (average absolute SHAP ≈ 8.8 pp), the year (≈ 6.4 pp), and recent podium form for drivers and constructors (≈ 2.4 pp each). These global importances describe the overall behavior of the model, while the percentages above reflect how the listed features specifically shift Pérez’s podium probability for this race. The model relies on these statistical patterns; it does not claim any causal relationship.",
+      "gemini:gemini-3.5-flash-lite": "For the 2024 Australian Grand Prix, the model predicts a podium finish for Sergio Pérez with a probability of 40.07%, which is above the 36.0% threshold (yielding a predicted class of true, compared to a baseline probability of 14.71%). The model relies on patterns learned from historical data rather than causation. For this specific prediction, the strongest upward features pushing the probability up are `constructor_podium_last5` (+8.95 percentage points), `driver_prior_appearances` (+8.08 percentage points), and `grid` (+7.42 percentage points). Conversely, the strongest downward features pulling the probability down are `year` (-8.93 percentage points), `driver_age` (-3.82 percentage points), and `constructor_unranked` (-0.51 percentage points). Globally across all predictions, the model relies most heavily on `grid` (mean absolute SHAP of 8.80) and `year` (mean absolute SHAP of 6.41), whereas features like `constructor_unranked` (mean absolute SHAP of 0.19) have much lower overall importance.",
+      "openrouter:nvidia/nemotron-3.5-lightning:free": "Sergio Pérez has a 40.1% predicted probability of a podium finish at the 2024 Australian Grand Prix, with the model predicting he will make the podium. The strongest positive SHAP contributions for this row are his constructor’s recent podium finishes (+8.95 percentage points), his extensive prior race appearances (+8.08 pp), and his 6th-grid starting position (+7.42 pp). The strongest negative contributions are the 2024 season year effect (−8.93 pp), his age of ~34.2 (−3.82 pp), and constructor unranked status (−0.51 pp). The model relies on these feature associations rather than causal links. Globally, grid position and year rank as the most influential features across all predictions, but for this specific row, constructor and driver experience dominate the positive side while the season year drives the largest negative push. The earlier race history listed for Pérez is provided only as historical context and does not directly shape this prediction’s feature values."
+    }
+  },
+  {
+    "id": "POD-2",
+    "question": "Which pre-race feature raised the podium estimate most for Lewis Hamilton at the 2022 Singapore Grand Prix, and by about how much?",
+    "driver": "Lewis Hamilton",
+    "race": "2022 Singapore Grand Prix",
+    "checks": {
+      "probability": true,
+      "threshold": true,
+      "class": true,
+      "baseline": true,
+      "strongest_positive": true,
+      "strongest_negative": true
+    },
+    "passed": true,
+    "actual_finish": 9,
+    "probability": 0.6020326018333435,
+    "threshold": 0.36,
+    "predicted_podium": true,
+    "base_probability": 0.14708452881714948,
+    "contributions": [
+      [
+        "grid",
+        0.23490587511825597
+      ],
+      [
+        "driver_prior_appearances",
+        0.10320173578376286
+      ],
+      [
+        "driver_gp_points_before",
+        0.08578428670761505
+      ],
+      [
+        "year",
+        -0.07361219426074185
+      ],
+      [
+        "constructor_podium_last5",
+        0.06401189565145592
+      ],
+      [
+        "driver_age",
+        -0.04736439811364233
+      ],
+      [
+        "driver_podium_last5",
+        0.0421963928334988
+      ],
+      [
+        "constructor_standing_before",
+        0.027708125386480265
+      ],
+      [
+        "driver_standing_before",
+        0.0256191306254014
+      ],
+      [
+        "constructor_unranked",
+        -0.004972796313342088
+      ],
+      [
+        "driver_unranked",
+        -0.003123533455907494
+      ],
+      [
+        "is_home",
+        0.002393025523676425
+      ],
+      [
+        "no_grid_slot",
+        -0.0020889409750358477
+      ],
+      [
+        "constructor_prior_recorded_races",
+        0.0002894685047169776
+      ]
+    ],
+    "saved_explanations": {
+      "groq:openai/gpt-oss-120b": "The model’s biggest boost came from Hamilton’s **grid position** (3 → grid = 3.0), which contributed roughly **23.5 percentage points** (0.2349 × 100) to his podium probability. This is a row‑specific (local) effect; globally, “grid” has the highest mean absolute SHAP (≈8.8 %) but the per‑race impact here is far larger than any other feature.",
+      "gemini:gemini-3.5-flash-lite": "Based on the model evidence for the 2022 Singapore Grand Prix, the pre-race feature that raised the podium estimate the most is the starting **grid**, which increased the probability by approximately 23.49 percentage points. Globally across all predictions, the model relies most heavily on features like grid and year (having the highest mean absolute SHAP values), though for this specific prediction, the strongest upward push came from the grid, driver prior appearances (up 10.32 percentage points), and driver gp points before (up 8.58 percentage points). Conversely, the strongest downward features for this prediction were the year (lowering it by about 7.36 percentage points) and driver age (down 4.74 percentage points). The model bases its 60.20% podium probability on these associated patterns rather than direct causation.",
+      "openrouter:nvidia/nemotron-3.5-lightning:free": "For Lewis Hamilton’s 2022 Singapore Grand Prix podium prediction, the pre‑race feature that raised the estimate most was his grid position, contributing approximately +23.5 percentage points (SHAP 0.235). The strongest negative contributor was the race year, subtracting about 7.4 percentage points (SHAP −0.074). This row’s SHAP values reflect this specific prediction, whereas globally, grid position averages a much smaller impact of roughly 8.8 percentage points across all model runs. The model relies on grid position and prior appearances as its top inputs, but earlier historical races are provided only as context and do not shape the feature weights. Importantly, the model associates—not causally links—higher grid positions with increased podium probability."
+    }
+  },
+  {
+    "id": "POD-3",
+    "question": "Which feature pushed the podium estimate down most for Lewis Hamilton at the 2024 Australian Grand Prix, and by about how much?",
+    "driver": "Lewis Hamilton",
+    "race": "2024 Australian Grand Prix",
+    "checks": {
+      "probability": true,
+      "threshold": true,
+      "class": true,
+      "baseline": true,
+      "strongest_positive": true,
+      "strongest_negative": true
+    },
+    "passed": true,
+    "actual_finish": 18,
+    "probability": 0.010788357816636562,
+    "threshold": 0.36,
+    "predicted_podium": false,
+    "base_probability": 0.14708452881714948,
+    "contributions": [
+      [
+        "year",
+        -0.06545372374479304
+      ],
+      [
+        "grid",
+        -0.04992857848947114
+      ],
+      [
+        "driver_prior_appearances",
+        0.030447519953161268
+      ],
+      [
+        "driver_age",
+        -0.02296083434133206
+      ],
+      [
+        "driver_podium_last5",
+        -0.016006610142880268
+      ],
+      [
+        "constructor_podium_last5",
+        -0.007881431466981295
+      ],
+      [
+        "driver_gp_points_before",
+        -0.005868519226542753
+      ],
+      [
+        "constructor_prior_recorded_races",
+        0.002628233252159589
+      ],
+      [
+        "constructor_unranked",
+        -0.0018855858994182972
+      ],
+      [
+        "driver_standing_before",
+        -0.0016370900158346358
+      ],
+      [
+        "constructor_standing_before",
+        0.0015434763004696925
+      ],
+      [
+        "is_home",
+        0.0007953719649007215
+      ],
+      [
+        "no_grid_slot",
+        -0.00016682866217512452
+      ],
+      [
+        "driver_unranked",
+        7.84323121921611e-05
+      ]
+    ],
+    "saved_explanations": {
+      "groq:openai/gpt-oss-120b": "The model’s biggest drag on Lewis Hamilton’s podium chance at the 2024 Australian Grand Prix comes from the **year** feature (2024), which contributes about **‑6.5 percentage points** (SHAP ≈ ‑0.065 × 100). This is the strongest negative influence, followed by his **grid‑position 11** (‑4.99 pp) and **age ≈ 39 years** (‑2.30 pp). The strongest positive lift is his **prior race appearances** (≈ 334 starts), adding roughly **+3.0 pp** (SHAP ≈ 0.030 × 100), with smaller boosts from the constructor’s historic race count and standing.  \n\nGlobally, the year feature has a mean absolute SHAP of about **0.064** (≈ 6.4 pp), so its impact on this row is roughly in line with its overall importance. By contrast, driver‑prior‑appearances has a global mean absolute SHAP of 0.020 (≈ 2.0 pp), making its row‑specific boost (+3.0 pp) somewhat larger than its average contribution. The model relies on these statistical patterns rather than any causal relationship.",
+      "gemini:gemini-3.5-flash-lite": "For this prediction, the model relies on patterns associated with historical features rather than causation. The strongest downward feature pushing the podium estimate down was `year` by about -6.5 percentage points, followed by `grid` by about -5.0 percentage points, and `driver_age` by about -2.3 percentage points. Conversely, the strongest upward push came from `driver_prior_appearances` by about +3.0 percentage points. While `year` is the most important feature for this specific row, globally across all predictions the model relies most heavily on `grid` on average.",
+      "openrouter:nvidia/nemotron-3.5-lightning:free": "The model predicts Lewis Hamilton had only a ~1.1% chance of a podium at the 2024 Australian GP, starting from a baseline of ~14.7%. The single biggest factor pushing the estimate down is the model’s 2024 season reference, contributing about ‑6.5 percentage points (SHAP ‑0.065), followed by his grid position of 11 at roughly ‑5.0 percentage points (SHAP ‑0.050) and his age at about ‑2.3 percentage points (SHAP ‑0.023). The only feature pulling the estimate up is his career experience, with prior appearances adding roughly +3.0 percentage points (SHAP +0.030). These SHAP values are specific to this prediction row; globally, grid position and the year are the model’s most consistently important features across all races, but for this instance they shifted the probability downward. The earlier race history for Hamilton listed here is purely historical context and was not fed to the model for this prediction. All contributions represent feature associations via SHAP values, not causal effects."
+    }
+  },
+  {
+    "id": "POD-4",
+    "question": "How did upward and downward contributions move the estimate from baseline to final podium probability for Fernando Alonso at the 2022 Singapore Grand Prix?",
+    "driver": "Fernando Alonso",
+    "race": "2022 Singapore Grand Prix",
+    "checks": {
+      "probability": true,
+      "threshold": true,
+      "class": true,
+      "baseline": true,
+      "strongest_positive": true,
+      "strongest_negative": true
+    },
+    "passed": true,
+    "actual_finish": 18,
+    "probability": 0.042904652655124664,
+    "threshold": 0.36,
+    "predicted_podium": false,
+    "base_probability": 0.14708452881714948,
+    "contributions": [
+      [
+        "year",
+        -0.10078350927729023
+      ],
+      [
+        "driver_prior_appearances",
+        0.042634821702919164
+      ],
+      [
+        "grid",
+        0.03892962511264093
+      ],
+      [
+        "driver_age",
+        -0.0340911655230748
+      ],
+      [
+        "constructor_podium_last5",
+        -0.025299468991347086
+      ],
+      [
+        "driver_podium_last5",
+        -0.024550815542444236
+      ],
+      [
+        "constructor_prior_recorded_races",
+        -0.005075552581793595
+      ],
+      [
+        "constructor_unranked",
+        -0.004238626575689785
+      ],
+      [
+        "constructor_standing_before",
+        0.004049378298854824
+      ],
+      [
+        "driver_gp_points_before",
+        0.003638349372992864
+      ],
+      [
+        "is_home",
+        0.0017537792743748328
+      ],
+      [
+        "no_grid_slot",
+        -0.0013701462690418474
+      ],
+      [
+        "driver_unranked",
+        0.00026915926726005696
+      ],
+      [
+        "driver_standing_before",
+        -4.571188096655834e-05
+      ]
+    ],
+    "saved_explanations": {
+      "groq:openai/gpt-oss-120b": "The model starts from a baseline podium chance of 14.7 % for this entry. For Fernando Alonso at Singapore 2022 the biggest **up‑ward** pushes are the driver’s long career (+4.3 pp from `driver_prior_appearances` 0.0426) and his good qualifying slot (+3.9 pp from `grid` 0.0389), with a small boost from his team’s standing (+0.4 pp from `constructor_standing_before` 0.0040). The strongest **down‑ward** pulls are the year effect (‑10.1 pp from `year` ‑0.1008), his age (‑3.4 pp from `driver_age` ‑0.0341) and the fact that his constructor has not scored a podium in the last five races (‑2.5 pp from `constructor_podium_last5` ‑0.0253). These negative contributions outweigh the positives, dragging the estimate down to the final 4.3 % podium probability.\n\nGlobally, the model finds `grid` (mean |SHAP| ≈ 8.8 pp) and `year` (≈ 6.4 pp) to be the most influential features across all drivers, but the row‑specific SHAP values above show how they combine for this particular prediction.  The model relies on these patterns in the data; it does not imply that any feature *causes* the outcome.",
+      "gemini:gemini-3.5-flash-lite": "For Fernando Alonso at the 2022 Singapore Grand Prix, the model predicts a 4.29% podium probability, starting from a 14.71% baseline and falling short of the 36.0% threshold. The model relies on patterns associated with historical features like driver prior appearances and grid position. Globally, the model weights *grid* and *year* most heavily on average, though for this specific prediction, the strongest upward feature was driver prior appearances, which added about 4.26 percentage points, alongside the grid slot adding roughly 3.89 percentage points. Conversely, the strongest downward pressure came from the year feature, pulling the estimate down by about 10.08 percentage points, followed by driver age (-3.41 percentage points) and constructor podium last 5 (-2.53 percentage points).",
+      "openrouter:nvidia/nemotron-3.5-lightning:free": "**Short explanation using only the JSON evidence:**  \nThe model predicts Fernando Alonso had a 4.3% chance of a podium at the 2022 Singapore GP, starting from a baseline probability of 14.7%. The strongest upward (positive) SHAP contributions were his extensive prior race appearances (+4.3 percentage points) and grid position (+3.9 percentage points), while the strongest downward (negative) contributions were the race year (-10.1 percentage points), his age (-3.4 percentage points), and the constructor’s recent podium drought (-2.5 percentage points). These SHAP values show how each feature moved the estimate away from the baseline; the year and age pushed the probability down substantially, and Alonso’s experience and starting spot partially offset that drop. Global feature importance across all races (the mean absolute SHAP values) differs from this specific row’s contributions. The earlier race results listed are provided only as historical context and do not serve as model inputs for this prediction.\n\n**How upward and downward contributions moved the estimate from baseline to final probability:**  \nFrom the baseline of 14.7% down to the final 4.3% probability, the upward contributions (driver_prior_appearances +4.3pp, grid +3.9pp, constructor_standing_before +0.4pp) and downward contributions (year -10.1pp, driver_age -3.4pp, constructor_podium_last5 -2.5pp) combined to produce a net decrease of approximately 10.4 percentage points. The year effect alone accounted for over 10 points of the decline, while Alonso’s experience and grid position helped mitigate—but not reverse—the downward trend."
+    }
+  },
+  {
+    "id": "POD-5",
+    "question": "Explain the podium prediction for Lewis Hamilton at the 2022 Miami Grand Prix.",
+    "driver": "Lewis Hamilton",
+    "race": "2022 Miami Grand Prix",
+    "checks": {
+      "probability": true,
+      "threshold": true,
+      "class": true,
+      "baseline": true,
+      "strongest_positive": true,
+      "strongest_negative": true
+    },
+    "passed": true,
+    "actual_finish": 6,
+    "probability": 0.17284676432609558,
+    "threshold": 0.36,
+    "predicted_podium": false,
+    "base_probability": 0.14708452881714948,
+    "contributions": [
+      [
+        "year",
+        -0.10878526259262888
+      ],
+      [
+        "driver_prior_appearances",
+        0.0698496038701947
+      ],
+      [
+        "driver_age",
+        -0.049936355588269234
+      ],
+      [
+        "grid",
+        0.032176803884759436
+      ],
+      [
+        "driver_podium_last5",
+        0.031906410383526485
+      ],
+      [
+        "constructor_podium_last5",
+        0.028162461453624152
+      ],
+      [
+        "constructor_standing_before",
+        0.01658734258687687
+      ],
+      [
+        "driver_standing_before",
+        0.008003715374384294
+      ],
+      [
+        "constructor_unranked",
+        -0.0068277807409126146
+      ],
+      [
+        "constructor_prior_recorded_races",
+        0.005746137897982888
+      ],
+      [
+        "is_home",
+        0.0025797708857214093
+      ],
+      [
+        "no_grid_slot",
+        -0.001796376363447408
+      ],
+      [
+        "driver_unranked",
+        -0.0017620168684394756
+      ],
+      [
+        "driver_gp_points_before",
+        -0.00014227833968422047
+      ]
+    ],
+    "saved_explanations": {
+      "groq:openai/gpt-oss-120b": "The model gives Lewis Hamilton a 17 % chance of a podium at Miami 2022, well below the 36 % cutoff, so it predicts “no podium”. For this row the biggest upward pushes come from his huge experience (≈+6.98 % SHAP from driver_prior_appearances), his qualifying position on the 6th grid slot (≈+3.22 % SHAP from grid) and the fact he has been on the podium in 40 % of his last five races (≈+3.19 % SHAP from driver_podium_last5). The strongest downward forces are the calendar year 2022 itself (≈‑10.88 % SHAP from year) and his age of about 37 years (≈‑4.99 % SHAP from driver_age), with a small additional penalty for the constructor being unranked (≈‑0.68 % SHAP). Globally, the model relies most on the same kinds of signals – grid position, year, and recent podium frequency have the highest mean absolute SHAP values (grid ≈ 0.088, year ≈ 0.064, driver_podium_last5 ≈ 0.024) across all drivers, showing they are generally the most influential features. The list of Hamilton’s earlier 2022 races is provided only as historical context and does not directly affect this prediction.",
+      "gemini:gemini-3.5-flash-lite": "Based on the model's evidence, Lewis Hamilton is predicted *not* to finish on the podium, with a probability of 17.3% against a 36.0% threshold (starting from a baseline of 14.7%). Globally, the model relies most heavily on the starting grid position and the year to make its assessments. For this specific prediction, the strongest upward pushes come from driver prior appearances (+7.0 percentage points), grid position (+3.2 percentage points), and recent podium history in the last five races (+3.2 percentage points). Conversely, the strongest downward pressures are driven by the year (-10.9 percentage points), driver age (-5.0 percentage points), and constructor unranked status (-0.7 percentage points).",
+      "openrouter:nvidia/nemotron-3.5-lightning:free": "The model predicts Lewis Hamilton will not podium at the 2022 Miami Grand Prix, assigning a 17.3% probability that falls below the 36% threshold. The strongest upward SHAP drivers for this specific prediction are his extensive prior race appearances (+7.0 percentage points), grid position (+3.2 percentage points), and recent podium finishes in the last 5 races (+3.2 percentage points). The strongest downward SHAP drivers are the race year (−10.9 percentage points), his age (−5.0 percentage points), and the constructor being unranked (−0.7 percentage points). These SHAP values reflect feature contributions unique to this prediction row; globally, the model consistently weights grid position, year, and driver podium history as the most influential factors across all races, but for this instance the year and age effects outweigh the positives, keeping the outcome under the podium threshold. The earlier race history listed is provided for historical context only and does not drive this prediction."
+    }
+  }
+]

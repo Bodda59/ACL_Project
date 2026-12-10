@@ -57,7 +57,7 @@ li{margin-bottom:.035in}
 <h2>Verification</h2>
 <table><tr><th style="width:24%">Check</th><th>Result and scope</th></tr>
 <tr><td>Application</td><td>A live Streamlit test resolved Norris at Miami 2024 from P3, opened the editable prediction form and rejected a rate above 1. Five held-out model scores matched the exported notebook.</td></tr>
-<tr><td>Test sets</td><td>48 QA cases, 74 classifier questions, a 40-question review sheet rated for three models with two prompt styles, and five prediction explanation cases.</td></tr>
+<tr><td>Test sets</td><td>30 final QA cases across 46 conversation turns and five prediction explanation cases. The wider regression suite has 48 QA cases. The classifier comparison uses 74 questions and the qualitative review uses 40.</td></tr>
 <tr><td>Shared evidence</td><td>The Neo4j graph is queried read-only. Graph facts and local SHAP evidence were frozen before identical inputs were sent to the three models.</td></tr>
 </table>
 <p class="note">Evidence: assignment §6; app.py; acl_ms3/pipeline.py, podium.py and retrieval/pre_race.py.</p>
@@ -218,7 +218,7 @@ li{margin-bottom:.035in}
 <tr><td>Out-of-scope questions refused</td><td class="n">14/26</td><td class="n">26/26</td></tr>
 <tr><td>In-scope control questions still answered</td><td class="n">12/12</td><td class="n">12/12</td></tr>
 <tr><td>Assignment example questions answered correctly</td><td class="n">8/8</td><td class="n">8/8</td></tr>
-<tr><td>QA cases passed</td><td class="n">48/48</td><td class="n">48/48</td></tr>
+<tr><td>QA regression cases passed</td><td class="n">48/48</td><td class="n">48/48</td></tr>
 </table>
 <p class="note">The out-of-scope questions were written after the failures were seen, so this is a regression check, not an unseen benchmark.</p>
 <h2>Improvement 2: targeted faithfulness fix</h2>
@@ -233,7 +233,9 @@ li{margin-bottom:.035in}
 <div class="hdr"><span>ACL&nbsp;&nbsp;/&nbsp;&nbsp;MILESTONE 3</span><span>EXPERIMENTS AND RESULTS</span></div>
 <h1>Review summary and remaining limitations</h1>
 <h2>Test sets</h2>
-<p>Question answering: 48 cases (52 turns), including an ambiguous name, a follow-up, a topic change, an out-of-scope question, database-metadata questions, an empty result ("How many points did Norris score in 1900?"), a year outside data coverage, missing information and an unsupported operation. Gold facts are the results of the correct query at evaluation time, not hand-written numbers. All 48 cases pass. Prediction: five held-out driver/race explanations, two predicted podiums and three predicted non-podiums.</p>
+<p>The December 10 final test set (<code>eval/qa_final_questions.json</code>) covers all eight graph question families. It includes 8 ambiguous-name cases, 8 follow-up cases, 7 out-of-scope cases and 7 empty-result cases. The backend passed all <b>30 cases and 46 turns</b>. The evaluator obtained the reference facts by running each designated query against live Neo4j.</p>
+<p>All <b>five driver-and-race cases</b> reproduced the saved probability, class and leading local SHAP contributions. Two predicted a podium and three predicted a non-podium.</p>
+<p>The test-set appendix (<code>Milestone_3_Test_Sets.pdf</code>) shows the returned values, 138 direct zero-shot QA replies (46 per model), and 15 archived podium explanations for the same cases. The backend pass rate measures routing and retrieval. Page 4 reports the separate qualitative comparison. The 48-case figures on page 6 refer to the earlier regression suite.</p>
 <h2>Qualitative review</h2>
 <p>All 40 questions of the review sheet were rated for all three models: the zero-shot answers by Mohamed Elnaggar and Hamza Almosalamy, the few-shot answers by Kareem Elkinawy. Answers were almost always correct and faithful, the models differed mainly in fluency, prediction explanations matched the local SHAP contributions in 34 of 36 ratings, and the assistant refused all four out-of-scope questions itself.</p>
 <h2>What the review showed</h2>
